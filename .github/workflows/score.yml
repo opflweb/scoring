@@ -45,6 +45,7 @@ jobs:
   score:
     runs-on: ubuntu-latest
     permissions:
+      actions: read
       contents: write
       pages: write
       id-token: write
@@ -172,6 +173,26 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: ./web
+
+      - name: Wait for Pages artifact
+        if: steps.check_window.outputs.in_window == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # The upload can finish before the artifact is visible to the API
+          # used by deploy-pages. Wait for that API to list this run's artifact.
+          for attempt in {1..12}; do
+            visible=$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}/artifacts?per_page=100" \
+              --jq '.artifacts | any(.name == "github-pages" and .expired == false)')
+            if [ "$visible" = true ]; then
+              echo "Pages artifact is available (attempt $attempt)"
+              exit 0
+            fi
+            echo "Pages artifact is not visible yet (attempt $attempt/12)"
+            sleep 5
+          done
+          echo "::error::Pages artifact did not become visible to the GitHub API"
+          exit 1
 
       - name: Deploy to GitHub Pages
         if: steps.check_window.outputs.in_window == 'true'
