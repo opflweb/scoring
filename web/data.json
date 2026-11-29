@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T18:08:28.152926Z",
+  "updated_at": "2026-11-29T21:08:11.000461Z",
   "season": 2026,
   "current_week": 12,
   "regular_season_weeks": 15,
@@ -34158,12 +34158,12 @@
       "MIN": {
         "opponent": "ATL",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "ATL": {
         "opponent": "MIN",
         "is_home": false,
-        "final": false
+        "final": true
       },
       "LAC": {
         "opponent": "NE",
