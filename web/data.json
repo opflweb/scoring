@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T03:38:50.670968Z",
+  "updated_at": "2026-11-30T08:52:29.146488Z",
   "season": 2026,
   "current_week": 12,
   "regular_season_weeks": 15,
@@ -34198,12 +34198,12 @@
       "CLE": {
         "opponent": "LV",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "LV": {
         "opponent": "CLE",
         "is_home": false,
-        "final": false
+        "final": true
       },
       "TB": {
         "opponent": "CAR",
