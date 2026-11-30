@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T21:08:11.000461Z",
+  "updated_at": "2026-11-30T02:42:55.235850Z",
   "season": 2026,
   "current_week": 12,
   "regular_season_weeks": 15,
@@ -34108,52 +34108,52 @@
       "CIN": {
         "opponent": "NO",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "NO": {
         "opponent": "CIN",
         "is_home": false,
-        "final": false
+        "final": true
       },
       "HOU": {
         "opponent": "BAL",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "BAL": {
         "opponent": "HOU",
         "is_home": false,
-        "final": false
+        "final": true
       },
       "IND": {
         "opponent": "NYG",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "NYG": {
         "opponent": "IND",
         "is_home": false,
-        "final": false
+        "final": true
       },
       "JAX": {
         "opponent": "TEN",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "TEN": {
         "opponent": "JAX",
         "is_home": false,
-        "final": false
+        "final": true
       },
       "MIA": {
         "opponent": "NYJ",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "NYJ": {
         "opponent": "MIA",
         "is_home": false,
-        "final": false
+        "final": true
       },
       "MIN": {
         "opponent": "ATL",
@@ -34168,32 +34168,32 @@
       "LAC": {
         "opponent": "NE",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "NE": {
         "opponent": "LAC",
         "is_home": false,
-        "final": false
+        "final": true
       },
       "ARI": {
         "opponent": "WAS",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "WAS": {
         "opponent": "ARI",
         "is_home": false,
-        "final": false
+        "final": true
       },
       "SF": {
         "opponent": "SEA",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "SEA": {
         "opponent": "SF",
         "is_home": false,
-        "final": false
+        "final": true
       },
       "CLE": {
         "opponent": "LV",
