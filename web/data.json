@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-01T02:52:25.286523Z",
+  "updated_at": "2026-12-01T06:26:22.111368Z",
   "season": 2026,
-  "current_week": 12,
+  "current_week": 13,
   "regular_season_weeks": 15,
   "weeks": [
     {
@@ -29991,6 +29991,2844 @@
       ],
       "has_scores": true,
       "final": true
+    },
+    {
+      "week": 12,
+      "teams": [
+        {
+          "name": "KIRK/DAVID",
+          "owner": "KIRK/DAVID",
+          "abbrev": "K/D",
+          "roster": [
+            {
+              "name": "Caleb Williams",
+              "nfl_team": "CHI",
+              "position": "QB",
+              "score": 18.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "passing_yards": 4,
+                "touchdowns": 12,
+                "two_point_conversions": 2
+              }
+            },
+            {
+              "name": "Jordan Love",
+              "nfl_team": "GB",
+              "position": "QB",
+              "score": 4.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "touchdowns": 6,
+                "interceptions": -2
+              }
+            },
+            {
+              "name": "Brock Purdy",
+              "nfl_team": "SF",
+              "position": "QB",
+              "score": 0.0,
+              "starter": true,
+              "found": false,
+              "breakdown": {}
+            },
+            {
+              "name": "Jeremiyah Love",
+              "nfl_team": "ARI",
+              "position": "RB",
+              "score": 0.0,
+              "starter": false,
+              "found": false,
+              "breakdown": {}
+            },
+            {
+              "name": "Josh Jacobs",
+              "nfl_team": "GB",
+              "position": "RB",
+              "score": 0.0,
+              "starter": true,
+              "found": false,
+              "breakdown": {}
+            },
+            {
+              "name": "Travis Etienne",
+              "nfl_team": "NO",
+              "position": "RB",
+              "score": 0.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "RJ Harvey",
+              "nfl_team": "DEN",
+              "position": "RB",
+              "score": 0.0,
+              "starter": false,
+              "found": false,
+              "breakdown": {}
+            },
+            {
+              "name": "Puka Nacua",
+              "nfl_team": "LA",
+              "position": "WR",
+              "score": 0.0,
+              "starter": false,
+              "found": false,
+              "breakdown": {}
+            },
+            {
+              "name": "Davante Adams",
+              "nfl_team": "LA",
+              "position": "WR",
+              "score": 0.0,
+              "starter": false,
+              "found": false,
+              "breakdown": {}
+            },
+            {
+              "name": "Mike Evans",
+              "nfl_team": "SF",
+              "position": "WR",
+              "score": 0.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Alec Pierce",
+              "nfl_team": "IND",
+              "position": "WR",
+              "score": 0.0,
+              "starter": false,
+              "found": false,
+              "breakdown": {}
+            },
+            {
+              "name": "Deebo Samuel",
+              "nfl_team": "SF",
+              "position": "WR",
+              "score": 2.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "receiving_yards": 2
+              }
+            },
+            {
+              "name": "Dalton Schultz",
+              "nfl_team": "HOU",
+              "position": "TE",
+              "score": 6.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "touchdowns": 6
+              }
+            },
+            {
+              "name": "Colby Parkenson",
+              "nfl_team": "LA",
+              "position": "TE",
+              "score": 0.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Pat Freiermuth",
+              "nfl_team": "PIT",
+              "position": "TE",
+              "score": 0.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Will Reichard",
+              "nfl_team": "MIN",
+              "position": "K",
+              "score": 4.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "pat_made": 4
+              }
+            },
+            {
+              "name": "Brandon McManus",
+              "nfl_team": "LA",
+              "position": "K",
+              "score": 13.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "pat_made": 2,
+                "fg_30_39": 2,
+                "fg_40_49": 9
+              }
+            },
+            {
+              "name": "Denver",
+              "nfl_team": "DEN",
+              "position": "DF",
+              "score": 5.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "points_allowed": 0,
+                "fumble_recoveries": 2,
+                "sacks": 1,
+                "safeties": 2
+              }
+            },
+            {
+              "name": "Baltimore",
+              "nfl_team": "BAL",
+              "position": "DF",
+              "score": 8.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "points_allowed": 0,
+                "sacks": 8
+              }
+            },
+            {
+              "name": "Sean McVay",
+              "nfl_team": "LA",
+              "position": "HC",
+              "score": 4,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "home_favorite_win": 4
+              }
+            },
+            {
+              "name": "Ben Johnson",
+              "nfl_team": "CHI",
+              "position": "HC",
+              "score": 5,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "road_favorite_win": 5
+              }
+            }
+          ],
+          "total_score": 16.0,
+          "score_rank": 12
+        },
+        {
+          "name": "STEVE L.",
+          "owner": "STEVE L.",
+          "abbrev": "STL",
+          "roster": [
+            {
+              "name": "Drake Maye",
+              "nfl_team": "NE",
+              "position": "QB",
+              "score": 0.0,
+              "starter": false,
+              "found": false,
+              "breakdown": {}
+            },
+            {
+              "name": "Ty Simpson",
+              "nfl_team": "LA",
+              "position": "QB",
+              "score": 0.0,
+              "starter": false,
+              "found": false,
+              "breakdown": {}
+            },
+            {
+              "name": "Mac Jones",
+              "nfl_team": "SF",
+              "position": "QB",
+              "score": 13.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "passing_yards": 2,
+                "touchdowns": 12,
+                "interceptions": -1
+              }
+            },
+            {
+              "name": "De'Von Achane",
+              "nfl_team": "MIA",
+              "position": "RB",
+              "score": 0.0,
+              "starter": false,
+              "found": false,
+              "breakdown": {}
+            },
+            {
+              "name": "Braelon Allen",
+              "nfl_team": "NYJ",
+              "position": "RB",
+              "score": 0.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Kaleb Johnson",
+              "nfl_team": "GB",
+              "position": "RB",
+              "score": 0.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Isiah Pacheco",
+              "nfl_team": "DET",
+              "position": "RB",
+              "score": 0.0,
+              "starter": false,
+              "found": false,
+              "breakdown": {}
+            },
+            {
+              "name": "Tet McMillan",
+              "nfl_team": "CAR",
+              "position": "WR",
+              "score": 2.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "receiving_yards": 2
+              }
+            },
+            {
+              "name": "Brian Thomas",
+              "nfl_team": "JAX",
+              "position": "WR",
+              "score": 0.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "KC Concepcion",
+              "nfl_team": "CLE",
+              "position": "WR",
+              "score": 0.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Denzel Boston",
+              "nfl_team": "CLE",
+              "position": "WR",
+              "score": 0.0,
+              "starter": false,
+              "found": false,
+              "breakdown": {}
+            },
+            {
+              "name": "Germie Bernard",
+              "nfl_team": "PIT",
+              "position": "WR",
+              "score": 0.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Tyler Warren",
+              "nfl_team": "IND",
+              "position": "TE",
+              "score": 2.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "receiving_yards": 2
+              }
+            },
+            {
+              "name": "Eli Stowars",
+              "nfl_team": "PHI",
+              "position": "TE",
+              "score": 0.0,
+              "starter": false,
+              "found": false,
+              "breakdown": {}
+            },
+            {
+              "name": "Eli Raridon",
+              "nfl_team": "NE",
+              "position": "TE",
+              "score": 2.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "receiving_yards": 2
+              }
+            },
+            {
+              "name": "Tyler Loop",
+              "nfl_team": "BAL",
+              "position": "K",
+              "score": 0.0,
+              "starter": false,
+              "found": false,
+              "breakdown": {}
+            },
+            {
+              "name": "Jake Moody",
+              "nfl_team": "ATL",
+              "position": "K",
+              "score": 2.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "pat_made": 2
+              }
+            },
+            {
+              "name": "Houston",
+              "nfl_team": "HOU",
+              "position": "DF",
+              "score": 2.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "points_allowed": 0,
+                "blocked_kicks": 2
+              }
+            },
+            {
+              "name": "New Orleans",
+              "nfl_team": "NO",
+              "position": "DF",
+              "score": 2.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "points_allowed": 0,
+                "sacks": 2
+              }
+            },
+            {
+              "name": "Dan Campbell",
+              "nfl_team": "DET",
+              "position": "HC",
+              "score": 0.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "loss": 0
+              }
+            },
+            {
+              "name": "Klint Kubiak",
+              "nfl_team": "LV",
+              "position": "HC",
+              "score": 7,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "road_underdog_win": 7
+              }
+            }
+          ],
+          "total_score": 28.0,
+          "score_rank": 10
+        },
+        {
+          "name": "JOHN",
+          "owner": "JOHN",
+          "abbrev": "JOH",
+          "roster": [
+            {
+              "name": "Bo Nix",
+              "nfl_team": "DEN",
+              "position": "QB",
+              "score": 0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "interceptions": -1,
+                "pick_sixes": -3,
+                "fumble_sixes": -3,
+                "floor_applied": true
+              }
+            },
+            {
+              "name": "Dak Prescott",
+              "nfl_team": "DAL",
+              "position": "QB",
+              "score": 20.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "passing_yards": 3,
+                "touchdowns": 18,
+                "interceptions": -1
+              }
+            },
+            {
+              "name": "Cam Ward",
+              "nfl_team": "TEN",
+              "position": "QB",
+              "score": 15.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "passing_yards": 3,
+                "touchdowns": 12
+              }
+            },
+            {
+              "name": "Kyren Williams",
+              "nfl_team": "LA",
+              "position": "RB",
+              "score": 6.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "touchdowns": 6
+              }
+            },
+            {
+              "name": "D'Andre Swift",
+              "nfl_team": "CHI",
+              "position": "RB",
+              "score": 10.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "combined_rush_rec_yards": 4,
+                "touchdowns": 6
+              }
+            },
+            {
+              "name": "Blake Corum",
+              "nfl_team": "LA",
+              "position": "RB",
+              "score": 12.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "rushing_yards": 6,
+                "touchdowns": 6
+              }
+            },
+            {
+              "name": "Kaelon Black",
+              "nfl_team": "SF",
+              "position": "RB",
+              "score": 0.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Ja'Marr Chase",
+              "nfl_team": "CIN",
+              "position": "WR",
+              "score": 0.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Tee Higgins",
+              "nfl_team": "CIN",
+              "position": "WR",
+              "score": 0.0,
+              "starter": false,
+              "found": false,
+              "breakdown": {}
+            },
+            {
+              "name": "Jordyn Tyson",
+              "nfl_team": "NO",
+              "position": "WR",
+              "score": 0.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "DK Metcalf",
+              "nfl_team": "PIT",
+              "position": "WR",
+              "score": 6.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "touchdowns": 6
+              }
+            },
+            {
+              "name": "Jalen Coker",
+              "nfl_team": "CAR",
+              "position": "WR",
+              "score": 11.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "receiving_yards": 5,
+                "touchdowns": 6
+              }
+            },
+            {
+              "name": "Tucker Kraft",
+              "nfl_team": "GB",
+              "position": "TE",
+              "score": 0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "fumbles_lost": -1,
+                "floor_applied": true
+              }
+            },
+            {
+              "name": "Sam LaPorta",
+              "nfl_team": "DET",
+              "position": "TE",
+              "score": 6.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "touchdowns": 6
+              }
+            },
+            {
+              "name": "Dallas Goedert",
+              "nfl_team": "PHI",
+              "position": "TE",
+              "score": 0.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Cameron Dicker",
+              "nfl_team": "LAC",
+              "position": "K",
+              "score": 2.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "pat_made": 1,
+                "fg_1_29": 1
+              }
+            },
+            {
+              "name": "Matt Gay",
+              "nfl_team": "LV",
+              "position": "K",
+              "score": 10.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "pat_made": 1,
+                "fg_30_39": 2,
+                "fg_40_49": 3,
+                "fg_50+": 4
+              }
+            },
+            {
+              "name": "San Francisco",
+              "nfl_team": "SF",
+              "position": "DF",
+              "score": 15.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "points_allowed": 2,
+                "interceptions": 4,
+                "sacks": 9
+              }
+            },
+            {
+              "name": "Chicago",
+              "nfl_team": "CHI",
+              "position": "DF",
+              "score": 0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "points_allowed": -4,
+                "interceptions": 2,
+                "sacks": 1,
+                "floor_applied": true
+              }
+            },
+            {
+              "name": "John Harbaugh",
+              "nfl_team": "NYG",
+              "position": "HC",
+              "score": 5,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "road_favorite_win": 5
+              }
+            },
+            {
+              "name": "DeMeco Ryans",
+              "nfl_team": "HOU",
+              "position": "HC",
+              "score": 4,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "home_favorite_win": 4
+              }
+            }
+          ],
+          "total_score": 64.0,
+          "score_rank": 2
+        },
+        {
+          "name": "KEVIN",
+          "owner": "KEVIN",
+          "abbrev": "KEV",
+          "roster": [
+            {
+              "name": "Jalen Hurts",
+              "nfl_team": "PHI",
+              "position": "QB",
+              "score": 0.0,
+              "starter": false,
+              "found": false,
+              "breakdown": {}
+            },
+            {
+              "name": "Matthew Stafford",
+              "nfl_team": "LA",
+              "position": "QB",
+              "score": 0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "interceptions": -1,
+                "floor_applied": true
+              }
+            },
+            {
+              "name": "Kirk Cousins",
+              "nfl_team": "LV",
+              "position": "QB",
+              "score": 5.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "touchdowns": 6,
+                "interceptions": -1
+              }
+            },
+            {
+              "name": "Jahmyr Gibbs",
+              "nfl_team": "DET",
+              "position": "RB",
+              "score": 26.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "combined_rush_rec_yards": 8,
+                "touchdowns": 18
+              }
+            },
+            {
+              "name": "Tyler Allgeier",
+              "nfl_team": "ARI",
+              "position": "RB",
+              "score": 8.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "rushing_yards": 2,
+                "touchdowns": 6
+              }
+            },
+            {
+              "name": "Rachaad White",
+              "nfl_team": "WAS",
+              "position": "RB",
+              "score": 0.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Woody Marks",
+              "nfl_team": "HOU",
+              "position": "RB",
+              "score": 0.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Zay Flowers",
+              "nfl_team": "BAL",
+              "position": "WR",
+              "score": 9.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "receiving_yards": 3,
+                "touchdowns": 6
+              }
+            },
+            {
+              "name": "Emeka Egbuka",
+              "nfl_team": "TB",
+              "position": "WR",
+              "score": 6.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "touchdowns": 6
+              }
+            },
+            {
+              "name": "Christian Watson",
+              "nfl_team": "GB",
+              "position": "WR",
+              "score": 6.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "touchdowns": 6
+              }
+            },
+            {
+              "name": "Jordan Addison",
+              "nfl_team": "MIN",
+              "position": "WR",
+              "score": 0.0,
+              "starter": false,
+              "found": false,
+              "breakdown": {}
+            },
+            {
+              "name": "Michael Wilson",
+              "nfl_team": "ARI",
+              "position": "WR",
+              "score": 0.0,
+              "starter": false,
+              "found": false,
+              "breakdown": {}
+            },
+            {
+              "name": "Travis Kelce",
+              "nfl_team": "KC",
+              "position": "TE",
+              "score": 2.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "receiving_yards": 2
+              }
+            },
+            {
+              "name": "Brenton Strange",
+              "nfl_team": "JAX",
+              "position": "TE",
+              "score": 2.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "receiving_yards": 2
+              }
+            },
+            {
+              "name": "Michael Mayer",
+              "nfl_team": "LV",
+              "position": "TE",
+              "score": 8.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "receiving_yards": 2,
+                "touchdowns": 6
+              }
+            },
+            {
+              "name": "Brandon Aubrey",
+              "nfl_team": "DAL",
+              "position": "K",
+              "score": 7.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "pat_made": 5,
+                "fg_50+": 4,
+                "fg_missed": -2
+              }
+            },
+            {
+              "name": "Chris Boswell",
+              "nfl_team": "PIT",
+              "position": "K",
+              "score": 8.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "pat_made": 3,
+                "fg_30_39": 2,
+                "fg_40_49": 3
+              }
+            },
+            {
+              "name": "LA Rams",
+              "nfl_team": "LA",
+              "position": "DF",
+              "score": 11.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "points_allowed": 4,
+                "interceptions": 4,
+                "fumble_recoveries": 2,
+                "sacks": 1
+              }
+            },
+            {
+              "name": "Jacksonville",
+              "nfl_team": "JAX",
+              "position": "DF",
+              "score": 3.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "points_allowed": 0,
+                "sacks": 3
+              }
+            },
+            {
+              "name": "Kyle Shanahan",
+              "nfl_team": "SF",
+              "position": "HC",
+              "score": 6,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "home_underdog_win": 6
+              }
+            },
+            {
+              "name": "Kevin Stefanski",
+              "nfl_team": "ATL",
+              "position": "HC",
+              "score": 0.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "loss": 0
+              }
+            }
+          ],
+          "total_score": 72.0,
+          "score_rank": 1
+        },
+        {
+          "name": "DANNY/JOEY",
+          "owner": "DANNY/JOEY",
+          "abbrev": "D/J",
+          "roster": [
+            {
+              "name": "Josh Allen",
+              "nfl_team": "BUF",
+              "position": "QB",
+              "score": 0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "interceptions": -2,
+                "floor_applied": true
+              }
+            },
+            {
+              "name": "Malik Willis",
+              "nfl_team": "MIA",
+              "position": "QB",
+              "score": 0.0,
+              "starter": false,
+              "found": false,
+              "breakdown": {}
+            },
+            {
+              "name": "Geno Smith",
+              "nfl_team": "NYJ",
+              "position": "QB",
+              "score": 8.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "passing_yards": 2,
+                "touchdowns": 6
+              }
+            },
+            {
+              "name": "Omarion Hampton",
+              "nfl_team": "LAC",
+              "position": "RB",
+              "score": 9.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "rushing_yards": 3,
+                "touchdowns": 6
+              }
+            },
+            {
+              "name": "James Cook",
+              "nfl_team": "BUF",
+              "position": "RB",
+              "score": 9.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "rushing_yards": 3,
+                "touchdowns": 6
+              }
+            },
+            {
+              "name": "Ollie Gordon",
+              "nfl_team": "MIA",
+              "position": "RB",
+              "score": 2.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "combined_rush_rec_yards": 2
+              }
+            },
+            {
+              "name": "Rhamondre Stevenson",
+              "nfl_team": "NE",
+              "position": "RB",
+              "score": 27.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "rushing_yards": 3,
+                "touchdowns": 24
+              }
+            },
+            {
+              "name": "Amon-Ra St. Brown",
+              "nfl_team": "DET",
+              "position": "WR",
+              "score": 4.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "receiving_yards": 4
+              }
+            },
+            {
+              "name": "Matthew Golden",
+              "nfl_team": "GB",
+              "position": "WR",
+              "score": 0.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Luther Burden",
+              "nfl_team": "CHI",
+              "position": "WR",
+              "score": 0.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Caleb Douglas",
+              "nfl_team": "MIA",
+              "position": "WR",
+              "score": 0.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Ryan Fluornoy",
+              "nfl_team": "DAL",
+              "position": "WR",
+              "score": 0.0,
+              "starter": false,
+              "found": false,
+              "breakdown": {}
+            },
+            {
+              "name": "TJ Hockenson",
+              "nfl_team": "MIN",
+              "position": "TE",
+              "score": 8.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "receiving_yards": 2,
+                "touchdowns": 6
+              }
+            },
+            {
+              "name": "Juwan Johnson",
+              "nfl_team": "NO",
+              "position": "TE",
+              "score": 0.0,
+              "starter": false,
+              "found": false,
+              "breakdown": {}
+            },
+            {
+              "name": "Chig Okonkwo",
+              "nfl_team": "WAS",
+              "position": "TE",
+              "score": 0.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Eddie Pineiro",
+              "nfl_team": "SF",
+              "position": "K",
+              "score": 3.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "pat_made": 2,
+                "fg_1_29": 1,
+                "fg_30_39": 2,
+                "fg_missed": -2
+              }
+            },
+            {
+              "name": "Will Lutz",
+              "nfl_team": "DEN",
+              "position": "K",
+              "score": 1.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "fg_40_49": 3,
+                "fg_missed": -2
+              }
+            },
+            {
+              "name": "New England",
+              "nfl_team": "NE",
+              "position": "DF",
+              "score": 12.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "points_allowed": 4,
+                "interceptions": 2,
+                "fumble_recoveries": 4,
+                "sacks": 2
+              }
+            },
+            {
+              "name": "Kansas City",
+              "nfl_team": "KC",
+              "position": "DF",
+              "score": 10.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "points_allowed": 4,
+                "interceptions": 4,
+                "sacks": 2
+              }
+            },
+            {
+              "name": "Mike Vrabel",
+              "nfl_team": "NE",
+              "position": "HC",
+              "score": 5,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "road_favorite_win": 5
+              }
+            },
+            {
+              "name": "Sean Payton",
+              "nfl_team": "DEN",
+              "position": "HC",
+              "score": 0.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "loss": 0
+              }
+            }
+          ],
+          "total_score": 35.0,
+          "score_rank": 8
+        },
+        {
+          "name": "GREG/GRIFFIN",
+          "owner": "GREG/GRIFFIN",
+          "abbrev": "G/G",
+          "roster": [
+            {
+              "name": "Tyler Shough",
+              "nfl_team": "NO",
+              "position": "QB",
+              "score": 7.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "passing_yards": 2,
+                "touchdowns": 6,
+                "interceptions": -1
+              }
+            },
+            {
+              "name": "Baker Mayfield",
+              "nfl_team": "TB",
+              "position": "QB",
+              "score": 8.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "passing_yards": 4,
+                "touchdowns": 6,
+                "interceptions": -2
+              }
+            },
+            {
+              "name": "Carson Beck",
+              "nfl_team": "ARI",
+              "position": "QB",
+              "score": 0.0,
+              "starter": false,
+              "found": false,
+              "breakdown": {}
+            },
+            {
+              "name": "Quinshon Judkins",
+              "nfl_team": "CLE",
+              "position": "RB",
+              "score": 0.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Jaylen Warren",
+              "nfl_team": "PIT",
+              "position": "RB",
+              "score": 0.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Chuba Hubbard",
+              "nfl_team": "CAR",
+              "position": "RB",
+              "score": 24.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "rushing_yards": 6,
+                "touchdowns": 18
+              }
+            },
+            {
+              "name": "Jonah Coleman",
+              "nfl_team": "DEN",
+              "position": "RB",
+              "score": 0.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Jaxon Smith-Njigba",
+              "nfl_team": "SEA",
+              "position": "WR",
+              "score": 10.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "receiving_yards": 4,
+                "touchdowns": 6
+              }
+            },
+            {
+              "name": "Rashee Rice",
+              "nfl_team": "KC",
+              "position": "WR",
+              "score": 0.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "DJ Moore",
+              "nfl_team": "BUF",
+              "position": "WR",
+              "score": 0.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Ja'Kobi Lane",
+              "nfl_team": "BAL",
+              "position": "WR",
+              "score": 0.0,
+              "starter": false,
+              "found": false,
+              "breakdown": {}
+            },
+            {
+              "name": "Keon Coleman",
+              "nfl_team": "BUF",
+              "position": "WR",
+              "score": 0.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Jake Ferguson",
+              "nfl_team": "DAL",
+              "position": "TE",
+              "score": 0.0,
+              "starter": false,
+              "found": false,
+              "breakdown": {}
+            },
+            {
+              "name": "Mike Gesicki",
+              "nfl_team": "CIN",
+              "position": "TE",
+              "score": 0.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Mason Taylor",
+              "nfl_team": "NYJ",
+              "position": "TE",
+              "score": 2.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "receiving_yards": 2
+              }
+            },
+            {
+              "name": "Jason Myers",
+              "nfl_team": "SEA",
+              "position": "K",
+              "score": 5.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "pat_made": 2,
+                "fg_40_49": 3
+              }
+            },
+            {
+              "name": "Cairo Santos",
+              "nfl_team": "CHI",
+              "position": "K",
+              "score": 7.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "pat_made": 4,
+                "fg_40_49": 3
+              }
+            },
+            {
+              "name": "Seattle",
+              "nfl_team": "SEA",
+              "position": "DF",
+              "score": 3.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "points_allowed": 0,
+                "interceptions": 2,
+                "sacks": 1
+              }
+            },
+            {
+              "name": "Tampa Bay",
+              "nfl_team": "TB",
+              "position": "DF",
+              "score": 0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "points_allowed": -6,
+                "fumble_recoveries": 2,
+                "sacks": 2,
+                "floor_applied": true
+              }
+            },
+            {
+              "name": "Jesse Minter",
+              "nfl_team": "BAL",
+              "position": "HC",
+              "score": 0.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "loss": 0
+              }
+            },
+            {
+              "name": "Todd Monken",
+              "nfl_team": "CLE",
+              "position": "HC",
+              "score": 0.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "loss": 0
+              }
+            }
+          ],
+          "total_score": 47.0,
+          "score_rank": 4
+        },
+        {
+          "name": "ERIC/JEFF",
+          "owner": "ERIC/JEFF",
+          "abbrev": "E/J",
+          "roster": [
+            {
+              "name": "Justin Herbert",
+              "nfl_team": "LAC",
+              "position": "QB",
+              "score": 0.0,
+              "starter": true,
+              "found": false,
+              "breakdown": {}
+            },
+            {
+              "name": "Aaron Rodgers",
+              "nfl_team": "PIT",
+              "position": "QB",
+              "score": 0.0,
+              "starter": false,
+              "found": false,
+              "breakdown": {}
+            },
+            {
+              "name": "Jameis Winston",
+              "nfl_team": "NYG",
+              "position": "QB",
+              "score": 6.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "touchdowns": 6
+              }
+            },
+            {
+              "name": "TreVeyon Henderson",
+              "nfl_team": "NE",
+              "position": "RB",
+              "score": 0.0,
+              "starter": false,
+              "found": false,
+              "breakdown": {}
+            },
+            {
+              "name": "Javonte Williams",
+              "nfl_team": "DAL",
+              "position": "RB",
+              "score": 21.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "rushing_yards": 3,
+                "touchdowns": 18
+              }
+            },
+            {
+              "name": "Jacory Croskey-Merritt",
+              "nfl_team": "WAS",
+              "position": "RB",
+              "score": 12.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "touchdowns": 12
+              }
+            },
+            {
+              "name": "Jadarian Price",
+              "nfl_team": "SEA",
+              "position": "RB",
+              "score": 0.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Nico Collins",
+              "nfl_team": "HOU",
+              "position": "WR",
+              "score": 3.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "receiving_yards": 3
+              }
+            },
+            {
+              "name": "Khalil Shakir",
+              "nfl_team": "BUF",
+              "position": "WR",
+              "score": 0.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Kayshon Boutte",
+              "nfl_team": "HOU",
+              "position": "WR",
+              "score": 0.0,
+              "starter": false,
+              "found": false,
+              "breakdown": {}
+            },
+            {
+              "name": "Terry McLaurin",
+              "nfl_team": "WAS",
+              "position": "WR",
+              "score": 0.0,
+              "starter": false,
+              "found": false,
+              "breakdown": {}
+            },
+            {
+              "name": "Antonio Williams",
+              "nfl_team": "WAS",
+              "position": "WR",
+              "score": 0.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Colston Loveland",
+              "nfl_team": "CHI",
+              "position": "TE",
+              "score": 0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "fumbles_lost": -1,
+                "floor_applied": true
+              }
+            },
+            {
+              "name": "Hunter Henry",
+              "nfl_team": "NE",
+              "position": "TE",
+              "score": 0.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Zach Ertz",
+              "nfl_team": "PHI",
+              "position": "TE",
+              "score": 0.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Evan McPherson",
+              "nfl_team": "CIN",
+              "position": "K",
+              "score": 6.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "pat_made": 1,
+                "pat_missed": -1,
+                "fg_30_39": 2,
+                "fg_50+": 4
+              }
+            },
+            {
+              "name": "Dominic Zvada",
+              "nfl_team": "NYG",
+              "position": "K",
+              "score": 7.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "pat_made": 4,
+                "fg_1_29": 1,
+                "fg_30_39": 2
+              }
+            },
+            {
+              "name": "NY Giants",
+              "nfl_team": "NYG",
+              "position": "DF",
+              "score": 0.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "points_allowed": -2,
+                "interceptions": 2
+              }
+            },
+            {
+              "name": "Tennessee",
+              "nfl_team": "TEN",
+              "position": "DF",
+              "score": 0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "points_allowed": -6,
+                "sacks": 1,
+                "floor_applied": true
+              }
+            },
+            {
+              "name": "Mike Macdonald",
+              "nfl_team": "SEA",
+              "position": "HC",
+              "score": 0.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "loss": 0
+              }
+            },
+            {
+              "name": "Matt LaFleur",
+              "nfl_team": "GB",
+              "position": "HC",
+              "score": 0.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "loss": 0
+              }
+            }
+          ],
+          "total_score": 42.0,
+          "score_rank": 7
+        },
+        {
+          "name": "ANDREW",
+          "owner": "ANDREW",
+          "abbrev": "AND",
+          "roster": [
+            {
+              "name": "Trevor Lawrence",
+              "nfl_team": "JAX",
+              "position": "QB",
+              "score": 9.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "passing_yards": 3,
+                "touchdowns": 6
+              }
+            },
+            {
+              "name": "Sam Darnold",
+              "nfl_team": "SEA",
+              "position": "QB",
+              "score": 12.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "passing_yards": 2,
+                "touchdowns": 12,
+                "interceptions": -2
+              }
+            },
+            {
+              "name": "JJ McCarthy",
+              "nfl_team": "NYG",
+              "position": "QB",
+              "score": 8.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "passing_yards": 3,
+                "touchdowns": 6,
+                "interceptions": -1
+              }
+            },
+            {
+              "name": "Christian McCaffrey",
+              "nfl_team": "SF",
+              "position": "RB",
+              "score": 6.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "touchdowns": 6
+              }
+            },
+            {
+              "name": "Kenneth Walker III",
+              "nfl_team": "KC",
+              "position": "RB",
+              "score": 0.0,
+              "starter": false,
+              "found": false,
+              "breakdown": {}
+            },
+            {
+              "name": "David Montgomery",
+              "nfl_team": "HOU",
+              "position": "RB",
+              "score": 0.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Mike Washington",
+              "nfl_team": "LV",
+              "position": "RB",
+              "score": 0.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Ladd McConkey",
+              "nfl_team": "LAC",
+              "position": "WR",
+              "score": 0.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Jaylen Waddle",
+              "nfl_team": "DEN",
+              "position": "WR",
+              "score": 0.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Makai Lemon",
+              "nfl_team": "PHI",
+              "position": "WR",
+              "score": 6.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "touchdowns": 6
+              }
+            },
+            {
+              "name": "AJ Brown",
+              "nfl_team": "NE",
+              "position": "WR",
+              "score": 0.0,
+              "starter": false,
+              "found": false,
+              "breakdown": {}
+            },
+            {
+              "name": "De'Zhaun Stribling",
+              "nfl_team": "SF",
+              "position": "WR",
+              "score": 0.0,
+              "starter": false,
+              "found": false,
+              "breakdown": {}
+            },
+            {
+              "name": "Trey McBride",
+              "nfl_team": "ARI",
+              "position": "TE",
+              "score": 8.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "receiving_yards": 2,
+                "touchdowns": 6
+              }
+            },
+            {
+              "name": "Dalton Kincaid",
+              "nfl_team": "BUF",
+              "position": "TE",
+              "score": 0.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Tyler Higbee",
+              "nfl_team": "LA",
+              "position": "TE",
+              "score": 0.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Daniel Carlson",
+              "nfl_team": "NO",
+              "position": "K",
+              "score": 4.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "fg_30_39": 4
+              }
+            },
+            {
+              "name": "Tyler Bass",
+              "nfl_team": "BUF",
+              "position": "K",
+              "score": 9.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "pat_made": 1,
+                "fg_50+": 8
+              }
+            },
+            {
+              "name": "Minnesota",
+              "nfl_team": "MIN",
+              "position": "DF",
+              "score": 13.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "points_allowed": 2,
+                "interceptions": 6,
+                "fumble_recoveries": 2,
+                "sacks": 3
+              }
+            },
+            {
+              "name": "Green Bay",
+              "nfl_team": "GB",
+              "position": "DF",
+              "score": 3.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "points_allowed": 0,
+                "interceptions": 2,
+                "sacks": 1
+              }
+            },
+            {
+              "name": "Andy Reid",
+              "nfl_team": "KC",
+              "position": "HC",
+              "score": 0.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "loss": 0
+              }
+            },
+            {
+              "name": "Jim Harbaugh",
+              "nfl_team": "LAC",
+              "position": "HC",
+              "score": 0.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "loss": 0
+              }
+            }
+          ],
+          "total_score": 45.0,
+          "score_rank": 5
+        },
+        {
+          "name": "WES/BILL",
+          "owner": "WES/BILL",
+          "abbrev": "W/B",
+          "roster": [
+            {
+              "name": "Joe Burrow",
+              "nfl_team": "CIN",
+              "position": "QB",
+              "score": 12.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "touchdowns": 12
+              }
+            },
+            {
+              "name": "Jaxson Dart",
+              "nfl_team": "NYG",
+              "position": "QB",
+              "score": 0.0,
+              "starter": false,
+              "found": false,
+              "breakdown": {}
+            },
+            {
+              "name": "Fernando Mendoza",
+              "nfl_team": "LV",
+              "position": "QB",
+              "score": 6.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "touchdowns": 6
+              }
+            },
+            {
+              "name": "Bijan Robinson",
+              "nfl_team": "ATL",
+              "position": "RB",
+              "score": 11.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "rushing_yards": 5,
+                "touchdowns": 6
+              }
+            },
+            {
+              "name": "Bucky Irving",
+              "nfl_team": "TB",
+              "position": "RB",
+              "score": 16.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "rushing_yards": 4,
+                "touchdowns": 12
+              }
+            },
+            {
+              "name": "Bhayshul Tuten",
+              "nfl_team": "JAX",
+              "position": "RB",
+              "score": 0.0,
+              "starter": false,
+              "found": false,
+              "breakdown": {}
+            },
+            {
+              "name": "Emmett Johnson",
+              "nfl_team": "KC",
+              "position": "RB",
+              "score": 6.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "touchdowns": 6
+              }
+            },
+            {
+              "name": "Drake London",
+              "nfl_team": "ATL",
+              "position": "WR",
+              "score": 3.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "receiving_yards": 3
+              }
+            },
+            {
+              "name": "Justin Jefferson",
+              "nfl_team": "MIN",
+              "position": "WR",
+              "score": 0.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Jameson Williams",
+              "nfl_team": "DET",
+              "position": "WR",
+              "score": 0.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Marvin Harrison",
+              "nfl_team": "ARI",
+              "position": "WR",
+              "score": 6.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "touchdowns": 6
+              }
+            },
+            {
+              "name": "Omar Cooper",
+              "nfl_team": "NYJ",
+              "position": "WR",
+              "score": 0.0,
+              "starter": false,
+              "found": false,
+              "breakdown": {}
+            },
+            {
+              "name": "Brock Bowers",
+              "nfl_team": "LV",
+              "position": "TE",
+              "score": 0.0,
+              "starter": true,
+              "found": false,
+              "breakdown": {}
+            },
+            {
+              "name": "Harold Fannin",
+              "nfl_team": "CLE",
+              "position": "TE",
+              "score": 2.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "receiving_yards": 2
+              }
+            },
+            {
+              "name": "Kenyon Sadiq",
+              "nfl_team": "NYJ",
+              "position": "TE",
+              "score": 0.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Jake Bates",
+              "nfl_team": "DET",
+              "position": "K",
+              "score": 6.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "pat_made": 3,
+                "pat_missed": -1,
+                "fg_1_29": 1,
+                "fg_40_49": 3
+              }
+            },
+            {
+              "name": "Trey Smack",
+              "nfl_team": "GB",
+              "position": "K",
+              "score": 8.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "pat_made": 1,
+                "fg_40_49": 3,
+                "fg_50+": 4
+              }
+            },
+            {
+              "name": "Philadelphia",
+              "nfl_team": "PHI",
+              "position": "DF",
+              "score": 5.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "points_allowed": -6,
+                "interceptions": 2,
+                "sacks": 3,
+                "blocked_kicks": 2,
+                "defensive_tds": 4
+              }
+            },
+            {
+              "name": "Cincinnati",
+              "nfl_team": "CIN",
+              "position": "DF",
+              "score": 10.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "points_allowed": 6,
+                "interceptions": 2,
+                "sacks": 2
+              }
+            },
+            {
+              "name": "Nick Sirianni",
+              "nfl_team": "PHI",
+              "position": "HC",
+              "score": 7,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "road_underdog_win": 7
+              }
+            },
+            {
+              "name": "Liam Coen",
+              "nfl_team": "JAX",
+              "position": "HC",
+              "score": 4,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "home_favorite_win": 4
+              }
+            }
+          ],
+          "total_score": 59.0,
+          "score_rank": 3
+        },
+        {
+          "name": "KEMP/A/M",
+          "owner": "KEMP/A/M",
+          "abbrev": "KAM",
+          "roster": [
+            {
+              "name": "Lamar Jackson",
+              "nfl_team": "BAL",
+              "position": "QB",
+              "score": 0.0,
+              "starter": false,
+              "found": false,
+              "breakdown": {}
+            },
+            {
+              "name": "Jayden Daniels",
+              "nfl_team": "WAS",
+              "position": "QB",
+              "score": 0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "interceptions": -1,
+                "floor_applied": true
+              }
+            },
+            {
+              "name": "Michael Penix",
+              "nfl_team": "ATL",
+              "position": "QB",
+              "score": 2.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "touchdowns": 6,
+                "interceptions": -3,
+                "fumbles_lost": -1
+              }
+            },
+            {
+              "name": "Jonathan Taylor",
+              "nfl_team": "IND",
+              "position": "RB",
+              "score": 17.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "combined_rush_rec_yards": 5,
+                "touchdowns": 12
+              }
+            },
+            {
+              "name": "Derrick Henry",
+              "nfl_team": "BAL",
+              "position": "RB",
+              "score": 2.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "rushing_yards": 2
+              }
+            },
+            {
+              "name": "Chase Brown",
+              "nfl_team": "CIN",
+              "position": "RB",
+              "score": 0.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Seth McGowan",
+              "nfl_team": "IND",
+              "position": "RB",
+              "score": 0.0,
+              "starter": false,
+              "found": false,
+              "breakdown": {}
+            },
+            {
+              "name": "George Pickens",
+              "nfl_team": "DAL",
+              "position": "WR",
+              "score": 0.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Parker Washington",
+              "nfl_team": "JAX",
+              "position": "WR",
+              "score": 0.0,
+              "starter": false,
+              "found": false,
+              "breakdown": {}
+            },
+            {
+              "name": "Stefon Diggs",
+              "nfl_team": "WAS",
+              "position": "WR",
+              "score": 0.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Josh Downs",
+              "nfl_team": "IND",
+              "position": "WR",
+              "score": 0.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Tre Tucker",
+              "nfl_team": "LV",
+              "position": "WR",
+              "score": 0.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "George Kittle",
+              "nfl_team": "SF",
+              "position": "TE",
+              "score": 8.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "receiving_yards": 2,
+                "touchdowns": 6
+              }
+            },
+            {
+              "name": "Greg Dulcich",
+              "nfl_team": "MIA",
+              "position": "TE",
+              "score": 6.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "touchdowns": 6
+              }
+            },
+            {
+              "name": "Darnell Washington",
+              "nfl_team": "PIT",
+              "position": "TE",
+              "score": 0.0,
+              "starter": false,
+              "found": false,
+              "breakdown": {}
+            },
+            {
+              "name": "Cam Little",
+              "nfl_team": "JAX",
+              "position": "K",
+              "score": 12.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "pat_made": 4,
+                "fg_30_39": 4,
+                "fg_50+": 4
+              }
+            },
+            {
+              "name": "Spencer Shrader",
+              "nfl_team": "IND",
+              "position": "K",
+              "score": 11.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "pat_made": 3,
+                "fg_30_39": 2,
+                "fg_40_49": 6
+              }
+            },
+            {
+              "name": "Pittsburgh",
+              "nfl_team": "PIT",
+              "position": "DF",
+              "score": 23.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "points_allowed": 6,
+                "interceptions": 4,
+                "fumble_recoveries": 2,
+                "sacks": 3,
+                "defensive_tds": 8
+              }
+            },
+            {
+              "name": "Washington",
+              "nfl_team": "WAS",
+              "position": "DF",
+              "score": 19.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "points_allowed": 2,
+                "interceptions": 8,
+                "fumble_recoveries": 4,
+                "sacks": 1,
+                "defensive_tds": 4
+              }
+            },
+            {
+              "name": "Joe Brady",
+              "nfl_team": "BUF",
+              "position": "HC",
+              "score": 4,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "home_favorite_win": 4
+              }
+            },
+            {
+              "name": "Mike McCarthy",
+              "nfl_team": "PIT",
+              "position": "HC",
+              "score": 6,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "home_underdog_win": 6
+              }
+            }
+          ],
+          "total_score": 45.0,
+          "score_rank": 6
+        },
+        {
+          "name": "JARRETT/MATT",
+          "owner": "JARRETT/MATT",
+          "abbrev": "J/M",
+          "roster": [
+            {
+              "name": "Patrick Mahomes",
+              "nfl_team": "KC",
+              "position": "QB",
+              "score": 0.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Bryce Young",
+              "nfl_team": "CAR",
+              "position": "QB",
+              "score": 16.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "passing_yards": 4,
+                "touchdowns": 12
+              }
+            },
+            {
+              "name": "Deshaun Watson",
+              "nfl_team": "CLE",
+              "position": "QB",
+              "score": 9.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "passing_yards": 3,
+                "touchdowns": 6
+              }
+            },
+            {
+              "name": "Zach Charbonnet",
+              "nfl_team": "SEA",
+              "position": "RB",
+              "score": 0.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Jonathan Brooks",
+              "nfl_team": "CAR",
+              "position": "RB",
+              "score": 0.0,
+              "starter": false,
+              "found": false,
+              "breakdown": {}
+            },
+            {
+              "name": "Tony Pollard",
+              "nfl_team": "TEN",
+              "position": "RB",
+              "score": 2.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "rushing_yards": 2
+              }
+            },
+            {
+              "name": "Cam Skattebo",
+              "nfl_team": "NYG",
+              "position": "RB",
+              "score": 0.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "CeeDee Lamb",
+              "nfl_team": "DAL",
+              "position": "WR",
+              "score": 4.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "receiving_yards": 4
+              }
+            },
+            {
+              "name": "Malik Nabers",
+              "nfl_team": "NYG",
+              "position": "WR",
+              "score": 2.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "receiving_yards": 2
+              }
+            },
+            {
+              "name": "DeVonta Smith",
+              "nfl_team": "PHI",
+              "position": "WR",
+              "score": 19.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "receiving_yards": 7,
+                "touchdowns": 12
+              }
+            },
+            {
+              "name": "Rome Odunze",
+              "nfl_team": "CHI",
+              "position": "WR",
+              "score": 14.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "receiving_yards": 2,
+                "touchdowns": 12
+              }
+            },
+            {
+              "name": "Adonai Mitchell",
+              "nfl_team": "NYJ",
+              "position": "WR",
+              "score": 6.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "touchdowns": 6
+              }
+            },
+            {
+              "name": "Isaiah Likely",
+              "nfl_team": "NYG",
+              "position": "TE",
+              "score": 0.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Cade Otton",
+              "nfl_team": "TB",
+              "position": "TE",
+              "score": 2.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "receiving_yards": 2
+              }
+            },
+            {
+              "name": "Darren Waller",
+              "nfl_team": "CAR",
+              "position": "TE",
+              "score": 0.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Ka'imi Fairbairn",
+              "nfl_team": "HOU",
+              "position": "K",
+              "score": 12.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "pat_made": 2,
+                "fg_30_39": 2,
+                "fg_40_49": 6,
+                "fg_50+": 4,
+                "fg_missed": -2
+              }
+            },
+            {
+              "name": "Chase McLaughlin",
+              "nfl_team": "TB",
+              "position": "K",
+              "score": 0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "pat_made": 2,
+                "fg_missed": -4,
+                "floor_applied": true
+              }
+            },
+            {
+              "name": "Buffalo",
+              "nfl_team": "BUF",
+              "position": "DF",
+              "score": 5.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "points_allowed": 4,
+                "sacks": 1
+              }
+            },
+            {
+              "name": "Cleveland",
+              "nfl_team": "CLE",
+              "position": "DF",
+              "score": 8.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "points_allowed": 2,
+                "sacks": 6
+              }
+            },
+            {
+              "name": "Zac Taylor",
+              "nfl_team": "CIN",
+              "position": "HC",
+              "score": 4,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "home_favorite_win": 4
+              }
+            },
+            {
+              "name": "Kevin O'Connell",
+              "nfl_team": "MIN",
+              "position": "HC",
+              "score": 4,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "home_favorite_win": 4
+              }
+            }
+          ],
+          "total_score": 32.0,
+          "score_rank": 9
+        },
+        {
+          "name": "ADAM",
+          "owner": "ADAM",
+          "abbrev": "ADA",
+          "roster": [
+            {
+              "name": "CJ Stroud",
+              "nfl_team": "HOU",
+              "position": "QB",
+              "score": 16.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "passing_yards": 4,
+                "touchdowns": 12
+              }
+            },
+            {
+              "name": "Jared Goff",
+              "nfl_team": "DET",
+              "position": "QB",
+              "score": 9.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "passing_yards": 4,
+                "touchdowns": 6,
+                "interceptions": -1
+              }
+            },
+            {
+              "name": "Daniel Jones",
+              "nfl_team": "IND",
+              "position": "QB",
+              "score": 0.0,
+              "starter": false,
+              "found": false,
+              "breakdown": {}
+            },
+            {
+              "name": "Saquon Barkley",
+              "nfl_team": "PHI",
+              "position": "RB",
+              "score": 0.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Ashton Jeanty",
+              "nfl_team": "LV",
+              "position": "RB",
+              "score": 2.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "combined_rush_rec_yards": 2
+              }
+            },
+            {
+              "name": "Breece Hall",
+              "nfl_team": "NYJ",
+              "position": "RB",
+              "score": 0.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Kyle Monangai",
+              "nfl_team": "CHI",
+              "position": "RB",
+              "score": 12.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "touchdowns": 12
+              }
+            },
+            {
+              "name": "Chris Olave",
+              "nfl_team": "NO",
+              "position": "WR",
+              "score": 4.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "receiving_yards": 4
+              }
+            },
+            {
+              "name": "Garrett Wilson",
+              "nfl_team": "NYJ",
+              "position": "WR",
+              "score": 1.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "receiving_yards": 2,
+                "fumbles_lost": -1
+              }
+            },
+            {
+              "name": "Xavier Worthy",
+              "nfl_team": "KC",
+              "position": "WR",
+              "score": 0.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Carnell Tate",
+              "nfl_team": "SF",
+              "position": "WR",
+              "score": 4.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "receiving_yards": 4
+              }
+            },
+            {
+              "name": "Ricky Pearsall",
+              "nfl_team": "SF",
+              "position": "WR",
+              "score": 0.0,
+              "starter": false,
+              "found": false,
+              "breakdown": {}
+            },
+            {
+              "name": "Kyle Pitts",
+              "nfl_team": "ATL",
+              "position": "TE",
+              "score": 0.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Terrance Ferguson",
+              "nfl_team": "LA",
+              "position": "TE",
+              "score": 0.0,
+              "starter": false,
+              "found": false,
+              "breakdown": {}
+            },
+            {
+              "name": "AJ Barner",
+              "nfl_team": "SEA",
+              "position": "TE",
+              "score": 0.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {}
+            },
+            {
+              "name": "Harrison Butker",
+              "nfl_team": "KC",
+              "position": "K",
+              "score": 0.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "pat_made": 1,
+                "fg_1_29": 1,
+                "fg_missed": -2
+              }
+            },
+            {
+              "name": "Andy Borregales",
+              "nfl_team": "NE",
+              "position": "K",
+              "score": 5.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "pat_made": 5
+              }
+            },
+            {
+              "name": "Detroit",
+              "nfl_team": "DET",
+              "position": "DF",
+              "score": 2.0,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "points_allowed": -6,
+                "fumble_recoveries": 2,
+                "sacks": 4,
+                "safeties": 2
+              }
+            },
+            {
+              "name": "Dallas",
+              "nfl_team": "DAL",
+              "position": "DF",
+              "score": 1.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "points_allowed": -6,
+                "interceptions": 2,
+                "sacks": 5
+              }
+            },
+            {
+              "name": "Brian Schottenheimer",
+              "nfl_team": "DAL",
+              "position": "HC",
+              "score": 0.0,
+              "starter": true,
+              "found": true,
+              "breakdown": {
+                "loss": 0
+              }
+            },
+            {
+              "name": "Dan Quinn",
+              "nfl_team": "WAS",
+              "position": "HC",
+              "score": 5,
+              "starter": false,
+              "found": true,
+              "breakdown": {
+                "road_favorite_win": 5
+              }
+            }
+          ],
+          "total_score": 27.0,
+          "score_rank": 11
+        }
+      ],
+      "has_scores": true,
+      "final": true
     }
   ],
   "schedule": {
@@ -30401,100 +33239,100 @@
   },
   "standings": [
     {
-      "name": "DANNY/JOEY",
-      "owner": "DANNY/JOEY",
-      "abbrev": "D/J",
-      "rank_points": 17.0,
-      "wins": 8,
-      "losses": 3,
-      "ties": 0,
-      "top_half": 9,
-      "points_for": 651.0,
-      "points_against": 559.0
-    },
-    {
       "name": "JOHN",
       "owner": "JOHN",
       "abbrev": "JOH",
-      "rank_points": 16.5,
-      "wins": 9,
+      "rank_points": 18.5,
+      "wins": 10,
       "losses": 2,
       "ties": 0,
-      "top_half": 8,
-      "points_for": 653.0,
-      "points_against": 532.0
+      "top_half": 9,
+      "points_for": 717.0,
+      "points_against": 577.0
+    },
+    {
+      "name": "DANNY/JOEY",
+      "owner": "DANNY/JOEY",
+      "abbrev": "D/J",
+      "rank_points": 18.0,
+      "wins": 9,
+      "losses": 3,
+      "ties": 0,
+      "top_half": 9,
+      "points_for": 686.0,
+      "points_against": 587.0
     },
     {
       "name": "KEMP/A/M",
       "owner": "KEMP/A/M",
       "abbrev": "KAM",
-      "rank_points": 16.0,
+      "rank_points": 17.0,
       "wins": 7,
-      "losses": 4,
+      "losses": 5,
       "ties": 0,
-      "top_half": 9,
-      "points_for": 660.0,
-      "points_against": 598.0
+      "top_half": 10,
+      "points_for": 705.0,
+      "points_against": 662.0
     },
     {
       "name": "WES/BILL",
       "owner": "WES/BILL",
       "abbrev": "W/B",
-      "rank_points": 14.0,
-      "wins": 7,
+      "rank_points": 16.0,
+      "wins": 8,
       "losses": 4,
       "ties": 0,
-      "top_half": 7,
-      "points_for": 609.0,
-      "points_against": 506.0
+      "top_half": 8,
+      "points_for": 668.0,
+      "points_against": 551.0
     },
     {
       "name": "JARRETT/MATT",
       "owner": "JARRETT/MATT",
       "abbrev": "J/M",
-      "rank_points": 13.0,
-      "wins": 7,
+      "rank_points": 14.0,
+      "wins": 8,
       "losses": 4,
       "ties": 0,
       "top_half": 6,
-      "points_for": 578.0,
-      "points_against": 584.0
-    },
-    {
-      "name": "ANDREW",
-      "owner": "ANDREW",
-      "abbrev": "AND",
-      "rank_points": 13.0,
-      "wins": 6,
-      "losses": 5,
-      "ties": 0,
-      "top_half": 7,
-      "points_for": 625.0,
-      "points_against": 577.0
+      "points_for": 610.0,
+      "points_against": 600.0
     },
     {
       "name": "KEVIN",
       "owner": "KEVIN",
       "abbrev": "KEV",
-      "rank_points": 12.0,
-      "wins": 6,
+      "rank_points": 14.0,
+      "wins": 7,
       "losses": 5,
       "ties": 0,
-      "top_half": 6,
-      "points_for": 521.0,
-      "points_against": 534.0
+      "top_half": 7,
+      "points_for": 593.0,
+      "points_against": 561.0
+    },
+    {
+      "name": "ANDREW",
+      "owner": "ANDREW",
+      "abbrev": "AND",
+      "rank_points": 14.0,
+      "wins": 6,
+      "losses": 6,
+      "ties": 0,
+      "top_half": 8,
+      "points_for": 670.0,
+      "points_against": 636.0
     },
     {
       "name": "GREG/GRIFFIN",
       "owner": "GREG/GRIFFIN",
       "abbrev": "G/G",
-      "rank_points": 10.0,
-      "wins": 5,
+      "rank_points": 12.0,
+      "wins": 6,
       "losses": 6,
       "ties": 0,
-      "top_half": 5,
-      "points_for": 512.0,
-      "points_against": 569.0
+      "top_half": 6,
+      "points_for": 559.0,
+      "points_against": 611.0
     },
     {
       "name": "ERIC/JEFF",
@@ -30502,11 +33340,11 @@
       "abbrev": "E/J",
       "rank_points": 7.0,
       "wins": 4,
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
       "top_half": 3,
-      "points_for": 476.0,
-      "points_against": 506.0
+      "points_for": 518.0,
+      "points_against": 553.0
     },
     {
       "name": "KIRK/DAVID",
@@ -30514,11 +33352,11 @@
       "abbrev": "K/D",
       "rank_points": 5.5,
       "wins": 3,
-      "losses": 8,
+      "losses": 9,
       "ties": 0,
       "top_half": 3,
-      "points_for": 501.0,
-      "points_against": 584.0
+      "points_for": 517.0,
+      "points_against": 616.0
     },
     {
       "name": "ADAM",
@@ -30526,11 +33364,11 @@
       "abbrev": "ADA",
       "rank_points": 5.0,
       "wins": 3,
-      "losses": 8,
+      "losses": 9,
       "ties": 0,
       "top_half": 2,
-      "points_for": 446.0,
-      "points_against": 545.0
+      "points_for": 473.0,
+      "points_against": 617.0
     },
     {
       "name": "STEVE L.",
@@ -30538,459 +33376,459 @@
       "abbrev": "STL",
       "rank_points": 3.0,
       "wins": 1,
-      "losses": 10,
+      "losses": 11,
       "ties": 0,
       "top_half": 2,
-      "points_for": 460.0,
-      "points_against": 598.0
+      "points_for": 488.0,
+      "points_against": 633.0
     }
   ],
-  "standings_through_week": 11,
+  "standings_through_week": 12,
   "standings_in_progress": false,
   "team_stats": {
-    "D/J": {
-      "abbrev": "D/J",
-      "name": "DANNY/JOEY",
-      "wins": 8,
-      "losses": 3,
-      "ties": 0,
-      "streak": {
-        "type": "L",
-        "count": 2
-      },
-      "lineup_actual_points": 651.0,
-      "lineup_optimal_points": 784.0,
-      "points_left_on_table": 133.0,
-      "lineup_weeks": 11,
-      "total_points_for": 651.0,
-      "total_points_against": 559.0,
-      "point_differential": 92.0,
-      "ppg": 59.18,
-      "ppg_against": 50.82,
-      "avg_margin": 8.36,
-      "avg_rank": 4.27,
-      "std_dev": 10.15,
-      "best_week": 77.0,
-      "worst_week": 44.0,
-      "best_week_num": 1,
-      "worst_week_num": 11,
-      "largest_win": 27.0,
-      "largest_loss": -31.0,
-      "win_pct": 0.727,
-      "games_above_500": 5,
-      "record": "8-3",
-      "opr": 75.6,
-      "owner_success_rate": 83.0,
-      "points_left_on_table_pct": 17.0,
-      "adjusted_opr": 1.219,
-      "league_avg_opr": 62.01
-    },
     "JOH": {
       "abbrev": "JOH",
       "name": "JOHN",
-      "wins": 9,
+      "wins": 10,
       "losses": 2,
       "ties": 0,
       "streak": {
         "type": "W",
-        "count": 6
+        "count": 7
       },
-      "lineup_actual_points": 653.0,
-      "lineup_optimal_points": 791.0,
-      "points_left_on_table": 138.0,
-      "lineup_weeks": 11,
-      "total_points_for": 653.0,
-      "total_points_against": 532.0,
-      "point_differential": 121.0,
-      "ppg": 59.36,
-      "ppg_against": 48.36,
-      "avg_margin": 11.0,
-      "avg_rank": 4.64,
-      "std_dev": 15.4,
+      "lineup_actual_points": 717.0,
+      "lineup_optimal_points": 886.0,
+      "points_left_on_table": 169.0,
+      "lineup_weeks": 12,
+      "total_points_for": 717.0,
+      "total_points_against": 577.0,
+      "point_differential": 140.0,
+      "ppg": 59.75,
+      "ppg_against": 48.08,
+      "avg_margin": 11.67,
+      "avg_rank": 4.42,
+      "std_dev": 14.74,
       "best_week": 89.0,
       "worst_week": 36.0,
       "best_week_num": 8,
       "worst_week_num": 6,
       "largest_win": 31.0,
       "largest_loss": -16.0,
-      "win_pct": 0.818,
-      "games_above_500": 7,
-      "record": "9-2",
-      "opr": 79.22,
-      "owner_success_rate": 82.6,
-      "points_left_on_table_pct": 17.4,
-      "adjusted_opr": 1.278,
-      "league_avg_opr": 62.01
+      "win_pct": 0.833,
+      "games_above_500": 8,
+      "record": "10-2",
+      "opr": 79.86,
+      "owner_success_rate": 80.9,
+      "points_left_on_table_pct": 19.1,
+      "adjusted_opr": 1.298,
+      "league_avg_opr": 61.51
+    },
+    "D/J": {
+      "abbrev": "D/J",
+      "name": "DANNY/JOEY",
+      "wins": 9,
+      "losses": 3,
+      "ties": 0,
+      "streak": {
+        "type": "W",
+        "count": 1
+      },
+      "lineup_actual_points": 686.0,
+      "lineup_optimal_points": 860.0,
+      "points_left_on_table": 174.0,
+      "lineup_weeks": 12,
+      "total_points_for": 686.0,
+      "total_points_against": 587.0,
+      "point_differential": 99.0,
+      "ppg": 57.17,
+      "ppg_against": 48.92,
+      "avg_margin": 8.25,
+      "avg_rank": 4.58,
+      "std_dev": 11.93,
+      "best_week": 77.0,
+      "worst_week": 35.0,
+      "best_week_num": 1,
+      "worst_week_num": 12,
+      "largest_win": 27.0,
+      "largest_loss": -31.0,
+      "win_pct": 0.75,
+      "games_above_500": 6,
+      "record": "9-3",
+      "opr": 73.48,
+      "owner_success_rate": 79.8,
+      "points_left_on_table_pct": 20.2,
+      "adjusted_opr": 1.195,
+      "league_avg_opr": 61.51
     },
     "KAM": {
       "abbrev": "KAM",
       "name": "KEMP/A/M",
       "wins": 7,
-      "losses": 4,
-      "ties": 0,
-      "streak": {
-        "type": "W",
-        "count": 2
-      },
-      "lineup_actual_points": 660.0,
-      "lineup_optimal_points": 803.0,
-      "points_left_on_table": 143.0,
-      "lineup_weeks": 11,
-      "total_points_for": 660.0,
-      "total_points_against": 598.0,
-      "point_differential": 62.0,
-      "ppg": 60.0,
-      "ppg_against": 54.36,
-      "avg_margin": 5.64,
-      "avg_rank": 4.36,
-      "std_dev": 11.92,
-      "best_week": 82.0,
-      "worst_week": 47.0,
-      "best_week_num": 5,
-      "worst_week_num": 9,
-      "largest_win": 31.0,
-      "largest_loss": -17.0,
-      "win_pct": 0.636,
-      "games_above_500": 3,
-      "record": "7-4",
-      "opr": 74.88,
-      "owner_success_rate": 82.2,
-      "points_left_on_table_pct": 17.8,
-      "adjusted_opr": 1.208,
-      "league_avg_opr": 62.01
-    },
-    "W/B": {
-      "abbrev": "W/B",
-      "name": "WES/BILL",
-      "wins": 7,
-      "losses": 4,
+      "losses": 5,
       "ties": 0,
       "streak": {
         "type": "L",
         "count": 1
       },
-      "lineup_actual_points": 609.0,
-      "lineup_optimal_points": 754.0,
-      "points_left_on_table": 145.0,
-      "lineup_weeks": 11,
-      "total_points_for": 609.0,
-      "total_points_against": 506.0,
-      "point_differential": 103.0,
-      "ppg": 55.36,
-      "ppg_against": 46.0,
-      "avg_margin": 9.36,
-      "avg_rank": 5.45,
-      "std_dev": 19.4,
+      "lineup_actual_points": 705.0,
+      "lineup_optimal_points": 873.0,
+      "points_left_on_table": 168.0,
+      "lineup_weeks": 12,
+      "total_points_for": 705.0,
+      "total_points_against": 662.0,
+      "point_differential": 43.0,
+      "ppg": 58.75,
+      "ppg_against": 55.17,
+      "avg_margin": 3.58,
+      "avg_rank": 4.5,
+      "std_dev": 12.17,
+      "best_week": 82.0,
+      "worst_week": 45.0,
+      "best_week_num": 5,
+      "worst_week_num": 12,
+      "largest_win": 31.0,
+      "largest_loss": -19.0,
+      "win_pct": 0.583,
+      "games_above_500": 2,
+      "record": "7-5",
+      "opr": 72.27,
+      "owner_success_rate": 80.8,
+      "points_left_on_table_pct": 19.2,
+      "adjusted_opr": 1.175,
+      "league_avg_opr": 61.51
+    },
+    "W/B": {
+      "abbrev": "W/B",
+      "name": "WES/BILL",
+      "wins": 8,
+      "losses": 4,
+      "ties": 0,
+      "streak": {
+        "type": "W",
+        "count": 1
+      },
+      "lineup_actual_points": 668.0,
+      "lineup_optimal_points": 829.0,
+      "points_left_on_table": 161.0,
+      "lineup_weeks": 12,
+      "total_points_for": 668.0,
+      "total_points_against": 551.0,
+      "point_differential": 117.0,
+      "ppg": 55.67,
+      "ppg_against": 45.92,
+      "avg_margin": 9.75,
+      "avg_rank": 5.25,
+      "std_dev": 18.52,
       "best_week": 83.0,
       "worst_week": 25.0,
       "best_week_num": 8,
       "worst_week_num": 6,
       "largest_win": 43.0,
       "largest_loss": -38.0,
-      "win_pct": 0.636,
-      "games_above_500": 3,
-      "record": "7-4",
-      "opr": 68.36,
-      "owner_success_rate": 80.8,
-      "points_left_on_table_pct": 19.2,
-      "adjusted_opr": 1.102,
-      "league_avg_opr": 62.01
+      "win_pct": 0.667,
+      "games_above_500": 4,
+      "record": "8-4",
+      "opr": 69.45,
+      "owner_success_rate": 80.6,
+      "points_left_on_table_pct": 19.4,
+      "adjusted_opr": 1.129,
+      "league_avg_opr": 61.51
     },
     "J/M": {
       "abbrev": "J/M",
       "name": "JARRETT/MATT",
-      "wins": 7,
+      "wins": 8,
       "losses": 4,
       "ties": 0,
       "streak": {
         "type": "W",
-        "count": 3
+        "count": 4
       },
-      "lineup_actual_points": 578.0,
-      "lineup_optimal_points": 734.0,
-      "points_left_on_table": 156.0,
-      "lineup_weeks": 11,
-      "total_points_for": 578.0,
-      "total_points_against": 584.0,
-      "point_differential": -6.0,
-      "ppg": 52.55,
-      "ppg_against": 53.09,
-      "avg_margin": -0.55,
-      "avg_rank": 5.73,
-      "std_dev": 13.45,
+      "lineup_actual_points": 610.0,
+      "lineup_optimal_points": 811.0,
+      "points_left_on_table": 201.0,
+      "lineup_weeks": 12,
+      "total_points_for": 610.0,
+      "total_points_against": 600.0,
+      "point_differential": 10.0,
+      "ppg": 50.83,
+      "ppg_against": 50.0,
+      "avg_margin": 0.83,
+      "avg_rank": 6.0,
+      "std_dev": 14.13,
       "best_week": 81.0,
-      "worst_week": 34.0,
+      "worst_week": 32.0,
       "best_week_num": 10,
-      "worst_week_num": 3,
+      "worst_week_num": 12,
       "largest_win": 35.0,
       "largest_loss": -51.0,
-      "win_pct": 0.636,
-      "games_above_500": 3,
-      "record": "7-4",
-      "opr": 68.35,
-      "owner_success_rate": 78.7,
-      "points_left_on_table_pct": 21.3,
-      "adjusted_opr": 1.102,
-      "league_avg_opr": 62.01
+      "win_pct": 0.667,
+      "games_above_500": 4,
+      "record": "8-4",
+      "opr": 68.03,
+      "owner_success_rate": 75.2,
+      "points_left_on_table_pct": 24.8,
+      "adjusted_opr": 1.106,
+      "league_avg_opr": 61.51
+    },
+    "KEV": {
+      "abbrev": "KEV",
+      "name": "KEVIN",
+      "wins": 7,
+      "losses": 5,
+      "ties": 0,
+      "streak": {
+        "type": "W",
+        "count": 2
+      },
+      "lineup_actual_points": 593.0,
+      "lineup_optimal_points": 744.0,
+      "points_left_on_table": 151.0,
+      "lineup_weeks": 12,
+      "total_points_for": 593.0,
+      "total_points_against": 561.0,
+      "point_differential": 32.0,
+      "ppg": 49.42,
+      "ppg_against": 46.75,
+      "avg_margin": 2.67,
+      "avg_rank": 6.58,
+      "std_dev": 10.28,
+      "best_week": 72.0,
+      "worst_week": 32.0,
+      "best_week_num": 12,
+      "worst_week_num": 4,
+      "largest_win": 45.0,
+      "largest_loss": -25.0,
+      "win_pct": 0.583,
+      "games_above_500": 2,
+      "record": "7-5",
+      "opr": 63.0,
+      "owner_success_rate": 79.7,
+      "points_left_on_table_pct": 20.3,
+      "adjusted_opr": 1.024,
+      "league_avg_opr": 61.51
     },
     "AND": {
       "abbrev": "AND",
       "name": "ANDREW",
       "wins": 6,
-      "losses": 5,
-      "ties": 0,
-      "streak": {
-        "type": "L",
-        "count": 2
-      },
-      "lineup_actual_points": 625.0,
-      "lineup_optimal_points": 765.0,
-      "points_left_on_table": 140.0,
-      "lineup_weeks": 11,
-      "total_points_for": 625.0,
-      "total_points_against": 577.0,
-      "point_differential": 48.0,
-      "ppg": 56.82,
-      "ppg_against": 52.45,
-      "avg_margin": 4.36,
-      "avg_rank": 5.45,
-      "std_dev": 13.96,
-      "best_week": 83.0,
-      "worst_week": 37.0,
-      "best_week_num": 6,
-      "worst_week_num": 2,
-      "largest_win": 38.0,
-      "largest_loss": -28.0,
-      "win_pct": 0.545,
-      "games_above_500": 1,
-      "record": "6-5",
-      "opr": 68.76,
-      "owner_success_rate": 81.7,
-      "points_left_on_table_pct": 18.3,
-      "adjusted_opr": 1.109,
-      "league_avg_opr": 62.01
-    },
-    "KEV": {
-      "abbrev": "KEV",
-      "name": "KEVIN",
-      "wins": 6,
-      "losses": 5,
-      "ties": 0,
-      "streak": {
-        "type": "W",
-        "count": 1
-      },
-      "lineup_actual_points": 521.0,
-      "lineup_optimal_points": 657.0,
-      "points_left_on_table": 136.0,
-      "lineup_weeks": 11,
-      "total_points_for": 521.0,
-      "total_points_against": 534.0,
-      "point_differential": -13.0,
-      "ppg": 47.36,
-      "ppg_against": 48.55,
-      "avg_margin": -1.18,
-      "avg_rank": 7.09,
-      "std_dev": 7.79,
-      "best_week": 57.0,
-      "worst_week": 32.0,
-      "best_week_num": 1,
-      "worst_week_num": 4,
-      "largest_win": 25.0,
-      "largest_loss": -25.0,
-      "win_pct": 0.545,
-      "games_above_500": 1,
-      "record": "6-5",
-      "opr": 57.83,
-      "owner_success_rate": 79.3,
-      "points_left_on_table_pct": 20.7,
-      "adjusted_opr": 0.933,
-      "league_avg_opr": 62.01
-    },
-    "G/G": {
-      "abbrev": "G/G",
-      "name": "GREG/GRIFFIN",
-      "wins": 5,
       "losses": 6,
       "ties": 0,
       "streak": {
         "type": "L",
         "count": 3
       },
-      "lineup_actual_points": 512.0,
-      "lineup_optimal_points": 728.0,
-      "points_left_on_table": 216.0,
-      "lineup_weeks": 11,
-      "total_points_for": 512.0,
-      "total_points_against": 569.0,
-      "point_differential": -57.0,
-      "ppg": 46.55,
-      "ppg_against": 51.73,
-      "avg_margin": -5.18,
-      "avg_rank": 7.0,
-      "std_dev": 10.42,
+      "lineup_actual_points": 670.0,
+      "lineup_optimal_points": 819.0,
+      "points_left_on_table": 149.0,
+      "lineup_weeks": 12,
+      "total_points_for": 670.0,
+      "total_points_against": 636.0,
+      "point_differential": 34.0,
+      "ppg": 55.83,
+      "ppg_against": 53.0,
+      "avg_margin": 2.83,
+      "avg_rank": 5.42,
+      "std_dev": 13.74,
+      "best_week": 83.0,
+      "worst_week": 37.0,
+      "best_week_num": 6,
+      "worst_week_num": 2,
+      "largest_win": 38.0,
+      "largest_loss": -28.0,
+      "win_pct": 0.5,
+      "games_above_500": 0,
+      "record": "6-6",
+      "opr": 66.91,
+      "owner_success_rate": 81.8,
+      "points_left_on_table_pct": 18.2,
+      "adjusted_opr": 1.088,
+      "league_avg_opr": 61.51
+    },
+    "G/G": {
+      "abbrev": "G/G",
+      "name": "GREG/GRIFFIN",
+      "wins": 6,
+      "losses": 6,
+      "ties": 0,
+      "streak": {
+        "type": "W",
+        "count": 1
+      },
+      "lineup_actual_points": 559.0,
+      "lineup_optimal_points": 782.0,
+      "points_left_on_table": 223.0,
+      "lineup_weeks": 12,
+      "total_points_for": 559.0,
+      "total_points_against": 611.0,
+      "point_differential": -52.0,
+      "ppg": 46.58,
+      "ppg_against": 50.92,
+      "avg_margin": -4.33,
+      "avg_rank": 6.75,
+      "std_dev": 9.93,
       "best_week": 62.0,
       "worst_week": 31.0,
       "best_week_num": 2,
       "worst_week_num": 9,
       "largest_win": 25.0,
       "largest_loss": -38.0,
-      "win_pct": 0.455,
-      "games_above_500": -1,
-      "record": "5-6",
-      "opr": 55.52,
-      "owner_success_rate": 70.3,
-      "points_left_on_table_pct": 29.7,
-      "adjusted_opr": 0.895,
-      "league_avg_opr": 62.01
+      "win_pct": 0.5,
+      "games_above_500": 0,
+      "record": "6-6",
+      "opr": 56.89,
+      "owner_success_rate": 71.5,
+      "points_left_on_table_pct": 28.5,
+      "adjusted_opr": 0.925,
+      "league_avg_opr": 61.51
     },
     "E/J": {
       "abbrev": "E/J",
       "name": "ERIC/JEFF",
       "wins": 4,
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
       "streak": {
-        "type": "W",
-        "count": 2
+        "type": "L",
+        "count": 1
       },
-      "lineup_actual_points": 476.0,
-      "lineup_optimal_points": 622.0,
-      "points_left_on_table": 146.0,
-      "lineup_weeks": 11,
-      "total_points_for": 476.0,
-      "total_points_against": 506.0,
-      "point_differential": -30.0,
-      "ppg": 43.27,
-      "ppg_against": 46.0,
-      "avg_margin": -2.73,
-      "avg_rank": 8.09,
-      "std_dev": 17.14,
+      "lineup_actual_points": 518.0,
+      "lineup_optimal_points": 671.0,
+      "points_left_on_table": 153.0,
+      "lineup_weeks": 12,
+      "total_points_for": 518.0,
+      "total_points_against": 553.0,
+      "point_differential": -35.0,
+      "ppg": 43.17,
+      "ppg_against": 46.08,
+      "avg_margin": -2.92,
+      "avg_rank": 8.0,
+      "std_dev": 16.34,
       "best_week": 75.0,
       "worst_week": 19.0,
       "best_week_num": 4,
       "worst_week_num": 3,
       "largest_win": 22.0,
       "largest_loss": -31.0,
-      "win_pct": 0.364,
-      "games_above_500": -3,
-      "record": "4-7",
-      "opr": 51.35,
-      "owner_success_rate": 76.5,
-      "points_left_on_table_pct": 23.5,
-      "adjusted_opr": 0.828,
-      "league_avg_opr": 62.01
+      "win_pct": 0.333,
+      "games_above_500": -4,
+      "record": "4-8",
+      "opr": 50.38,
+      "owner_success_rate": 77.2,
+      "points_left_on_table_pct": 22.8,
+      "adjusted_opr": 0.819,
+      "league_avg_opr": 61.51
     },
     "K/D": {
       "abbrev": "K/D",
       "name": "KIRK/DAVID",
       "wins": 3,
-      "losses": 8,
+      "losses": 9,
       "ties": 0,
       "streak": {
         "type": "L",
-        "count": 1
+        "count": 2
       },
-      "lineup_actual_points": 501.0,
-      "lineup_optimal_points": 677.0,
-      "points_left_on_table": 176.0,
-      "lineup_weeks": 11,
-      "total_points_for": 501.0,
-      "total_points_against": 584.0,
-      "point_differential": -83.0,
-      "ppg": 45.55,
-      "ppg_against": 53.09,
-      "avg_margin": -7.55,
-      "avg_rank": 8.27,
-      "std_dev": 13.66,
+      "lineup_actual_points": 517.0,
+      "lineup_optimal_points": 729.0,
+      "points_left_on_table": 212.0,
+      "lineup_weeks": 12,
+      "total_points_for": 517.0,
+      "total_points_against": 616.0,
+      "point_differential": -99.0,
+      "ppg": 43.08,
+      "ppg_against": 51.33,
+      "avg_margin": -8.25,
+      "avg_rank": 8.58,
+      "std_dev": 15.57,
       "best_week": 73.0,
-      "worst_week": 28.0,
+      "worst_week": 16.0,
       "best_week_num": 5,
-      "worst_week_num": 6,
+      "worst_week_num": 12,
       "largest_win": 16.0,
       "largest_loss": -26.0,
-      "win_pct": 0.273,
-      "games_above_500": -5,
-      "record": "3-8",
-      "opr": 51.16,
-      "owner_success_rate": 74.0,
-      "points_left_on_table_pct": 26.0,
-      "adjusted_opr": 0.825,
-      "league_avg_opr": 62.01
+      "win_pct": 0.25,
+      "games_above_500": -6,
+      "record": "3-9",
+      "opr": 46.84,
+      "owner_success_rate": 70.9,
+      "points_left_on_table_pct": 29.1,
+      "adjusted_opr": 0.761,
+      "league_avg_opr": 61.51
     },
     "ADA": {
       "abbrev": "ADA",
       "name": "ADAM",
       "wins": 3,
-      "losses": 8,
+      "losses": 9,
       "ties": 0,
       "streak": {
-        "type": "W",
+        "type": "L",
         "count": 1
       },
-      "lineup_actual_points": 446.0,
-      "lineup_optimal_points": 616.0,
-      "points_left_on_table": 170.0,
-      "lineup_weeks": 11,
-      "total_points_for": 446.0,
-      "total_points_against": 545.0,
-      "point_differential": -99.0,
-      "ppg": 40.55,
-      "ppg_against": 49.55,
-      "avg_margin": -9.0,
-      "avg_rank": 8.91,
-      "std_dev": 12.44,
+      "lineup_actual_points": 473.0,
+      "lineup_optimal_points": 666.0,
+      "points_left_on_table": 193.0,
+      "lineup_weeks": 12,
+      "total_points_for": 473.0,
+      "total_points_against": 617.0,
+      "point_differential": -144.0,
+      "ppg": 39.42,
+      "ppg_against": 51.42,
+      "avg_margin": -12.0,
+      "avg_rank": 9.08,
+      "std_dev": 12.49,
       "best_week": 62.0,
       "worst_week": 23.0,
       "best_week_num": 11,
       "worst_week_num": 8,
       "largest_win": 34.0,
-      "largest_loss": -38.0,
-      "win_pct": 0.273,
-      "games_above_500": -5,
-      "record": "3-8",
-      "opr": 45.46,
-      "owner_success_rate": 72.4,
-      "points_left_on_table_pct": 27.6,
-      "adjusted_opr": 0.733,
-      "league_avg_opr": 62.01
+      "largest_loss": -45.0,
+      "win_pct": 0.25,
+      "games_above_500": -6,
+      "record": "3-9",
+      "opr": 44.21,
+      "owner_success_rate": 71.0,
+      "points_left_on_table_pct": 29.0,
+      "adjusted_opr": 0.719,
+      "league_avg_opr": 61.51
     },
     "STL": {
       "abbrev": "STL",
       "name": "STEVE L.",
       "wins": 1,
-      "losses": 10,
+      "losses": 11,
       "ties": 0,
       "streak": {
         "type": "L",
-        "count": 6
+        "count": 7
       },
-      "lineup_actual_points": 460.0,
-      "lineup_optimal_points": 566.0,
+      "lineup_actual_points": 488.0,
+      "lineup_optimal_points": 594.0,
       "points_left_on_table": 106.0,
-      "lineup_weeks": 11,
-      "total_points_for": 460.0,
-      "total_points_against": 598.0,
-      "point_differential": -138.0,
-      "ppg": 41.82,
-      "ppg_against": 54.36,
-      "avg_margin": -12.55,
-      "avg_rank": 8.73,
-      "std_dev": 20.19,
+      "lineup_weeks": 12,
+      "total_points_for": 488.0,
+      "total_points_against": 633.0,
+      "point_differential": -145.0,
+      "ppg": 40.67,
+      "ppg_against": 52.75,
+      "avg_margin": -12.08,
+      "avg_rank": 8.83,
+      "std_dev": 19.66,
       "best_week": 95.0,
       "worst_week": 25.0,
       "best_week_num": 5,
       "worst_week_num": 9,
       "largest_win": 51.0,
       "largest_loss": -37.0,
-      "win_pct": 0.091,
-      "games_above_500": -9,
-      "record": "1-10",
-      "opr": 47.64,
-      "owner_success_rate": 81.3,
-      "points_left_on_table_pct": 18.7,
-      "adjusted_opr": 0.768,
-      "league_avg_opr": 62.01
+      "win_pct": 0.083,
+      "games_above_500": -10,
+      "record": "1-11",
+      "opr": 46.83,
+      "owner_success_rate": 82.2,
+      "points_left_on_table_pct": 17.8,
+      "adjusted_opr": 0.761,
+      "league_avg_opr": 61.51
     }
   },
   "playoffs": null,
@@ -31007,7 +33845,7 @@
       "2023": 15,
       "2024": 15,
       "2025": 17,
-      "2026": 11
+      "2026": 12
     },
     "player_records": {
       "most_points": [
@@ -31091,6 +33929,17 @@
       }
     ],
     "head_to_head": [
+      {
+        "team1": "AND",
+        "team2": "W/B",
+        "team1_wins": 2,
+        "team2_wins": 7,
+        "ties": 0,
+        "team1_pf": 406.0,
+        "team2_pf": 465.0,
+        "games": 9,
+        "leader": "W/B"
+      },
       {
         "team1": "ADA",
         "team2": "J/M",
@@ -31180,15 +34029,15 @@
         "leader": "KEV"
       },
       {
-        "team1": "AND",
-        "team2": "W/B",
-        "team1_wins": 2,
-        "team2_wins": 6,
+        "team1": "JOH",
+        "team2": "KAM",
+        "team1_wins": 3,
+        "team2_wins": 4,
         "ties": 0,
-        "team1_pf": 361.0,
-        "team2_pf": 406.0,
-        "games": 8,
-        "leader": "W/B"
+        "team1_pf": 392.0,
+        "team2_pf": 405.0,
+        "games": 7,
+        "leader": "KAM"
       },
       {
         "team1": "AND",
@@ -31301,6 +34150,17 @@
         "leader": "STL"
       },
       {
+        "team1": "ADA",
+        "team2": "KEV",
+        "team1_wins": 2,
+        "team2_wins": 5,
+        "ties": 0,
+        "team1_pf": 288.0,
+        "team2_pf": 347.0,
+        "games": 7,
+        "leader": "KEV"
+      },
+      {
         "team1": "G/G",
         "team2": "W/B",
         "team1_wins": 4,
@@ -31378,6 +34238,17 @@
         "leader": "E/J"
       },
       {
+        "team1": "J/M",
+        "team2": "K/D",
+        "team1_wins": 3,
+        "team2_wins": 4,
+        "ties": 0,
+        "team1_pf": 308.0,
+        "team2_pf": 401.0,
+        "games": 7,
+        "leader": "K/D"
+      },
+      {
         "team1": "K/D",
         "team2": "W/B",
         "team1_wins": 1,
@@ -31387,17 +34258,6 @@
         "team2_pf": 340.0,
         "games": 6,
         "leader": "W/B"
-      },
-      {
-        "team1": "JOH",
-        "team2": "KAM",
-        "team1_wins": 2,
-        "team2_wins": 4,
-        "ties": 0,
-        "team1_pf": 328.0,
-        "team2_pf": 360.0,
-        "games": 6,
-        "leader": "KAM"
       },
       {
         "team1": "KAM",
@@ -31466,15 +34326,15 @@
         "leader": "JOH"
       },
       {
-        "team1": "ADA",
-        "team2": "KEV",
+        "team1": "E/J",
+        "team2": "G/G",
         "team1_wins": 2,
-        "team2_wins": 4,
-        "ties": 0,
-        "team1_pf": 261.0,
-        "team2_pf": 275.0,
+        "team2_wins": 3,
+        "ties": 1,
+        "team1_pf": 237.0,
+        "team2_pf": 283.0,
         "games": 6,
-        "leader": "KEV"
+        "leader": "G/G"
       },
       {
         "team1": "JOH",
@@ -31565,6 +34425,17 @@
         "leader": "E/J"
       },
       {
+        "team1": "D/J",
+        "team2": "STL",
+        "team1_wins": 3,
+        "team2_wins": 3,
+        "ties": 0,
+        "team1_pf": 262.0,
+        "team2_pf": 262.0,
+        "games": 6,
+        "leader": null
+      },
+      {
         "team1": "KAM",
         "team2": "KEV",
         "team1_wins": 3,
@@ -31629,17 +34500,6 @@
         "team2_pf": 242.0,
         "games": 6,
         "leader": "AND"
-      },
-      {
-        "team1": "J/M",
-        "team2": "K/D",
-        "team1_wins": 2,
-        "team2_wins": 4,
-        "ties": 0,
-        "team1_pf": 276.0,
-        "team2_pf": 385.0,
-        "games": 6,
-        "leader": "K/D"
       },
       {
         "team1": "ADA",
@@ -31708,17 +34568,6 @@
         "leader": "W/B"
       },
       {
-        "team1": "E/J",
-        "team2": "G/G",
-        "team1_wins": 2,
-        "team2_wins": 2,
-        "ties": 1,
-        "team1_pf": 195.0,
-        "team2_pf": 236.0,
-        "games": 5,
-        "leader": null
-      },
-      {
         "team1": "AND",
         "team2": "KAM",
         "team1_wins": 1,
@@ -31772,17 +34621,6 @@
         "team2_pf": 231.0,
         "games": 5,
         "leader": "K/D"
-      },
-      {
-        "team1": "D/J",
-        "team2": "STL",
-        "team1_wins": 2,
-        "team2_wins": 3,
-        "ties": 0,
-        "team1_pf": 227.0,
-        "team2_pf": 234.0,
-        "games": 5,
-        "leader": "STL"
       },
       {
         "team1": "AND",
@@ -34208,12 +37046,12 @@
       "TB": {
         "opponent": "CAR",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "CAR": {
         "opponent": "TB",
         "is_home": false,
-        "final": false
+        "final": true
       }
     },
     "13": {
