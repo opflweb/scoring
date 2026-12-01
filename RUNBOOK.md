@@ -62,6 +62,11 @@ Check for these:
 
 ## 3. Commit and push the workbook
 
+You can push a numbered download such as `OPFL Scoring 2026 (11).xlsx` in the
+repository root. The scoring workflow replaces `OPFL Scoring 2026.xlsx` with
+the highest-numbered copy, removes any lower-numbered copies, and commits the
+replacement with the scores.
+
 ```bash
 git add "OPFL Scoring 2026.xlsx"
 git commit -m "Week 4 lineups"

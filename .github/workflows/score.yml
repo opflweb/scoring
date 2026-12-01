@@ -84,6 +84,10 @@ jobs:
         if: steps.check_window.outputs.in_window == 'true'
         run: uv sync --frozen --extra dev
 
+      - name: Promote latest scoring workbook
+        if: steps.check_window.outputs.in_window == 'true'
+        run: python scripts/promote_workbook.py "$WORKBOOK"
+
       - name: Check web/app.js syntax
         if: steps.check_window.outputs.in_window == 'true'
         run: node --check web/app.js
@@ -108,6 +112,7 @@ jobs:
 
       - name: Run autoscorer (workbook-based for 2026+)
         if: steps.check_window.outputs.in_window == 'true'
+        shell: bash
         run: |
           WEEK=${{ steps.week.outputs.week }}
           uv run --frozen python autoscorer.py --excel "${{ env.WORKBOOK }}" --week $WEEK --season ${{ env.SEASON }} | tee scoring_output.txt
@@ -127,7 +132,7 @@ jobs:
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add web/data.json web/images/ data/
+          git add -A -- web/data.json web/images/ data/ ":(top,glob)${WORKBOOK%.xlsx}*.xlsx"
           if git diff --staged --quiet; then
             echo "No changes to commit"
           else
