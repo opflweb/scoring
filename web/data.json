@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T18:07:53.947141Z",
+  "updated_at": "2026-12-06T21:36:50.406935Z",
   "season": 2026,
   "current_week": 13,
   "regular_season_weeks": 15,
@@ -37068,72 +37068,72 @@
       "ATL": {
         "opponent": "DET",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "DET": {
         "opponent": "ATL",
         "is_home": false,
-        "final": false
+        "final": true
       },
       "CHI": {
         "opponent": "JAX",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "JAX": {
         "opponent": "CHI",
         "is_home": false,
-        "final": false
+        "final": true
       },
       "CLE": {
         "opponent": "CIN",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "CIN": {
         "opponent": "CLE",
         "is_home": false,
-        "final": false
+        "final": true
       },
       "NO": {
         "opponent": "GB",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "GB": {
         "opponent": "NO",
         "is_home": false,
-        "final": false
+        "final": true
       },
       "NYG": {
         "opponent": "SF",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "SF": {
         "opponent": "NYG",
         "is_home": false,
-        "final": false
+        "final": true
       },
       "TB": {
         "opponent": "LAC",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "LAC": {
         "opponent": "TB",
         "is_home": false,
-        "final": false
+        "final": true
       },
       "TEN": {
         "opponent": "WAS",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "WAS": {
         "opponent": "TEN",
         "is_home": false,
-        "final": false
+        "final": true
       },
       "ARI": {
         "opponent": "PHI",
