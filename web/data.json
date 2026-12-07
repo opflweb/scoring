@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T21:36:50.406935Z",
+  "updated_at": "2026-12-07T02:53:55.250099Z",
   "season": 2026,
   "current_week": 13,
   "regular_season_weeks": 15,
@@ -37138,42 +37138,42 @@
       "ARI": {
         "opponent": "PHI",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "PHI": {
         "opponent": "ARI",
         "is_home": false,
-        "final": false
+        "final": true
       },
       "DEN": {
         "opponent": "MIA",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "MIA": {
         "opponent": "DEN",
         "is_home": false,
-        "final": false
+        "final": true
       },
       "MIN": {
         "opponent": "CAR",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "CAR": {
         "opponent": "MIN",
         "is_home": false,
-        "final": false
+        "final": true
       },
       "NE": {
         "opponent": "BUF",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "BUF": {
         "opponent": "NE",
         "is_home": false,
-        "final": false
+        "final": true
       },
       "PIT": {
         "opponent": "HOU",
