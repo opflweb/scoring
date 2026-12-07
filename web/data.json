@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T03:43:52.479788Z",
+  "updated_at": "2026-12-07T08:46:47.157432Z",
   "season": 2026,
   "current_week": 13,
   "regular_season_weeks": 15,
@@ -37178,12 +37178,12 @@
       "PIT": {
         "opponent": "HOU",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "HOU": {
         "opponent": "PIT",
         "is_home": false,
-        "final": false
+        "final": true
       },
       "SEA": {
         "opponent": "DAL",
