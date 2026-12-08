@@ -1,8 +1,8 @@
 {
   "season": 2026,
   "week": 13,
-  "final": false,
-  "scored_at": "2026-12-07T23:11:42.434280Z",
+  "final": true,
+  "scored_at": "2026-12-08T13:41:54.142326Z",
   "has_scores": true,
   "pairings": [
     [
@@ -259,7 +259,7 @@
         }
       ],
       "total_score": 41.0,
-      "score_rank": 6
+      "score_rank": 8
     },
     {
       "name": "STEVE L.",
@@ -479,7 +479,7 @@
         }
       ],
       "total_score": 41.0,
-      "score_rank": 7
+      "score_rank": 9
     },
     {
       "name": "JOHN",
@@ -502,10 +502,14 @@
           "name": "Dak Prescott",
           "nfl_team": "DAL",
           "position": "QB",
-          "score": 0.0,
+          "score": 3.0,
           "starter": false,
-          "found": false,
-          "breakdown": {}
+          "found": true,
+          "breakdown": {
+            "touchdowns": 6,
+            "interceptions": -2,
+            "fumbles_lost": -1
+          }
         },
         {
           "name": "Cam Ward",
@@ -705,7 +709,7 @@
         }
       ],
       "total_score": 44.0,
-      "score_rank": 5
+      "score_rank": 7
     },
     {
       "name": "KEVIN",
@@ -868,10 +872,13 @@
           "name": "Brandon Aubrey",
           "nfl_team": "DAL",
           "position": "K",
-          "score": 0.0,
+          "score": 2.0,
           "starter": true,
-          "found": false,
-          "breakdown": {}
+          "found": true,
+          "breakdown": {
+            "pat_made": 1,
+            "fg_1_29": 1
+          }
         },
         {
           "name": "Chris Boswell",
@@ -933,8 +940,8 @@
           }
         }
       ],
-      "total_score": 57.0,
-      "score_rank": 2
+      "total_score": 59.0,
+      "score_rank": 1
     },
     {
       "name": "DANNY/JOEY",
@@ -1057,7 +1064,7 @@
           "position": "WR",
           "score": 0.0,
           "starter": false,
-          "found": false,
+          "found": true,
           "breakdown": {}
         },
         {
@@ -1164,7 +1171,7 @@
         }
       ],
       "total_score": 47.0,
-      "score_rank": 4
+      "score_rank": 5
     },
     {
       "name": "GREG/GRIFFIN",
@@ -1247,7 +1254,7 @@
           "position": "WR",
           "score": 0.0,
           "starter": true,
-          "found": false,
+          "found": true,
           "breakdown": {}
         },
         {
@@ -1317,10 +1324,16 @@
           "name": "Jason Myers",
           "nfl_team": "SEA",
           "position": "K",
-          "score": 0.0,
+          "score": 8.0,
           "starter": false,
-          "found": false,
-          "breakdown": {}
+          "found": true,
+          "breakdown": {
+            "pat_made": 3,
+            "pat_missed": -1,
+            "fg_1_29": 1,
+            "fg_30_39": 2,
+            "fg_40_49": 3
+          }
         },
         {
           "name": "Cairo Santos",
@@ -1340,10 +1353,15 @@
           "name": "Seattle",
           "nfl_team": "SEA",
           "position": "DF",
-          "score": 0.0,
+          "score": 12.0,
           "starter": true,
-          "found": false,
-          "breakdown": {}
+          "found": true,
+          "breakdown": {
+            "points_allowed": 4,
+            "interceptions": 4,
+            "fumble_recoveries": 2,
+            "sacks": 2
+          }
         },
         {
           "name": "Tampa Bay",
@@ -1379,8 +1397,8 @@
           }
         }
       ],
-      "total_score": 33.0,
-      "score_rank": 9
+      "total_score": 45.0,
+      "score_rank": 6
     },
     {
       "name": "ERIC/JEFF",
@@ -1434,7 +1452,7 @@
           "position": "RB",
           "score": 0.0,
           "starter": true,
-          "found": false,
+          "found": true,
           "breakdown": {}
         },
         {
@@ -1589,11 +1607,11 @@
           "name": "Mike Macdonald",
           "nfl_team": "SEA",
           "position": "HC",
-          "score": 0.0,
+          "score": 4,
           "starter": true,
           "found": true,
           "breakdown": {
-            "loss": 0
+            "home_favorite_win": 4
           }
         },
         {
@@ -1608,7 +1626,7 @@
           }
         }
       ],
-      "total_score": 23.0,
+      "total_score": 27.0,
       "score_rank": 11
     },
     {
@@ -1634,7 +1652,7 @@
           "position": "QB",
           "score": 0.0,
           "starter": false,
-          "found": false,
+          "found": true,
           "breakdown": {}
         },
         {
@@ -1846,7 +1864,7 @@
         }
       ],
       "total_score": 48.0,
-      "score_rank": 3
+      "score_rank": 4
     },
     {
       "name": "WES/BILL",
@@ -2158,7 +2176,7 @@
           "position": "WR",
           "score": 0.0,
           "starter": true,
-          "found": false,
+          "found": true,
           "breakdown": {}
         },
         {
@@ -2347,10 +2365,13 @@
           "name": "Zach Charbonnet",
           "nfl_team": "SEA",
           "position": "RB",
-          "score": 0.0,
+          "score": 15.0,
           "starter": true,
-          "found": false,
-          "breakdown": {}
+          "found": true,
+          "breakdown": {
+            "rushing_yards": 3,
+            "touchdowns": 12
+          }
         },
         {
           "name": "Jonathan Brooks",
@@ -2385,10 +2406,13 @@
           "name": "CeeDee Lamb",
           "nfl_team": "DAL",
           "position": "WR",
-          "score": 0.0,
+          "score": 8.0,
           "starter": true,
-          "found": false,
-          "breakdown": {}
+          "found": true,
+          "breakdown": {
+            "receiving_yards": 2,
+            "touchdowns": 6
+          }
         },
         {
           "name": "Malik Nabers",
@@ -2539,8 +2563,8 @@
           }
         }
       ],
-      "total_score": 35.0,
-      "score_rank": 8
+      "total_score": 58.0,
+      "score_rank": 2
     },
     {
       "name": "ADAM",
@@ -2690,10 +2714,12 @@
           "name": "AJ Barner",
           "nfl_team": "SEA",
           "position": "TE",
-          "score": 0.0,
+          "score": 12.0,
           "starter": false,
-          "found": false,
-          "breakdown": {}
+          "found": true,
+          "breakdown": {
+            "touchdowns": 12
+          }
         },
         {
           "name": "Harrison Butker",
@@ -2735,10 +2761,14 @@
           "name": "Dallas",
           "nfl_team": "DAL",
           "position": "DF",
-          "score": 0.0,
+          "score": 0,
           "starter": false,
-          "found": false,
-          "breakdown": {}
+          "found": true,
+          "breakdown": {
+            "points_allowed": -6,
+            "sacks": 1,
+            "floor_applied": true
+          }
         },
         {
           "name": "Brian Schottenheimer",
@@ -2764,7 +2794,7 @@
         }
       ],
       "total_score": 58.0,
-      "score_rank": 1
+      "score_rank": 3
     }
   ]
 }
