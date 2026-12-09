@@ -1168,6 +1168,12 @@ def main():
     )
     data['pending_trades'] = load_pending_trades()
 
+    history_path = project_dir / 'data' / 'history.json'
+    if history_path.exists():
+        print('Loading championship history...')
+        with open(history_path) as f:
+            data['history'] = json.load(f)
+
     draft_picks_path = project_dir / 'OPFL Draft & Future Traded Picks.xlsx'
     if draft_picks_path.exists():
         print('Parsing draft picks...')

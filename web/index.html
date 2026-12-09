@@ -3,34 +3,95 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Oakland Perennial Football League</title>
+    <meta name="description" content="Follow OPFL matchups, standings, rosters, records, drafts, and league history.">
+    <meta name="theme-color" content="#0f1114">
+    <title>OPFL · Oakland Perennial Football League</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=JetBrains+Mono:wght@400;600&family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="container">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <div class="app-spinner" id="app-spinner">
+        <div class="app-spinner-ring" aria-hidden="true"></div>
+        <span>Loading OPFL season data…</span>
+    </div>
+    <div class="container" id="app-container" aria-busy="true">
         <header>
-            <div class="logo">Oakland Perennial Football League</div>
-            <div class="season-badge" id="season-badge">2026 SEASON</div>
-            <div class="updated" id="updated-time"></div>
+            <a class="league-mark" href="#home" data-route="#home" aria-label="OPFL home">OPFL</a>
+            <div class="league-heading">
+                <a class="logo" href="#home" data-route="#home">Oakland Perennial Football League</a>
+                <div class="league-meta">
+                    <div class="season-selector">
+                        <button class="season-badge" id="season-badge" type="button" aria-expanded="false" aria-controls="season-dropdown">2026 Season</button>
+                        <div class="season-dropdown" id="season-dropdown" role="group" aria-label="Available seasons"></div>
+                    </div>
+                    <div class="updated" id="updated-time"></div>
+                </div>
+            </div>
         </header>
 
-        <nav>
-            <button class="nav-btn active" data-section="matchups">Matchups</button>
-            <button class="nav-btn" data-section="schedule">Schedule</button>
-            <button class="nav-btn" data-section="standings">Standings</button>
-            <button class="nav-btn" data-section="stats">Leaders</button>
-            <button class="nav-btn" data-section="teams">Teams</button>
-            <button class="nav-btn" data-section="rules">Rules</button>
-            <button class="nav-btn" data-section="history">History</button>
-            <button class="nav-btn" data-section="banners">Banner Room</button>
+        <nav id="primary-nav" aria-label="Primary navigation">
+            <a class="nav-btn nav-primary active" data-section="home" data-route="#home" href="#home">Home</a>
+            <a class="nav-btn nav-primary" data-section="matchups" data-route="#matchups/week" href="#matchups/week">Matchups</a>
+            <a class="nav-btn nav-primary" data-section="standings" data-route="#standings/table" href="#standings/table">Standings</a>
+            <a class="nav-btn nav-primary" data-section="stats" data-route="#stats/leaders" href="#stats/leaders">Stats</a>
+            <a class="nav-btn nav-primary" data-section="teams" data-route="#teams/roster" href="#teams/roster">Teams</a>
+            <div class="nav-more" id="nav-more">
+                <button class="nav-more-toggle" id="nav-more-toggle" type="button" aria-expanded="false" aria-controls="nav-more-menu">
+                    <span>More</span><span class="nav-more-chevron" aria-hidden="true"></span>
+                </button>
+                <div class="nav-more-menu" id="nav-more-menu" aria-label="More destinations">
+                    <a class="nav-btn" data-section="history" data-route="#league/records" href="#league/records">League</a>
+                    <a class="nav-btn" data-section="drafts" data-route="#drafts/picks" href="#drafts/picks">Drafts</a>
+                    <a class="nav-btn" data-section="rules" data-route="#league/rules" href="#league/rules">Rules</a>
+                </div>
+            </div>
         </nav>
 
-        <main>
+        <main id="main-content" tabindex="-1">
+            <section id="home" class="section active">
+                <div class="home-container">
+                    <div class="home-intro">
+                        <div>
+                            <span class="eyebrow">Oakland Perennial Football League</span>
+                            <h1 id="home-title">The season at a glance</h1>
+                            <p id="home-subtitle">Scores, standings, rosters, and league history in one place.</p>
+                        </div>
+                        <a class="text-link" href="#matchups/week" data-route="#matchups/week">Open matchup center →</a>
+                    </div>
+                    <div class="home-dashboard">
+                        <section class="home-card home-card-wide">
+                            <div class="home-card-heading"><h2>This week’s matchups</h2><span id="home-week-status" class="status-chip"></span></div>
+                            <div id="home-matchups"></div>
+                            <div class="home-card-footer"><a href="#matchups/week" data-route="#matchups/week">View full matchup center →</a></div>
+                        </section>
+                        <section class="home-card">
+                            <div class="home-card-heading"><h2>Standings</h2><span id="home-standings-as-of" class="muted"></span></div>
+                            <div id="home-standings"></div>
+                            <div class="home-card-footer"><a href="#standings/table" data-route="#standings/table">View standings →</a></div>
+                        </section>
+                        <section class="home-card">
+                            <div class="home-card-heading"><h2>League pulse</h2></div>
+                            <div id="home-pulse" class="metric-grid"></div>
+                        </section>
+                        <section class="home-card home-card-wide" id="home-recap-card">
+                            <div class="home-card-heading"><h2 id="home-recap-title">Last completed week</h2><span id="home-recap-week" class="muted"></span></div>
+                            <div id="home-recap"></div>
+                        </section>
+                    </div>
+                </div>
+            </section>
+
             <!-- Matchups Section -->
-            <section id="matchups" class="section active">
+            <section id="matchups" class="section">
+                <div class="page-heading"><div><span class="eyebrow">OPFL / MATCHUPS</span><h1>Matchup center</h1></div></div>
+                <div class="subnav" role="tablist" aria-label="Matchup views">
+                    <a class="subnav-btn active" data-route="#matchups/week" href="#matchups/week">Week view</a>
+                    <a class="subnav-btn" data-route="#matchups/preview" href="#matchups/preview">Preview / recap</a>
+                    <a class="subnav-btn" data-route="#matchups/schedule" href="#matchups/schedule">Schedule</a>
+                </div>
                 <div class="week-selector" id="week-selector"></div>
                 
                 <!-- Playoff Bracket (shown for weeks 16-17) -->
@@ -59,12 +120,18 @@
                         Loading...
                     </div>
                 </div>
+                <div class="subview-panel" id="matchups-preview-container" hidden></div>
             </section>
 
             <!-- Schedule Section -->
             <section id="schedule" class="section">
                 <div class="schedule-container">
-                    <h2 class="section-title" id="schedule-title">2026 SEASON SCHEDULE &amp; PLAYOFFS</h2>
+                    <div class="page-heading"><div><span class="eyebrow">OPFL / CALENDAR</span><h1 id="schedule-title">2026 Season Schedule &amp; Playoffs</h1></div></div>
+                    <div class="subnav" role="tablist" aria-label="Schedule views">
+                        <a class="subnav-btn" data-route="#matchups/week" href="#matchups/week">Week view</a>
+                        <a class="subnav-btn" data-route="#matchups/preview" href="#matchups/preview">Preview / recap</a>
+                        <a class="subnav-btn active" data-route="#matchups/schedule" href="#matchups/schedule">Schedule</a>
+                    </div>
                     <div class="schedule-grid" id="schedule-container">
                         <div class="loading">
                             <div class="loading-spinner"></div>
@@ -76,6 +143,11 @@
 
             <!-- Standings Section -->
             <section id="standings" class="section">
+                <div class="page-heading"><div><span class="eyebrow">OPFL / TABLE</span><h1>Standings</h1></div></div>
+                <div class="subnav" role="tablist" aria-label="Standings views">
+                    <a class="subnav-btn active" data-route="#standings/table" href="#standings/table">Table</a>
+                    <a class="subnav-btn" data-route="#standings/machine" href="#standings/machine">Playoff machine</a>
+                </div>
                 <div id="standings-container">
                     <div class="loading">
                         <div class="loading-spinner"></div>
@@ -83,10 +155,17 @@
         </div>
         </div>
                 <div id="playoff-odds-card" style="display: none;"></div>
+                <div id="playoff-machine-container" class="subview-panel" hidden></div>
             </section>
 
             <!-- Stats / Leaders Section -->
             <section id="stats" class="section">
+                <div class="page-heading"><div><span class="eyebrow">OPFL / ANALYTICS</span><h1>Stats</h1></div></div>
+                <div class="subnav" role="tablist" aria-label="Statistics views">
+                    <a class="subnav-btn active" data-route="#stats/leaders" href="#stats/leaders">Player leaders</a>
+                    <a class="subnav-btn" data-route="#stats/team" href="#stats/team">Team stats</a>
+                    <a class="subnav-btn" data-route="#stats/lineups" href="#stats/lineups">Lineups</a>
+                </div>
                 <div class="stats-position-selector" id="stats-position-selector" role="tablist"></div>
                 <div id="stats-leaders-container">
                     <div class="loading">
@@ -95,12 +174,23 @@
                     </div>
                 </div>
                 <div id="team-stats-container"></div>
+                <div id="lineups-container" class="subview-panel" hidden></div>
             </section>
 
             <!-- Teams Section -->
             <section id="teams" class="section">
+                <div class="page-heading"><div><span class="eyebrow">OPFL / FRANCHISES</span><h1>Teams</h1></div></div>
+                <div class="subnav" role="tablist" aria-label="Team views">
+                    <a class="subnav-btn active" data-route="#teams/roster" href="#teams/roster">Roster</a>
+                    <a class="subnav-btn" data-route="#teams/all-rosters" href="#teams/all-rosters">All rosters</a>
+                    <a class="subnav-btn" data-route="#teams/compare" href="#teams/compare">Compare teams</a>
+                    <a class="subnav-btn" data-route="#teams/history" href="#teams/history">Team history</a>
+                </div>
                 <div class="team-selector" id="team-selector"></div>
                 <div id="team-roster-container"></div>
+                <div id="all-rosters-container" class="subview-panel" hidden></div>
+                <div id="compare-container" class="subview-panel" hidden></div>
+                <div id="team-history-container" class="subview-panel" hidden></div>
             </section>
 
             <!-- Rules Section -->
@@ -269,6 +359,13 @@
             <!-- History Section -->
             <section id="history" class="section">
                 <div class="history-container">
+                    <div class="page-heading"><div><span class="eyebrow">OPFL / LEAGUE</span><h1>League archive</h1></div></div>
+                    <div class="subnav" role="tablist" aria-label="League views">
+                        <a class="subnav-btn active" data-route="#league/records" href="#league/records">Hall of Fame</a>
+                        <a class="subnav-btn" data-route="#league/champions" href="#league/champions">Champions</a>
+                        <a class="subnav-btn" data-route="#league/rules" href="#league/rules">Rules</a>
+                        <a class="subnav-btn" data-route="#league/banners" href="#league/banners">Banners</a>
+                    </div>
                     <h2 class="section-title">OPFL Championship History</h2>
                     <p class="history-subtitle">37 Seasons of Oakland Bowl Glory (1988-2024)</p>
                     
@@ -335,12 +432,21 @@
 
             <!-- Banner Room Section -->
             <section id="banners" class="section">
+                <div class="page-heading"><div><span class="eyebrow">OPFL / ARCHIVE</span><h1>Championship banners</h1></div></div>
                 <div class="banners-grid" id="banners-container">
                     <div class="loading">
                         <div class="loading-spinner"></div>
                         Loading banners...
         </div>
                     </div>
+            </section>
+
+            <section id="drafts" class="section">
+                <div class="page-heading"><div><span class="eyebrow">OPFL / DRAFTS</span><h1>Draft assets</h1><p>Future picks and ownership across the league.</p></div></div>
+                <div class="subnav" role="tablist" aria-label="Draft views">
+                    <a class="subnav-btn active" data-route="#drafts/picks" href="#drafts/picks">Pick tracker</a>
+                </div>
+                <div id="drafts-container"></div>
             </section>
         </main>
     </div>

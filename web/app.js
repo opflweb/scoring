@@ -1,6 +1,11 @@
         let data = null;
         let currentWeek = 1;
         let currentTeam = null;
+        let activeRoute = '#home';
+        let compareTeamA = null;
+        let compareTeamB = null;
+        let compareScope = 'season';
+        let selectedHistorySeason = null;
 
         // Team numbers used by the printed OPFL schedule. Overridden by
         // data.team_number_map when the export provides one.
@@ -210,43 +215,32 @@
             try {
                 const response = await fetch('data.json');
                 data = await response.json();
-                // Default to the most recent week that has data
                 const availableWeeks = (data.weeks || []).map(w => w.week);
-                currentWeek = availableWeeks.length > 0 ? Math.max(...availableWeeks) : 1;
+                currentWeek = data.current_week || (availableWeeks.length > 0 ? Math.max(...availableWeeks) : 1);
                 initApp();
             } catch (error) {
                 console.error('Error loading data:', error);
-                document.getElementById('matchups-container').innerHTML = 
-                    '<div class="loading">Error loading data. Please refresh.</div>';
+                const spinner = document.getElementById('app-spinner');
+                if (spinner) spinner.innerHTML = '<strong>Couldn’t load league data.</strong><span>Refresh to try again.</span>';
             }
         }
 
         function initApp() {
-            // Season labels
             if (data.season) {
-                document.getElementById('season-badge').textContent = `${data.season} SEASON`;
-                document.getElementById('schedule-title').textContent = `${data.season} SEASON SCHEDULE & PLAYOFFS`;
+                document.getElementById('season-badge').textContent = `${data.season} Season`;
+                document.getElementById('schedule-title').textContent = `${data.season} Season Schedule & Playoffs`;
                 document.getElementById('rules-title').textContent = `${data.season} OPFL Scoring and Rules`;
             }
 
-            // Update timestamp
             if (data.updated_at) {
                 const date = new Date(data.updated_at);
                 document.getElementById('updated-time').textContent = 
-                    `Updated: ${date.toLocaleDateString()} ${date.toLocaleTimeString()}`;
+                    `Updated ${date.toLocaleDateString()} ${date.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}`;
             }
 
-            // Navigation
-            document.querySelectorAll('.nav-btn').forEach(btn => {
-                btn.addEventListener('click', () => {
-                    document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
-                    document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
-                    btn.classList.add('active');
-                    document.getElementById(btn.dataset.section).classList.add('active');
-                });
-            });
-            
+            initRouter();
             initPlayerModal();
+            initSeasonSelector();
 
             renderWeekSelector();
             renderMatchups();
@@ -258,23 +252,194 @@
             renderTeamSelector();
             renderHistory();
             renderBanners();
+            renderHomeDashboard();
+            renderAllRosters();
+            renderCompareTeams();
+            renderLineups();
+            renderDrafts();
+            renderPlayoffMachine();
+            document.getElementById('app-container')?.setAttribute('aria-busy', 'false');
+            document.getElementById('app-spinner')?.classList.add('loaded');
+            applyRoute(window.location.hash || '#home');
+        }
+
+        function initRouter() {
+            const navMore = document.getElementById('nav-more');
+            const navMoreToggle = document.getElementById('nav-more-toggle');
+            navMoreToggle?.addEventListener('click', () => {
+                const open = navMore.classList.toggle('open');
+                navMoreToggle.setAttribute('aria-expanded', String(open));
+            });
+
+            document.addEventListener('click', event => {
+                const routeLink = event.target.closest('[data-route]');
+                if (routeLink) {
+                    const route = routeLink.dataset.route;
+                    if (route && route !== window.location.hash) {
+                        event.preventDefault();
+                        window.location.hash = route;
+                    }
+                    navMore?.classList.remove('open');
+                    navMoreToggle?.setAttribute('aria-expanded', 'false');
+                }
+            });
+            window.addEventListener('hashchange', () => applyRoute(window.location.hash || '#home'));
+            document.addEventListener('keydown', event => {
+                if (event.key === 'Escape') {
+                    navMore?.classList.remove('open');
+                    navMoreToggle?.setAttribute('aria-expanded', 'false');
+                }
+            });
+        }
+
+        function routeParts(hash) {
+            return String(hash || '#home').replace(/^#/, '').split('/').filter(Boolean);
+        }
+
+        function applyRoute(hash) {
+            const parts = routeParts(hash);
+            activeRoute = hash || '#home';
+            const root = parts[0] || 'home';
+            const section = root === 'league' ? 'history' : root;
+            document.querySelectorAll('.section').forEach(item => item.classList.toggle('active', item.id === section));
+            document.querySelectorAll('.nav-btn[data-section]').forEach(btn => {
+                const isActive = btn.dataset.section === section;
+                btn.classList.toggle('active', isActive);
+                if (isActive && btn.tagName === 'A') btn.setAttribute('aria-current', 'page');
+                else btn.removeAttribute('aria-current');
+            });
+
+            const subview = parts[1] || defaultSubview(root);
+            document.querySelectorAll('.subnav-btn').forEach(btn => {
+                btn.classList.toggle('active', btn.dataset.route === hash || btn.dataset.route === `#${root}/${subview}`);
+            });
+            document.querySelectorAll('.subview-panel').forEach(panel => { panel.hidden = true; });
+
+            if (root === 'home') {
+                renderHomeDashboard();
+            } else if (root === 'matchups') {
+                if (subview === 'schedule') {
+                    showSectionOnly('schedule');
+                    renderSchedule();
+                } else if (subview === 'preview') {
+                    renderMatchupPreview();
+                } else {
+                    showSectionOnly('matchups');
+                    renderMatchups();
+                }
+            } else if (root === 'standings') {
+                showSectionOnly('standings');
+                if (subview === 'machine') {
+                    document.getElementById('standings-container').style.display = 'none';
+                    document.getElementById('playoff-odds-card').style.display = 'none';
+                    document.getElementById('playoff-machine-container').hidden = false;
+                    renderPlayoffMachine();
+                } else {
+                    document.getElementById('standings-container').style.display = '';
+                    document.getElementById('playoff-machine-container').hidden = true;
+                    renderStandings();
+                    renderPlayoffOdds();
+                }
+            } else if (root === 'teams') {
+                showSectionOnly('teams');
+                document.getElementById('team-roster-container').style.display = subview === 'roster' ? '' : 'none';
+                document.getElementById('team-selector').style.display = subview === 'roster' ? '' : 'none';
+                document.getElementById('all-rosters-container').hidden = subview !== 'all-rosters';
+                document.getElementById('compare-container').hidden = subview !== 'compare';
+                document.getElementById('team-history-container').hidden = subview !== 'history';
+                if (subview === 'all-rosters') renderAllRosters();
+                else if (subview === 'compare') renderCompareTeams();
+                else if (subview === 'history') renderTeamHistory(currentTeam || MY_TEAM);
+                else renderTeamPage();
+            } else if (root === 'stats') {
+                showSectionOnly('stats');
+                document.getElementById('stats-position-selector').style.display = subview === 'leaders' ? '' : 'none';
+                document.getElementById('stats-leaders-container').style.display = subview === 'leaders' ? '' : 'none';
+                document.getElementById('team-stats-container').style.display = subview === 'team' ? '' : 'none';
+                document.getElementById('lineups-container').hidden = subview !== 'lineups';
+                if (subview === 'lineups') renderLineups();
+                else if (subview === 'team') renderTeamStats();
+                else renderStatsLeaders();
+            } else if (root === 'league') {
+                showSectionOnly('history');
+                if (subview === 'banners') {
+                    showSectionOnly('banners');
+                    renderBanners();
+                } else if (subview === 'rules') {
+                    showSectionOnly('rules');
+                } else {
+                    showSectionOnly('history');
+                    activateHistoryTab(subview === 'champions' ? 'championships' : subview === 'records' ? 'records' : subview === 'past-seasons' ? 'past-seasons' : 'season-records');
+                }
+            } else if (root === 'drafts') {
+                showSectionOnly('drafts');
+                renderDrafts();
+            } else if (root === 'schedule') {
+                showSectionOnly('schedule');
+                renderSchedule();
+            } else if (root === 'rules') {
+                showSectionOnly('rules');
+            } else if (root === 'banners') {
+                showSectionOnly('banners');
+                renderBanners();
+            }
+        }
+
+        function defaultSubview(root) {
+            return { matchups: 'week', standings: 'table', teams: 'roster', stats: 'leaders', league: 'records', drafts: 'picks' }[root] || '';
+        }
+
+        function showSectionOnly(sectionId) {
+            document.querySelectorAll('.section').forEach(section => section.classList.toggle('active', section.id === sectionId));
+        }
+
+        function activateHistoryTab(tabName) {
+            document.querySelectorAll('.history-tab').forEach(tab => tab.classList.toggle('active', tab.dataset.tab === tabName));
+            document.querySelectorAll('.history-content').forEach(content => content.classList.toggle('hidden', content.id !== `${tabName}-tab`));
+        }
+
+        function initSeasonSelector() {
+            const selector = document.querySelector('.season-selector');
+            const button = document.getElementById('season-badge');
+            const dropdown = document.getElementById('season-dropdown');
+            if (!selector || !button || !dropdown) return;
+            const years = [data.season, ...Object.keys(data.previous_seasons || {}).map(Number)].filter(Boolean).sort((a, b) => b - a);
+            dropdown.innerHTML = years.map(year => `<button class="season-option ${year === data.season ? 'active' : ''}" type="button" data-season="${year}">${year} Season${year === data.season ? ' · current' : ''}</button>`).join('');
+            button.addEventListener('click', () => {
+                const open = selector.classList.toggle('open');
+                button.setAttribute('aria-expanded', String(open));
+            });
+            dropdown.querySelectorAll('[data-season]').forEach(option => option.addEventListener('click', () => {
+                const year = Number(option.dataset.season);
+                selector.classList.remove('open');
+                button.setAttribute('aria-expanded', 'false');
+                if (year === data.season) {
+                    selectedHistorySeason = null;
+                    window.location.hash = '#home';
+                } else {
+                    selectedHistorySeason = String(year);
+                    renderPastSeason(year);
+                    window.location.hash = '#league/past-seasons';
+                }
+            }));
         }
 
         function renderWeekSelector() {
             const container = document.getElementById('week-selector');
             const weeks = data.weeks || [];
             const regularSeasonWeeks = data.regular_season_weeks || 15;
+            const scheduledWeeks = Object.keys(data.schedule || {}).map(Number).filter(Number.isFinite);
+            const maxWeek = Math.max(data.current_week || 1, ...scheduledWeeks, ...weeks.map(w => w.week));
             
-            // Separate regular season and playoff weeks
-            const regSeasonWeeks = weeks.filter(w => w.week <= regularSeasonWeeks);
+            const regSeasonWeeks = Array.from({ length: Math.max(regularSeasonWeeks, maxWeek > regularSeasonWeeks ? regularSeasonWeeks : 0) }, (_, index) => index + 1);
             const playoffWeeks = weeks.filter(w => w.week > regularSeasonWeeks);
             
             let html = `<span class="week-label">WEEK</span>`;
             
             // Regular season weeks
-            html += regSeasonWeeks.map(w => `
-                <button class="week-btn ${w.week === currentWeek ? 'active' : ''}" 
-                        data-week="${w.week}">${w.week}</button>
+            html += regSeasonWeeks.map(week => `
+                <button class="week-btn ${week === currentWeek ? 'active' : ''}"
+                        data-week="${week}">${week}</button>
             `).join('');
             
             // Show playoff weeks after regular season is complete
@@ -694,6 +859,8 @@
             const container = document.getElementById('matchups-container');
             const playoffContainer = document.getElementById('playoff-container');
             const regularSeasonWeeks = data.regular_season_weeks || 15;
+            document.getElementById('week-selector').style.display = '';
+            document.getElementById('matchups-preview-container').hidden = true;
             
             // Check if this is a playoff week
             const isPlayoffWeek = currentWeek > regularSeasonWeeks;
@@ -714,8 +881,26 @@
             const weekData = data.weeks?.find(w => w.week === currentWeek);
             const schedule = getWeekMatchups(currentWeek);
             
-            if (!weekData || !weekData.teams || !schedule) {
+            if (!schedule) {
                 container.innerHTML = '<div class="loading">No matchup data for this week</div>';
+                return;
+            }
+
+            if (!weekData || !weekData.teams) {
+                const teamsByAbbrev = Object.fromEntries((data.standings || []).map(team => [team.abbrev, team]));
+                container.innerHTML = myTeamFirstPairs(schedule).map(([a, b]) => {
+                    const t1 = teamsByAbbrev[a] || { abbrev: a, name: a };
+                    const t2 = teamsByAbbrev[b] || { abbrev: b, name: b };
+                    return `
+                        <div class="matchup-card upcoming-matchup">
+                            <div class="matchup-header">
+                                <div class="team ${myTeamClass(a)}"><div class="team-name">${escapeHtml(t1.name)}</div><div class="team-owner">${escapeHtml(t1.owner || '')}</div></div>
+                                <div class="vs-container"><div class="score-display"><span class="score">—</span><span class="score-divider">vs</span><span class="score">—</span></div><div class="matchup-status">Week ${currentWeek} · Upcoming</div></div>
+                                <div class="team right ${myTeamClass(b)}"><div class="team-name">${escapeHtml(t2.name)}</div><div class="team-owner">${escapeHtml(t2.owner || '')}</div></div>
+                            </div>
+                        </div>
+                    `;
+                }).join('');
                 return;
             }
 
@@ -2013,10 +2198,10 @@
                 });
             });
             
-            // Select first team by default
+            // Open on the user's team while keeping the standings order intact.
             if (teams.length > 0) {
-                currentTeam = teams[0].abbrev;
-                container.querySelector('.team-btn').classList.add('active');
+                currentTeam = teams.some(team => team.abbrev === MY_TEAM) ? MY_TEAM : teams[0].abbrev;
+                container.querySelector(`[data-abbrev="${currentTeam}"]`)?.classList.add('active');
                 renderTeamPage();
             }
         }
@@ -2187,9 +2372,12 @@
         }
 
         function renderHistory() {
+            const history = data.history || {};
+            const championships = history.championships || CHAMPIONSHIPS;
+            const ownerRecords = history.owner_records || ALL_TIME_RECORDS;
             // Render championships table
             const champBody = document.getElementById('championships-body');
-            champBody.innerHTML = CHAMPIONSHIPS.map(c => `
+            champBody.innerHTML = championships.map(c => `
                 <tr>
                     <td class="year-cell">${c.year}</td>
                     <td class="champion">${c.first}</td>
@@ -2203,7 +2391,7 @@
 
             // Render all-time records
             const recordsBody = document.getElementById('records-body');
-            recordsBody.innerHTML = ALL_TIME_RECORDS.map(r => {
+            recordsBody.innerHTML = ownerRecords.map(r => {
                 const playoffs = r.first + r.second + r.third + r.fourth;
                 // Approximate seasons (based on data)
                 const seasons = getSeasonsForOwner(r.owner);
@@ -2259,7 +2447,9 @@
 
         function renderPastSeason(year) {
             const season = (data.previous_seasons || {})[year];
+            const seasonSelect = document.getElementById('past-season-select');
             const weekSelect = document.getElementById('past-season-week-select');
+            if (seasonSelect) seasonSelect.value = String(year);
             if (!season) {
                 document.getElementById('past-season-standings').innerHTML = '';
                 document.getElementById('past-season-matchups').innerHTML = '';
@@ -2504,6 +2694,260 @@
                     </div>
                 `;
             }).join('');
+        }
+
+        function seasonBundle(season = data.season) {
+            if (Number(season) === Number(data.season)) return data;
+            return data.previous_seasons?.[String(season)] || null;
+        }
+
+        function bundleWeeks(bundle) {
+            return [...(bundle?.weeks || [])].sort((a, b) => a.week - b.week);
+        }
+
+        function bundleTeams(bundle) {
+            const weeks = bundleWeeks(bundle);
+            const latest = weeks[weeks.length - 1];
+            return latest?.teams || bundle?.standings || [];
+        }
+
+        function teamName(abbrev, bundle = data) {
+            const standing = (bundle?.standings || []).find(team => team.abbrev === abbrev);
+            if (standing?.name) return standing.name;
+            for (const week of bundleWeeks(bundle).reverse()) {
+                const team = (week.teams || []).find(item => item.abbrev === abbrev);
+                if (team?.name) return team.name;
+            }
+            return abbrev;
+        }
+
+        function completedWeeks(bundle = data) {
+            return bundleWeeks(bundle).filter(week => week.final !== false);
+        }
+
+        function renderHomeDashboard() {
+            const week = data.weeks?.find(item => item.week === currentWeek);
+            const schedule = getWeekMatchups(currentWeek) || [];
+            const teams = Object.fromEntries((week?.teams || data.standings || []).map(team => [team.abbrev, team]));
+            const homeMatchups = document.getElementById('home-matchups');
+            const status = document.getElementById('home-week-status');
+            const subtitle = document.getElementById('home-subtitle');
+            if (!homeMatchups) return;
+
+            status.textContent = week?.final ? `Week ${currentWeek} final` : `Week ${currentWeek} ${week ? 'in progress' : 'upcoming'}`;
+            subtitle.textContent = week?.final
+                ? `Week ${currentWeek} is complete. Browse the latest scores, standings, and roster performances.`
+                : `Week ${currentWeek} is ${week ? 'in progress' : 'on deck'}. Follow every roster and matchup from the matchup center.`;
+
+            homeMatchups.innerHTML = schedule.slice(0, 6).map(([a, b]) => {
+                const t1 = teams[a] || { name: teamName(a) };
+                const t2 = teams[b] || { name: teamName(b) };
+                const score1 = Number.isFinite(t1.total_score) ? t1.total_score : '—';
+                const score2 = Number.isFinite(t2.total_score) ? t2.total_score : '—';
+                const t1Win = Number.isFinite(t1.total_score) && t1.total_score > t2.total_score;
+                const t2Win = Number.isFinite(t2.total_score) && t2.total_score > t1.total_score;
+                return `
+                    <div class="home-matchup-row ${myTeamClass(a) || myTeamClass(b)}">
+                        <div class="home-team">${escapeHtml(t1.name)}<small>${escapeHtml(a)}</small></div>
+                        <div class="home-score ${t1Win ? 'winner' : score1 === '—' ? 'pending' : ''}">${score1} <span class="muted">–</span> ${score2}</div>
+                        <div class="home-team right">${escapeHtml(t2.name)}<small>${escapeHtml(b)}</small></div>
+                    </div>
+                `;
+            }).join('') || '<div class="empty-state">No matchup schedule is available yet.</div>';
+
+            const standings = [...(data.standings || [])].slice(0, 6);
+            document.getElementById('home-standings').innerHTML = standings.map((team, index) => `
+                <div class="home-standing-row ${myTeamClass(team.abbrev)}">
+                    <span class="rank">${index + 1}</span>
+                    <span class="home-team">${escapeHtml(team.name)}<small>${team.wins}-${team.losses}${team.ties ? `-${team.ties}` : ''}</small></span>
+                    <strong>${Number(team.rank_points || 0).toFixed(1)}</strong>
+                </div>
+            `).join('') || '<div class="empty-state">Standings will appear after the first completed week.</div>';
+            document.getElementById('home-standings-as-of').textContent = data.standings_through_week ? `Through W${data.standings_through_week}` : '';
+
+            const stats = Object.values(data.team_stats || {});
+            const highest = stats.slice().sort((a, b) => (b.best_week || 0) - (a.best_week || 0))[0];
+            const lowest = stats.slice().sort((a, b) => (a.worst_week || Infinity) - (b.worst_week || Infinity))[0];
+            const leader = completedWeeks(data).flatMap(item => item.teams || []).flatMap(team => (team.roster || []).filter(player => player.starter).map(player => ({ ...player, team: team.name }))).sort((a, b) => (b.score || 0) - (a.score || 0))[0];
+            document.getElementById('home-pulse').innerHTML = [
+                ['Top weekly score', highest ? `${Number(highest.best_week).toFixed(0)} · W${highest.best_week_num}` : '—', highest?.name || ''],
+                ['Best single player', leader ? Number(leader.score).toFixed(1) : '—', leader ? `${leader.name} · ${leader.team}` : ''],
+                ['Lowest weekly score', lowest ? `${Number(lowest.worst_week).toFixed(0)} · W${lowest.worst_week_num}` : '—', lowest?.name || ''],
+                ['Trade deadline', data.trade_deadline_week ? `Week ${data.trade_deadline_week}` : '—', 'OPFL calendar'],
+            ].map(([label, value, detail]) => `<div class="metric-card"><strong>${escapeHtml(value)}</strong><span>${escapeHtml(label)}</span><small>${escapeHtml(detail)}</small></div>`).join('');
+
+            const last = completedWeeks(data).filter(item => item.week < currentWeek).at(-1) || completedWeeks(data).at(-1);
+            const recapContainer = document.getElementById('home-recap');
+            document.getElementById('home-recap-week').textContent = last ? `Week ${last.week}` : '';
+            if (!last) {
+                recapContainer.innerHTML = '<div class="empty-state">No completed week is available yet.</div>';
+                return;
+            }
+            const recapTeams = Object.fromEntries((last.teams || []).map(team => [team.abbrev, team]));
+            const recapPairs = getWeekMatchups(last.week) || [];
+            recapContainer.innerHTML = recapPairs.map(([a, b]) => {
+                const t1 = recapTeams[a], t2 = recapTeams[b];
+                if (!t1 || !t2) return '';
+                const winner = t1.total_score === t2.total_score ? 'Tie' : t1.total_score > t2.total_score ? t1.name : t2.name;
+                return `<div class="home-recap-row"><span class="home-team">${escapeHtml(t1.name)}</span><strong>${t1.total_score}–${t2.total_score}</strong><span class="home-team right">${escapeHtml(t2.name)}<small>${escapeHtml(winner)}</small></span></div>`;
+            }).join('');
+        }
+
+        function matchupAnalysis(team1, team2, weekData) {
+            const s1 = data.standings?.find(team => team.abbrev === team1.abbrev) || {};
+            const s2 = data.standings?.find(team => team.abbrev === team2.abbrev) || {};
+            const ts1 = data.team_stats?.[team1.abbrev] || {};
+            const ts2 = data.team_stats?.[team2.abbrev] || {};
+            const h2h = getSeasonH2H(team1.abbrev, team2.abbrev);
+            const allTime = getH2HRecord(team1.abbrev, team2.abbrev);
+            const rows = [
+                ['Record', `${s1.wins || 0}-${s1.losses || 0}`, `${s2.wins || 0}-${s2.losses || 0}`],
+                ['Rank points', Number(s1.rank_points || 0).toFixed(1), Number(s2.rank_points || 0).toFixed(1)],
+                ['Points / game', Number(ts1.ppg || 0).toFixed(1), Number(ts2.ppg || 0).toFixed(1)],
+                ['Points left on bench', Number(ts1.points_left_on_table || 0).toFixed(0), Number(ts2.points_left_on_table || 0).toFixed(0)],
+                ['This season H2H', `${h2h.wins1}-${h2h.wins2}-${h2h.ties}`, ''],
+            ];
+            const projection1 = weekData?.projections?.[team1.abbrev];
+            const projection2 = weekData?.projections?.[team2.abbrev];
+            return { rows, allTime, projection1, projection2 };
+        }
+
+        function renderMatchupPreview() {
+            showSectionOnly('matchups');
+            document.getElementById('week-selector').style.display = 'none';
+            document.getElementById('matchups-container').style.display = 'none';
+            document.getElementById('playoff-container').style.display = 'none';
+            const container = document.getElementById('matchups-preview-container');
+            container.hidden = false;
+            const weekData = data.weeks?.find(week => week.week === currentWeek);
+            const schedule = getWeekMatchups(currentWeek) || [];
+            const teams = Object.fromEntries((weekData?.teams || data.standings || []).map(team => [team.abbrev, team]));
+            container.innerHTML = `<div class="preview-header"><span class="eyebrow">Week ${currentWeek}</span><h2>${weekData?.final ? 'Week recap' : 'Tale of the tape'}</h2><p>${weekData?.final ? 'How the teams got there, including efficiency and head-to-head context.' : 'A data-only preview based on standings and completed OPFL scoring.'}</p></div>` + schedule.map(([a, b]) => {
+                const t1 = teams[a], t2 = teams[b];
+                if (!t1 || !t2) return '';
+                const analysis = matchupAnalysis(t1, t2, weekData);
+                const table = analysis.rows.map(([label, value1, value2]) => `<div class="tape-row"><span>${escapeHtml(label)}</span><strong>${escapeHtml(value1)}</strong><strong>${escapeHtml(value2)}</strong></div>`).join('');
+                const projections = analysis.projection1 && analysis.projection2 ? `<div class="preview-projection">Projected ${analysis.projection1.projected_total}–${analysis.projection2.projected_total} · ${Math.round((analysis.projection1.win_probability || 0) * 100)}%–${Math.round((analysis.projection2.win_probability || 0) * 100)}% win probability</div>` : '';
+                return `<article class="compare-card matchup-preview-card"><div class="preview-teams"><h3>${escapeHtml(t1.name)}</h3><span>vs</span><h3>${escapeHtml(t2.name)}</h3></div>${projections}<div class="tape-table"><div class="tape-row tape-heading"><span>Metric</span><strong>${escapeHtml(t1.abbrev)}</strong><strong>${escapeHtml(t2.abbrev)}</strong></div>${table}</div><div class="h2h-badge">${analysis.allTime ? `All-time series: ${analysis.allTime.wins1}–${analysis.allTime.wins2}–${analysis.allTime.ties}` : 'No prior head-to-head record in the archive'}</div></article>`;
+            }).join('') || '<div class="empty-state">No matchup preview is available for this week.</div>';
+        }
+
+        function latestTeamRoster(bundle, abbrev) {
+            const week = bundleWeeks(bundle).at(-1);
+            return week?.teams?.find(team => team.abbrev === abbrev)?.roster || [];
+        }
+
+        function renderAllRosters() {
+            const container = document.getElementById('all-rosters-container');
+            if (!container) return;
+            const teams = floatMyTeam(data.standings || bundleTeams(data), team => team.abbrev);
+            container.innerHTML = `<div class="roster-toolbar"><label>Find a player<input type="search" id="all-rosters-search" placeholder="Player, position, NFL team, or OPFL team" autocomplete="off"></label><span class="muted">${teams.length} teams · current roster snapshot</span></div><div class="all-rosters-grid">${teams.map(team => `<section class="compare-card all-roster-card"><h3>${escapeHtml(team.name)} <span class="team-code">${escapeHtml(team.abbrev)}</span></h3><div class="all-roster-list">${latestTeamRoster(data, team.abbrev).map(player => `<div class="all-roster-player" data-search="${escapeHtml(`${player.name} ${player.position} ${player.nfl_team} ${team.name}`.toLowerCase())}"><span class="position-tag">${escapeHtml(player.position)}</span>${playerProfileButton(player)}<span class="muted">${escapeHtml(player.nfl_team || '')}</span><span class="role-tag">${player.starter ? 'Starter' : 'Bench'}</span></div>`).join('') || '<div class="empty-state">No roster data.</div>'}</div></section>`).join('')}</div>`;
+            const search = document.getElementById('all-rosters-search');
+            search?.addEventListener('input', () => {
+                const term = search.value.trim().toLowerCase();
+                container.querySelectorAll('.all-roster-player').forEach(row => { row.hidden = term && !row.dataset.search.includes(term); });
+            });
+        }
+
+        function comparePlayerRows(bundle, abbrev, scope) {
+            const week = typeof scope === 'number' ? bundleWeeks(bundle).find(item => item.week === scope) : null;
+            const roster = week?.teams?.find(team => team.abbrev === abbrev)?.roster || latestTeamRoster(bundle, abbrev);
+            const totals = {};
+            if (typeof scope === 'number') {
+                return roster.map(player => ({ ...player, total_points: player.score || 0 }));
+            }
+            for (const scoredWeek of completedWeeks(bundle)) {
+                const team = scoredWeek.teams?.find(item => item.abbrev === abbrev);
+                for (const player of team?.roster || []) {
+                    const key = `${player.position}|${player.name}`;
+                    totals[key] = (totals[key] || 0) + (player.score || 0);
+                }
+            }
+            return roster.map(player => ({ ...player, total_points: totals[`${player.position}|${player.name}`] || 0 }));
+        }
+
+        function compareTeamCard(bundle, abbrev, scope) {
+            const standing = (bundle.standings || []).find(team => team.abbrev === abbrev) || {};
+            const teamStats = bundle === data ? data.team_stats?.[abbrev] || {} : {};
+            const players = comparePlayerRows(bundle, abbrev, scope);
+            const positions = ['QB', 'RB', 'WR', 'TE', 'K', 'DF', 'HC'];
+            const total = players.filter(player => player.starter).reduce((sum, player) => sum + (player.total_points || 0), 0);
+            return `<article class="compare-card ${myTeamClass(abbrev)}"><h3>${escapeHtml(teamName(abbrev, bundle))} <span class="team-code">${escapeHtml(abbrev)}</span></h3><div class="team-compare-summary"><strong>${typeof scope === 'number' ? total.toFixed(1) : Number(standing.points_for || 0).toFixed(1)} pts</strong><span>${standing.wins || 0}-${standing.losses || 0}${standing.ties ? `-${standing.ties}` : ''}${teamStats.ppg ? ` · ${Number(teamStats.ppg).toFixed(1)} PPG` : ''}</span></div>${positions.map(position => {
+                const group = players.filter(player => player.position === position);
+                if (!group.length) return '';
+                return `<h4>${position}</h4>${group.map(player => `<div class="player-row"><div class="player-info"><span class="position-tag">${position}</span><span class="player-identity"><span class="player-name-line">${playerProfileButton(player, bundle === data ? undefined : bundle.season)} <span class="player-team">${escapeHtml(player.nfl_team || '')}</span></span></span></div><div class="player-points">${Number(player.total_points || 0).toFixed(1)}<small>${player.starter ? 'Started' : 'Bench'}</small></div></div>`).join('')}`;
+            }).join('')}</article>`;
+        }
+
+        function renderCompareTeams() {
+            const container = document.getElementById('compare-container');
+            if (!container) return;
+            const teams = data.standings || bundleTeams(data);
+            if (!compareTeamA || !teams.some(team => team.abbrev === compareTeamA)) compareTeamA = teams.some(team => team.abbrev === MY_TEAM) ? MY_TEAM : teams[0]?.abbrev;
+            if (!compareTeamB || compareTeamB === compareTeamA || !teams.some(team => team.abbrev === compareTeamB)) compareTeamB = teams.find(team => team.abbrev !== compareTeamA)?.abbrev;
+            const maxWeek = Math.max(...(data.weeks || []).map(week => week.week), 1);
+            container.innerHTML = `<div class="compare-toolbar"><label>Team 1<select id="compare-team-a">${teams.map(team => `<option value="${escapeHtml(team.abbrev)}" ${team.abbrev === compareTeamA ? 'selected' : ''}>${escapeHtml(team.name)}</option>`).join('')}</select></label><span class="compare-vs">VS</span><label>Team 2<select id="compare-team-b">${teams.map(team => `<option value="${escapeHtml(team.abbrev)}" ${team.abbrev === compareTeamB ? 'selected' : ''}>${escapeHtml(team.name)}</option>`).join('')}</select></label><label>Scope<select id="compare-scope"><option value="season" ${compareScope === 'season' ? 'selected' : ''}>Season</option>${Array.from({ length: maxWeek }, (_, index) => index + 1).map(week => `<option value="${week}" ${String(compareScope) === String(week) ? 'selected' : ''}>Week ${week}</option>`).join('')}</select></label></div><div class="compare-grid">${compareTeamCard(data, compareTeamA, compareScope === 'season' ? 'season' : Number(compareScope))}${compareTeamCard(data, compareTeamB, compareScope === 'season' ? 'season' : Number(compareScope))}</div>`;
+            document.getElementById('compare-team-a').addEventListener('change', event => { compareTeamA = event.target.value; renderCompareTeams(); });
+            document.getElementById('compare-team-b').addEventListener('change', event => { compareTeamB = event.target.value; renderCompareTeams(); });
+            document.getElementById('compare-scope').addEventListener('change', event => { compareScope = event.target.value === 'season' ? 'season' : Number(event.target.value); renderCompareTeams(); });
+        }
+
+        function renderLineups() {
+            const container = document.getElementById('lineups-container');
+            if (!container) return;
+            const rows = (data.standings || []).map(team => ({ ...team, stats: data.team_stats?.[team.abbrev] || {} }));
+            container.innerHTML = `<div class="stats-card-intro"><span class="eyebrow">Lineup efficiency</span><h2>How much was left on the bench?</h2><p>Actual starter points compared with the best legal lineup from the same roster and slot counts.</p></div><div class="table-scroll"><table class="team-stats-table"><thead><tr><th>Team</th><th>Record</th><th>Actual</th><th>Optimal</th><th>Bench pts</th><th>Lineup %</th></tr></thead><tbody>${rows.map(team => { const stats = team.stats; const efficiency = stats.lineup_optimal_points ? (stats.lineup_actual_points / stats.lineup_optimal_points) * 100 : null; return `<tr class="${myTeamClass(team.abbrev)}"><td>${escapeHtml(team.name)} <span class="team-code">${escapeHtml(team.abbrev)}</span></td><td>${team.wins}-${team.losses}${team.ties ? `-${team.ties}` : ''}</td><td>${Number(stats.lineup_actual_points || 0).toFixed(1)}</td><td>${Number(stats.lineup_optimal_points || 0).toFixed(1)}</td><td>${Number(stats.points_left_on_table || 0).toFixed(1)}</td><td>${efficiency === null ? '—' : `${efficiency.toFixed(1)}%`}</td></tr>`; }).join('')}</tbody></table></div>`;
+        }
+
+        function renderDrafts() {
+            const container = document.getElementById('drafts-container');
+            if (!container) return;
+            const entries = Object.entries(data.draft_picks || {}).sort(([a], [b]) => a.localeCompare(b));
+            if (!entries.length) {
+                container.innerHTML = '<div class="empty-state">No draft-pick data is published yet.</div>';
+                return;
+            }
+            container.innerHTML = entries.map(([team, seasons]) => `<section class="drafts-card"><h2>${escapeHtml(teamName(team))} <span class="team-code">${escapeHtml(team)}</span></h2>${Object.entries(seasons || {}).sort(([a], [b]) => Number(a) - Number(b)).map(([year, types]) => `<div class="draft-year"><h3>${escapeHtml(year)}</h3>${Object.entries(types || {}).map(([kind, picks]) => `<div class="draft-pick-group"><h4>${escapeHtml(kind)}</h4><div>${(picks || []).map(pick => `<span class="pick-chip ${pick.own === false ? 'traded' : ''}">${escapeHtml(`${year}.${pick.round}`)}${pick.own === false ? ` · from ${escapeHtml(pick.from || '?')}` : ''}</span>`).join('')}</div></div>`).join('')}</div>`).join('')}</section>`).join('');
+        }
+
+        const playoffScenario = {};
+
+        function renderPlayoffMachine() {
+            const container = document.getElementById('playoff-machine-container');
+            if (!container) return;
+            const remaining = getRemainingRegularSeasonMatchups();
+            const standings = data.standings || [];
+            if (!standings.length || !remaining.length) {
+                container.innerHTML = '<div class="playoff-machine-card"><h2>Playoff machine</h2><p class="empty-state">The scenario machine will appear while regular-season games remain.</p></div>';
+                return;
+            }
+            const projected = Object.fromEntries(standings.map(team => [team.abbrev, { ...team }]));
+            remaining.forEach(matchup => {
+                const key = `${matchup.week}:${matchup.team1}:${matchup.team2}`;
+                const choice = playoffScenario[key] || (standings.findIndex(team => team.abbrev === matchup.team1) <= standings.findIndex(team => team.abbrev === matchup.team2) ? 'a' : 'b');
+                const first = projected[matchup.team1], second = projected[matchup.team2];
+                if (!first || !second) return;
+                if (choice === 'a') { first.wins++; first.rank_points++; second.losses++; }
+                else if (choice === 'b') { second.wins++; second.rank_points++; first.losses++; }
+                else { first.ties++; second.ties++; first.rank_points += .5; second.rank_points += .5; }
+            });
+            const ordered = Object.values(projected).sort((a, b) => (b.rank_points - a.rank_points) || (b.wins - a.wins) || (b.points_for - a.points_for));
+            const rows = remaining.map(matchup => {
+                const key = `${matchup.week}:${matchup.team1}:${matchup.team2}`;
+                const choice = playoffScenario[key] || (standings.findIndex(team => team.abbrev === matchup.team1) <= standings.findIndex(team => team.abbrev === matchup.team2) ? 'a' : 'b');
+                return `<div class="scenario-row"><span>W${matchup.week} · ${escapeHtml(teamName(matchup.team1))} vs ${escapeHtml(teamName(matchup.team2))}</span><button class="${choice === 'a' ? 'active' : ''}" data-scenario="${key}" data-choice="a">${escapeHtml(matchup.team1)} win</button><button class="${choice === 't' ? 'active' : ''}" data-scenario="${key}" data-choice="t">Tie</button><button class="${choice === 'b' ? 'active' : ''}" data-scenario="${key}" data-choice="b">${escapeHtml(matchup.team2)} win</button></div>`;
+            }).join('');
+            container.innerHTML = `<div class="playoff-machine-card"><div class="page-heading"><div><span class="eyebrow">Top four advance</span><h2>Playoff machine</h2><p>Set the remaining regular-season outcomes and see the projected Oakland Bowl field.</p></div></div><div class="machine-result"><h3>Projected seeds</h3><div class="seed-list">${ordered.map((team, index) => `<div class="home-standing-row ${index < 4 ? 'playoff-seed' : ''} ${myTeamClass(team.abbrev)}"><span>${index + 1}</span><span class="home-team">${escapeHtml(team.name)}<small>${team.wins}-${team.losses}${team.ties ? `-${team.ties}` : ''}</small></span><strong>${Number(team.rank_points).toFixed(1)}</strong></div>`).join('')}</div></div><div class="scenario-list"><h3>Remaining games</h3>${rows}</div></div>`;
+            container.querySelectorAll('[data-scenario]').forEach(button => button.addEventListener('click', () => { playoffScenario[button.dataset.scenario] = button.dataset.choice; renderPlayoffMachine(); }));
+        }
+
+        function renderTeamHistory(abbrev) {
+            const container = document.getElementById('team-history-container');
+            if (!container) return;
+            const h2h = (data.hall_of_fame?.head_to_head || []).filter(record => record.team1 === abbrev || record.team2 === abbrev);
+            const seasons = Object.values(data.previous_seasons || {}).map(bundle => ({ season: bundle.season, standing: bundle.standings?.find(team => team.abbrev === abbrev) })).filter(item => item.standing);
+            const current = data.standings?.find(team => team.abbrev === abbrev);
+            container.innerHTML = `<div class="team-history-hero"><span class="eyebrow">Franchise history</span><h2>${escapeHtml(teamName(abbrev))}</h2><p>${escapeHtml(abbrev)} · ${current ? `${current.wins}-${current.losses}${current.ties ? `-${current.ties}` : ''} in ${data.season}` : 'Archived franchise record'}</p></div><div class="history-card-grid"><section class="compare-card"><h3>Season finishes</h3><div class="table-scroll"><table class="history-table"><thead><tr><th>Season</th><th>Record</th><th>PF</th><th>Rank pts</th></tr></thead><tbody>${[...(current ? [{ season: data.season, standing: current }] : []), ...seasons.sort((a, b) => b.season - a.season)].map(item => `<tr><td>${item.season}</td><td>${item.standing.wins}-${item.standing.losses}${item.standing.ties ? `-${item.standing.ties}` : ''}</td><td>${Number(item.standing.points_for || 0).toFixed(1)}</td><td>${Number(item.standing.rank_points || 0).toFixed(1)}</td></tr>`).join('')}</tbody></table></div></section><section class="compare-card"><h3>Head-to-head archive</h3>${h2h.slice(0, 12).map(record => { const other = record.team1 === abbrev ? record.team2 : record.team1; const wins = record.team1 === abbrev ? record.team1_wins : record.team2_wins; const losses = record.team1 === abbrev ? record.team2_wins : record.team1_wins; return `<div class="home-standing-row"><span class="home-team">vs ${escapeHtml(teamName(other))}<small>${record.games} games</small></span><strong>${wins}-${losses}-${record.ties}</strong></div>`; }).join('') || '<div class="empty-state">No head-to-head history is available.</div>'}</section></div>`;
         }
 
         // Initialize
