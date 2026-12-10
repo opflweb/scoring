@@ -2246,6 +2246,26 @@
         .home-standing-row:last-child,
         .home-recap-row:last-child { border-bottom: 0; }
 
+        #home-standings .home-standing-row {
+            grid-template-columns: 1.5rem minmax(0, 1fr) auto;
+        }
+
+        #home-standings .home-standing-row .rank {
+            text-align: center;
+        }
+
+        #home-standings .home-standing-row .home-team {
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+
+        #home-standings .home-standing-row strong {
+            min-width: 3.25rem;
+            color: var(--accent-primary);
+            text-align: right;
+        }
+
         .home-team { min-width: 0; font-size: .8rem; font-weight: 600; }
         .home-team.right { text-align: right; }
         .home-team small { display: block; margin-top: .2rem; color: var(--text-muted); font-size: .68rem; font-weight: 400; }

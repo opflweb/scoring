@@ -54,3 +54,8 @@ def test_shell_uses_dark_flat_cards_with_opfl_accents():
     assert '--accent-primary: #5a93e8' in STYLES_CSS
     assert '--accent-gold: #c9a227' in STYLES_CSS
     assert '.home-card {' in STYLES_CSS
+
+
+def test_home_standings_use_table_like_columns():
+    assert '#home-standings .home-standing-row' in STYLES_CSS
+    assert 'grid-template-columns: 1.5rem minmax(0, 1fr) auto;' in STYLES_CSS
