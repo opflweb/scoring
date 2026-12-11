@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T02:50:23.324220Z",
+  "updated_at": "2026-12-11T08:31:52.672768Z",
   "season": 2026,
   "current_week": 14,
   "regular_season_weeks": 15,
@@ -39972,12 +39972,12 @@
       "NE": {
         "opponent": "MIN",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "MIN": {
         "opponent": "NE",
         "is_home": false,
-        "final": false
+        "final": true
       },
       "BAL": {
         "opponent": "TB",
