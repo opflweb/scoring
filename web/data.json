@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T22:08:10.453465Z",
+  "updated_at": "2026-12-14T01:17:11.437104Z",
   "season": 2026,
   "current_week": 14,
   "regular_season_weeks": 15,
@@ -40062,12 +40062,12 @@
       "LV": {
         "opponent": "LAC",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "LAC": {
         "opponent": "LV",
         "is_home": false,
-        "final": false
+        "final": true
       },
       "CIN": {
         "opponent": "KC",
@@ -40082,22 +40082,22 @@
       "SEA": {
         "opponent": "NYG",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "NYG": {
         "opponent": "SEA",
         "is_home": false,
-        "final": false
+        "final": true
       },
       "SF": {
         "opponent": "LA",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "LA": {
         "opponent": "SF",
         "is_home": false,
-        "final": false
+        "final": true
       },
       "GB": {
         "opponent": "BUF",
