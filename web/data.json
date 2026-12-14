@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T01:17:11.437104Z",
+  "updated_at": "2026-12-14T09:59:10.986792Z",
   "season": 2026,
   "current_week": 14,
   "regular_season_weeks": 15,
@@ -40102,12 +40102,12 @@
       "GB": {
         "opponent": "BUF",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "BUF": {
         "opponent": "GB",
         "is_home": false,
-        "final": false
+        "final": true
       },
       "JAX": {
         "opponent": "PIT",
