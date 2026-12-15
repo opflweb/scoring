@@ -1,8 +1,8 @@
 {
   "season": 2026,
   "week": 14,
-  "final": false,
-  "scored_at": "2026-12-15T01:18:02.291451Z",
+  "final": true,
+  "scored_at": "2026-12-15T06:30:24.310892Z",
   "has_scores": true,
   "pairings": [
     [
@@ -183,10 +183,12 @@
           "name": "Pat Freiermuth",
           "nfl_team": "PIT",
           "position": "TE",
-          "score": 0.0,
+          "score": 2.0,
           "starter": true,
-          "found": false,
-          "breakdown": {}
+          "found": true,
+          "breakdown": {
+            "receiving_yards": 2
+          }
         },
         {
           "name": "Will Reichard",
@@ -262,8 +264,8 @@
           }
         }
       ],
-      "total_score": 41.0,
-      "score_rank": 6
+      "total_score": 43.0,
+      "score_rank": 7
     },
     {
       "name": "STEVE L.",
@@ -350,7 +352,7 @@
           "position": "WR",
           "score": 0.0,
           "starter": false,
-          "found": false,
+          "found": true,
           "breakdown": {}
         },
         {
@@ -379,7 +381,7 @@
           "position": "WR",
           "score": 0.0,
           "starter": false,
-          "found": false,
+          "found": true,
           "breakdown": {}
         },
         {
@@ -599,10 +601,12 @@
           "name": "DK Metcalf",
           "nfl_team": "PIT",
           "position": "WR",
-          "score": 0.0,
+          "score": 2.0,
           "starter": false,
-          "found": false,
-          "breakdown": {}
+          "found": true,
+          "breakdown": {
+            "receiving_yards": 2
+          }
         },
         {
           "name": "Jalen Coker",
@@ -715,7 +719,7 @@
         }
       ],
       "total_score": 31.0,
-      "score_rank": 9
+      "score_rank": 10
     },
     {
       "name": "KEVIN",
@@ -861,7 +865,7 @@
           "position": "TE",
           "score": 0.0,
           "starter": false,
-          "found": false,
+          "found": true,
           "breakdown": {}
         },
         {
@@ -886,10 +890,13 @@
           "name": "Chris Boswell",
           "nfl_team": "PIT",
           "position": "K",
-          "score": 0.0,
+          "score": 8.0,
           "starter": true,
-          "found": false,
-          "breakdown": {}
+          "found": true,
+          "breakdown": {
+            "fg_30_39": 4,
+            "fg_50+": 4
+          }
         },
         {
           "name": "LA Rams",
@@ -907,10 +914,14 @@
           "name": "Jacksonville",
           "nfl_team": "JAX",
           "position": "DF",
-          "score": 0.0,
+          "score": 11.0,
           "starter": true,
-          "found": false,
-          "breakdown": {}
+          "found": true,
+          "breakdown": {
+            "points_allowed": 6,
+            "interceptions": 2,
+            "sacks": 3
+          }
         },
         {
           "name": "Kyle Shanahan",
@@ -935,8 +946,8 @@
           }
         }
       ],
-      "total_score": 28.0,
-      "score_rank": 10
+      "total_score": 47.0,
+      "score_rank": 6
     },
     {
       "name": "DANNY/JOEY",
@@ -1230,7 +1241,7 @@
           "position": "RB",
           "score": 0.0,
           "starter": false,
-          "found": false,
+          "found": true,
           "breakdown": {}
         },
         {
@@ -1659,10 +1670,14 @@
           "name": "Trevor Lawrence",
           "nfl_team": "JAX",
           "position": "QB",
-          "score": 0.0,
+          "score": 4.0,
           "starter": true,
-          "found": false,
-          "breakdown": {}
+          "found": true,
+          "breakdown": {
+            "touchdowns": 6,
+            "interceptions": -1,
+            "fumbles_lost": -1
+          }
         },
         {
           "name": "Sam Darnold",
@@ -1875,7 +1890,7 @@
           }
         }
       ],
-      "total_score": 23.0,
+      "total_score": 27.0,
       "score_rank": 11
     },
     {
@@ -1940,10 +1955,13 @@
           "name": "Bhayshul Tuten",
           "nfl_team": "JAX",
           "position": "RB",
-          "score": 0.0,
+          "score": 8.0,
           "starter": false,
-          "found": false,
-          "breakdown": {}
+          "found": true,
+          "breakdown": {
+            "rushing_yards": 2,
+            "touchdowns": 6
+          }
         },
         {
           "name": "Emmett Johnson",
@@ -2107,16 +2125,16 @@
           "name": "Liam Coen",
           "nfl_team": "JAX",
           "position": "HC",
-          "score": 0.0,
+          "score": 4,
           "starter": false,
           "found": true,
           "breakdown": {
-            "loss": 0
+            "home_favorite_win": 4
           }
         }
       ],
       "total_score": 39.0,
-      "score_rank": 7
+      "score_rank": 9
     },
     {
       "name": "KEMP/A/M",
@@ -2271,17 +2289,20 @@
           "position": "TE",
           "score": 0.0,
           "starter": false,
-          "found": false,
+          "found": true,
           "breakdown": {}
         },
         {
           "name": "Cam Little",
           "nfl_team": "JAX",
           "position": "K",
-          "score": 0.0,
+          "score": 5.0,
           "starter": true,
-          "found": false,
-          "breakdown": {}
+          "found": true,
+          "breakdown": {
+            "pat_made": 3,
+            "fg_1_29": 2
+          }
         },
         {
           "name": "Spencer Shrader",
@@ -2301,10 +2322,14 @@
           "name": "Pittsburgh",
           "nfl_team": "PIT",
           "position": "DF",
-          "score": 0.0,
+          "score": 4.0,
           "starter": true,
-          "found": false,
-          "breakdown": {}
+          "found": true,
+          "breakdown": {
+            "points_allowed": 0,
+            "interceptions": 2,
+            "fumble_recoveries": 2
+          }
         },
         {
           "name": "Washington",
@@ -2342,7 +2367,7 @@
           }
         }
       ],
-      "total_score": 34.0,
+      "total_score": 43.0,
       "score_rank": 8
     },
     {
