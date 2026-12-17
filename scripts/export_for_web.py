@@ -577,7 +577,7 @@ def build_standings(weeks, schedule, wins_tiebreak=True):
     """
     Build standings from scored weeks using the pairings read from the workbook.
 
-    Rank points = 1 per win, 0.5 per tie, plus 0.5 for each top-half (top 6)
+    Rank points = 1 per win, 0.5 per tie, plus 1 for each top-half (top 6)
     scoring finish in a week.
     """
     standings = {}

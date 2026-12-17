@@ -1460,7 +1460,7 @@
         // only reports playoff-berth odds - no mathematical clinch/elimination
         // tracking, which QPFL needs for its toilet-bowl bracket and OPFL's
         // simpler top-4 bracket doesn't.
-        const PLAYOFF_TRIALS = 2000;
+        const PLAYOFF_TRIALS = 20000;
         const PLAYOFF_SLOTS = 4;
         const PLAYOFF_MEAN_PRIOR_GAMES = 3;
 
@@ -1571,12 +1571,12 @@
                         else if (s2 > s1) { rp[m.team2] += 1; wins[m.team2] += 1; }
                         else { rp[m.team1] += 0.5; rp[m.team2] += 0.5; }
                     }
-                    // Top-6 scoring bonus, matching build_standings' rule.
+                    // Top-6 scoring bonus (1 full rank point), matching build_standings' rule.
                     // Exact score ties are effectively impossible with continuous
                     // samples, so this skips the real rule's tie-splitting.
                     const sortedThisWeek = Array.from(teamsThisWeek).sort((a, b) => weekScores[b] - weekScores[a]);
                     const topHalfCount = Math.min(6, sortedThisWeek.length);
-                    for (let i = 0; i < topHalfCount; i++) rp[sortedThisWeek[i]] += 0.5;
+                    for (let i = 0; i < topHalfCount; i++) rp[sortedThisWeek[i]] += 1;
                 }
 
                 // Final order follows the real tiebreak: rank_points, then wins, then points_for.
@@ -1599,6 +1599,16 @@
                 };
             }
             return { byTeam, weeksRemaining: remainingWeekNums.length };
+        }
+
+        // Whole-percent rounding turned a live long shot (e.g. 3 of 2000
+        // trials) into "0%", reading as eliminated. Only show 0%/100% when
+        // no trial went the other way.
+        function formatPlayoffOdds(odds) {
+            const pct = odds * 100;
+            if (pct > 0 && pct < 0.5) return '<1%';
+            if (pct < 100 && pct >= 99.5) return '>99%';
+            return `${pct.toFixed(0)}%`;
         }
 
         function renderPlayoffOdds() {
@@ -1625,7 +1635,7 @@
                             <div class="playoff-odds-bar-track">
                                 <div class="playoff-odds-bar" style="width: ${(t.odds * 100).toFixed(1)}%"></div>
                             </div>
-                            <span class="playoff-odds-pct">${(t.odds * 100).toFixed(0)}%</span>
+                            <span class="playoff-odds-pct">${formatPlayoffOdds(t.odds)}</span>
                         </div>
                     `).join('')}
                 </div>
