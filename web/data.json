@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T02:35:44.517092Z",
+  "updated_at": "2026-12-18T08:48:24.312914Z",
   "season": 2026,
   "current_week": 15,
   "regular_season_weeks": 15,
@@ -42932,12 +42932,12 @@
       "LAC": {
         "opponent": "SF",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "SF": {
         "opponent": "LAC",
         "is_home": false,
-        "final": false
+        "final": true
       },
       "PHI": {
         "opponent": "SEA",
