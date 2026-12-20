@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T04:28:29.758832Z",
+  "updated_at": "2026-12-20T10:18:56.380259Z",
   "season": 2026,
   "current_week": 15,
   "regular_season_weeks": 15,
@@ -42952,12 +42952,12 @@
       "BUF": {
         "opponent": "CHI",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "CHI": {
         "opponent": "BUF",
         "is_home": false,
-        "final": false
+        "final": true
       },
       "CAR": {
         "opponent": "CIN",
