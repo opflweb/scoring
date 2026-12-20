@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T00:02:01.936711Z",
+  "updated_at": "2026-12-20T04:28:29.758832Z",
   "season": 2026,
   "current_week": 15,
   "regular_season_weeks": 15,
@@ -42942,12 +42942,12 @@
       "PHI": {
         "opponent": "SEA",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "SEA": {
         "opponent": "PHI",
         "is_home": false,
-        "final": false
+        "final": true
       },
       "BUF": {
         "opponent": "CHI",
