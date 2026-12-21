@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T01:30:30.750909Z",
+  "updated_at": "2026-12-21T06:03:23.905280Z",
   "season": 2026,
   "current_week": 15,
   "regular_season_weeks": 15,
@@ -38592,10 +38592,13 @@
               "name": "Will Reichard",
               "nfl_team": "MIN",
               "position": "K",
-              "score": 0.0,
+              "score": 6.0,
               "starter": true,
-              "found": false,
-              "breakdown": {},
+              "found": true,
+              "breakdown": {
+                "pat_made": 3,
+                "fg_40_49": 3
+              },
               "projected_points": 6.1
             },
             {
@@ -38665,7 +38668,7 @@
               "projected_points": 3.6
             }
           ],
-          "total_score": 40.0,
+          "total_score": 46.0,
           "score_rank": 6
         },
         {
@@ -38891,11 +38894,11 @@
               "name": "Dan Campbell",
               "nfl_team": "DET",
               "position": "HC",
-              "score": 0.0,
+              "score": 7,
               "starter": false,
               "found": true,
               "breakdown": {
-                "loss": 0
+                "road_underdog_win": 7
               },
               "projected_points": 3.0
             },
@@ -38913,7 +38916,7 @@
             }
           ],
           "total_score": 35.0,
-          "score_rank": 8
+          "score_rank": 10
         },
         {
           "name": "JOHN",
@@ -39081,7 +39084,7 @@
               "position": "TE",
               "score": 0.0,
               "starter": true,
-              "found": false,
+              "found": true,
               "breakdown": {},
               "projected_points": 2.9
             },
@@ -39211,20 +39214,28 @@
               "name": "Kirk Cousins",
               "nfl_team": "LV",
               "position": "QB",
-              "score": 0.0,
+              "score": 17.0,
               "starter": true,
-              "found": false,
-              "breakdown": {},
+              "found": true,
+              "breakdown": {
+                "passing_yards": 3,
+                "touchdowns": 18,
+                "interceptions": -1,
+                "pick_sixes": -3
+              },
               "projected_points": 9.3
             },
             {
               "name": "Jahmyr Gibbs",
               "nfl_team": "DET",
               "position": "RB",
-              "score": 0.0,
+              "score": 16.0,
               "starter": true,
-              "found": false,
-              "breakdown": {},
+              "found": true,
+              "breakdown": {
+                "rushing_yards": 4,
+                "touchdowns": 12
+              },
               "projected_points": 8.4
             },
             {
@@ -39293,10 +39304,13 @@
               "name": "Jordan Addison",
               "nfl_team": "MIN",
               "position": "WR",
-              "score": 0.0,
+              "score": 8.0,
               "starter": false,
-              "found": false,
-              "breakdown": {},
+              "found": true,
+              "breakdown": {
+                "receiving_yards": 2,
+                "touchdowns": 6
+              },
               "projected_points": 2.7
             },
             {
@@ -39417,8 +39431,8 @@
               "projected_points": 2.2
             }
           ],
-          "total_score": 27.0,
-          "score_rank": 11
+          "total_score": 60.0,
+          "score_rank": 2
         },
         {
           "name": "DANNY/JOEY",
@@ -39518,7 +39532,7 @@
               "position": "WR",
               "score": 0.0,
               "starter": true,
-              "found": false,
+              "found": true,
               "breakdown": {},
               "projected_points": 4.6
             },
@@ -39569,10 +39583,12 @@
               "name": "TJ Hockenson",
               "nfl_team": "MIN",
               "position": "TE",
-              "score": 0.0,
+              "score": 6.0,
               "starter": true,
-              "found": false,
-              "breakdown": {},
+              "found": true,
+              "breakdown": {
+                "touchdowns": 6
+              },
               "projected_points": 2.5
             },
             {
@@ -39669,8 +39685,8 @@
               "projected_points": 3.6
             }
           ],
-          "total_score": 44.0,
-          "score_rank": 4
+          "total_score": 50.0,
+          "score_rank": 5
         },
         {
           "name": "GREG/GRIFFIN",
@@ -39929,7 +39945,7 @@
             }
           ],
           "total_score": 58.0,
-          "score_rank": 2
+          "score_rank": 3
         },
         {
           "name": "ERIC/JEFF",
@@ -40176,7 +40192,7 @@
             }
           ],
           "total_score": 52.0,
-          "score_rank": 3
+          "score_rank": 4
         },
         {
           "name": "ANDREW",
@@ -40379,10 +40395,13 @@
               "name": "Minnesota",
               "nfl_team": "MIN",
               "position": "DF",
-              "score": 0.0,
+              "score": 1.0,
               "starter": true,
-              "found": false,
-              "breakdown": {},
+              "found": true,
+              "breakdown": {
+                "points_allowed": 0,
+                "sacks": 1
+              },
               "projected_points": 7.3
             },
             {
@@ -40423,8 +40442,8 @@
               "projected_points": 1.8
             }
           ],
-          "total_score": 38.0,
-          "score_rank": 7
+          "total_score": 39.0,
+          "score_rank": 9
         },
         {
           "name": "WES/BILL",
@@ -40529,20 +40548,24 @@
               "name": "Justin Jefferson",
               "nfl_team": "MIN",
               "position": "WR",
-              "score": 0.0,
+              "score": 6.0,
               "starter": true,
-              "found": false,
-              "breakdown": {},
+              "found": true,
+              "breakdown": {
+                "touchdowns": 6
+              },
               "projected_points": 2.5
             },
             {
               "name": "Jameson Williams",
               "nfl_team": "DET",
               "position": "WR",
-              "score": 0.0,
+              "score": 2.0,
               "starter": false,
-              "found": false,
-              "breakdown": {},
+              "found": true,
+              "breakdown": {
+                "receiving_yards": 2
+              },
               "projected_points": 4.0
             },
             {
@@ -40607,10 +40630,14 @@
               "name": "Jake Bates",
               "nfl_team": "DET",
               "position": "K",
-              "score": 0.0,
+              "score": 9.0,
               "starter": false,
-              "found": false,
-              "breakdown": {},
+              "found": true,
+              "breakdown": {
+                "pat_made": 3,
+                "fg_30_39": 2,
+                "fg_50+": 4
+              },
               "projected_points": 6.3
             },
             {
@@ -40677,8 +40704,8 @@
               "projected_points": 3.1
             }
           ],
-          "total_score": 35.0,
-          "score_rank": 9
+          "total_score": 41.0,
+          "score_rank": 8
         },
         {
           "name": "KEMP/A/M",
@@ -40932,7 +40959,7 @@
             }
           ],
           "total_score": 32.0,
-          "score_rank": 10
+          "score_rank": 12
         },
         {
           "name": "JARRETT/MATT",
@@ -41185,7 +41212,7 @@
             }
           ],
           "total_score": 43.0,
-          "score_rank": 5
+          "score_rank": 7
         },
         {
           "name": "ADAM",
@@ -41213,7 +41240,7 @@
               "position": "QB",
               "score": 0.0,
               "starter": true,
-              "found": false,
+              "found": true,
               "breakdown": {},
               "projected_points": 13.1
             },
@@ -41385,10 +41412,15 @@
               "name": "Detroit",
               "nfl_team": "DET",
               "position": "DF",
-              "score": 0.0,
+              "score": 15.0,
               "starter": true,
-              "found": false,
-              "breakdown": {},
+              "found": true,
+              "breakdown": {
+                "points_allowed": 0,
+                "interceptions": 4,
+                "sacks": 7,
+                "defensive_tds": 4
+              },
               "projected_points": 6.8
             },
             {
@@ -41429,48 +41461,48 @@
               "projected_points": 3.0
             }
           ],
-          "total_score": 18.0,
-          "score_rank": 12
+          "total_score": 33.0,
+          "score_rank": 11
         }
       ],
       "has_scores": true,
       "final": false,
       "projections": {
         "K/D": {
-          "projected_total": 46.1,
-          "win_probability": 0.01
+          "projected_total": 46.0,
+          "win_probability": 0.0
         },
         "STL": {
-          "projected_total": 39.0,
-          "win_probability": 0.010000000000000009
+          "projected_total": 35.0,
+          "win_probability": 0.0
         },
         "JOH": {
-          "projected_total": 67.9,
-          "win_probability": 0.99
+          "projected_total": 65.0,
+          "win_probability": 1.0
         },
         "KEV": {
-          "projected_total": 39.1,
-          "win_probability": 0.02221788504219835
+          "projected_total": 63.7,
+          "win_probability": 0.6628390883133426
         },
         "D/J": {
-          "projected_total": 62.1,
-          "win_probability": 0.9777821149578017
+          "projected_total": 60.9,
+          "win_probability": 0.33716091168665746
         },
         "G/G": {
           "projected_total": 58.0,
-          "win_probability": 0.99
+          "win_probability": 1.0
         },
         "E/J": {
           "projected_total": 54.8,
-          "win_probability": 0.5286570519951304
+          "win_probability": 0.8212722048057601
         },
         "AND": {
-          "projected_total": 54.2,
-          "win_probability": 0.47134294800486964
+          "projected_total": 47.9,
+          "win_probability": 0.17872779519423987
         },
         "W/B": {
-          "projected_total": 37.5,
-          "win_probability": 0.24528608677900848
+          "projected_total": 41.0,
+          "win_probability": 0.6875243243308145
         },
         "KAM": {
           "projected_total": 32.0,
@@ -41481,8 +41513,8 @@
           "win_probability": 1.0
         },
         "ADA": {
-          "projected_total": 44.2,
-          "win_probability": 0.7547139132209915
+          "projected_total": 39.3,
+          "win_probability": 0.31247567566918555
         }
       }
     }
@@ -46148,12 +46180,12 @@
       "MIN": {
         "opponent": "DET",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "DET": {
         "opponent": "MIN",
         "is_home": false,
-        "final": false
+        "final": true
       },
       "KC": {
         "opponent": "NE",

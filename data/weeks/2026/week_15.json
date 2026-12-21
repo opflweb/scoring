@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 15,
   "final": false,
-  "scored_at": "2026-12-21T01:30:30.410052Z",
+  "scored_at": "2026-12-21T06:03:23.532112Z",
   "has_scores": true,
   "pairings": [
     [
@@ -195,10 +195,13 @@
           "name": "Will Reichard",
           "nfl_team": "MIN",
           "position": "K",
-          "score": 0.0,
+          "score": 6.0,
           "starter": true,
-          "found": false,
-          "breakdown": {}
+          "found": true,
+          "breakdown": {
+            "pat_made": 3,
+            "fg_40_49": 3
+          }
         },
         {
           "name": "Brandon McManus",
@@ -262,7 +265,7 @@
           }
         }
       ],
-      "total_score": 40.0,
+      "total_score": 46.0,
       "score_rank": 6
     },
     {
@@ -469,11 +472,11 @@
           "name": "Dan Campbell",
           "nfl_team": "DET",
           "position": "HC",
-          "score": 0.0,
+          "score": 7,
           "starter": false,
           "found": true,
           "breakdown": {
-            "loss": 0
+            "road_underdog_win": 7
           }
         },
         {
@@ -489,7 +492,7 @@
         }
       ],
       "total_score": 35.0,
-      "score_rank": 8
+      "score_rank": 10
     },
     {
       "name": "JOHN",
@@ -644,7 +647,7 @@
           "position": "TE",
           "score": 0.0,
           "starter": true,
-          "found": false,
+          "found": true,
           "breakdown": {}
         },
         {
@@ -764,19 +767,27 @@
           "name": "Kirk Cousins",
           "nfl_team": "LV",
           "position": "QB",
-          "score": 0.0,
+          "score": 17.0,
           "starter": true,
-          "found": false,
-          "breakdown": {}
+          "found": true,
+          "breakdown": {
+            "passing_yards": 3,
+            "touchdowns": 18,
+            "interceptions": -1,
+            "pick_sixes": -3
+          }
         },
         {
           "name": "Jahmyr Gibbs",
           "nfl_team": "DET",
           "position": "RB",
-          "score": 0.0,
+          "score": 16.0,
           "starter": true,
-          "found": false,
-          "breakdown": {}
+          "found": true,
+          "breakdown": {
+            "rushing_yards": 4,
+            "touchdowns": 12
+          }
         },
         {
           "name": "Tyler Allgeier",
@@ -838,10 +849,13 @@
           "name": "Jordan Addison",
           "nfl_team": "MIN",
           "position": "WR",
-          "score": 0.0,
+          "score": 8.0,
           "starter": false,
-          "found": false,
-          "breakdown": {}
+          "found": true,
+          "breakdown": {
+            "receiving_yards": 2,
+            "touchdowns": 6
+          }
         },
         {
           "name": "Michael Wilson",
@@ -951,8 +965,8 @@
           }
         }
       ],
-      "total_score": 27.0,
-      "score_rank": 11
+      "total_score": 60.0,
+      "score_rank": 2
     },
     {
       "name": "DANNY/JOEY",
@@ -1045,7 +1059,7 @@
           "position": "WR",
           "score": 0.0,
           "starter": true,
-          "found": false,
+          "found": true,
           "breakdown": {}
         },
         {
@@ -1091,10 +1105,12 @@
           "name": "TJ Hockenson",
           "nfl_team": "MIN",
           "position": "TE",
-          "score": 0.0,
+          "score": 6.0,
           "starter": true,
-          "found": false,
-          "breakdown": {}
+          "found": true,
+          "breakdown": {
+            "touchdowns": 6
+          }
         },
         {
           "name": "Juwan Johnson",
@@ -1182,8 +1198,8 @@
           }
         }
       ],
-      "total_score": 44.0,
-      "score_rank": 4
+      "total_score": 50.0,
+      "score_rank": 5
     },
     {
       "name": "GREG/GRIFFIN",
@@ -1421,7 +1437,7 @@
         }
       ],
       "total_score": 58.0,
-      "score_rank": 2
+      "score_rank": 3
     },
     {
       "name": "ERIC/JEFF",
@@ -1647,7 +1663,7 @@
         }
       ],
       "total_score": 52.0,
-      "score_rank": 3
+      "score_rank": 4
     },
     {
       "name": "ANDREW",
@@ -1833,10 +1849,13 @@
           "name": "Minnesota",
           "nfl_team": "MIN",
           "position": "DF",
-          "score": 0.0,
+          "score": 1.0,
           "starter": true,
-          "found": false,
-          "breakdown": {}
+          "found": true,
+          "breakdown": {
+            "points_allowed": 0,
+            "sacks": 1
+          }
         },
         {
           "name": "Green Bay",
@@ -1873,8 +1892,8 @@
           }
         }
       ],
-      "total_score": 38.0,
-      "score_rank": 7
+      "total_score": 39.0,
+      "score_rank": 9
     },
     {
       "name": "WES/BILL",
@@ -1971,19 +1990,23 @@
           "name": "Justin Jefferson",
           "nfl_team": "MIN",
           "position": "WR",
-          "score": 0.0,
+          "score": 6.0,
           "starter": true,
-          "found": false,
-          "breakdown": {}
+          "found": true,
+          "breakdown": {
+            "touchdowns": 6
+          }
         },
         {
           "name": "Jameson Williams",
           "nfl_team": "DET",
           "position": "WR",
-          "score": 0.0,
+          "score": 2.0,
           "starter": false,
-          "found": false,
-          "breakdown": {}
+          "found": true,
+          "breakdown": {
+            "receiving_yards": 2
+          }
         },
         {
           "name": "Marvin Harrison",
@@ -2042,10 +2065,14 @@
           "name": "Jake Bates",
           "nfl_team": "DET",
           "position": "K",
-          "score": 0.0,
+          "score": 9.0,
           "starter": false,
-          "found": false,
-          "breakdown": {}
+          "found": true,
+          "breakdown": {
+            "pat_made": 3,
+            "fg_30_39": 2,
+            "fg_50+": 4
+          }
         },
         {
           "name": "Trey Smack",
@@ -2106,8 +2133,8 @@
           }
         }
       ],
-      "total_score": 35.0,
-      "score_rank": 9
+      "total_score": 41.0,
+      "score_rank": 8
     },
     {
       "name": "KEMP/A/M",
@@ -2340,7 +2367,7 @@
         }
       ],
       "total_score": 32.0,
-      "score_rank": 10
+      "score_rank": 12
     },
     {
       "name": "JARRETT/MATT",
@@ -2572,7 +2599,7 @@
         }
       ],
       "total_score": 43.0,
-      "score_rank": 5
+      "score_rank": 7
     },
     {
       "name": "ADAM",
@@ -2599,7 +2626,7 @@
           "position": "QB",
           "score": 0.0,
           "starter": true,
-          "found": false,
+          "found": true,
           "breakdown": {}
         },
         {
@@ -2755,10 +2782,15 @@
           "name": "Detroit",
           "nfl_team": "DET",
           "position": "DF",
-          "score": 0.0,
+          "score": 15.0,
           "starter": true,
-          "found": false,
-          "breakdown": {}
+          "found": true,
+          "breakdown": {
+            "points_allowed": 0,
+            "interceptions": 4,
+            "sacks": 7,
+            "defensive_tds": 4
+          }
         },
         {
           "name": "Dallas",
@@ -2795,8 +2827,8 @@
           }
         }
       ],
-      "total_score": 18.0,
-      "score_rank": 12
+      "total_score": 33.0,
+      "score_rank": 11
     }
   ]
 }
