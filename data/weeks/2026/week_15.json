@@ -1,8 +1,8 @@
 {
   "season": 2026,
   "week": 15,
-  "final": false,
-  "scored_at": "2026-12-21T19:21:17.657974Z",
+  "final": true,
+  "scored_at": "2026-12-22T07:19:28.480905Z",
   "has_scores": true,
   "pairings": [
     [
@@ -266,7 +266,7 @@
         }
       ],
       "total_score": 46.0,
-      "score_rank": 6
+      "score_rank": 7
     },
     {
       "name": "STEVE L.",
@@ -413,10 +413,13 @@
           "name": "Eli Raridon",
           "nfl_team": "NE",
           "position": "TE",
-          "score": 0.0,
+          "score": 9.0,
           "starter": false,
-          "found": false,
-          "breakdown": {}
+          "found": true,
+          "breakdown": {
+            "receiving_yards": 3,
+            "touchdowns": 6
+          }
         },
         {
           "name": "Tyler Loop",
@@ -492,7 +495,7 @@
         }
       ],
       "total_score": 35.0,
-      "score_rank": 10
+      "score_rank": 11
     },
     {
       "name": "JOHN",
@@ -870,10 +873,12 @@
           "name": "Travis Kelce",
           "nfl_team": "KC",
           "position": "TE",
-          "score": 0.0,
+          "score": 2.0,
           "starter": true,
-          "found": false,
-          "breakdown": {}
+          "found": true,
+          "breakdown": {
+            "receiving_yards": 2
+          }
         },
         {
           "name": "Brenton Strange",
@@ -965,7 +970,7 @@
           }
         }
       ],
-      "total_score": 60.0,
+      "total_score": 62.0,
       "score_rank": 2
     },
     {
@@ -1048,10 +1053,12 @@
           "name": "Rhamondre Stevenson",
           "nfl_team": "NE",
           "position": "RB",
-          "score": 0.0,
+          "score": 2.0,
           "starter": true,
-          "found": false,
-          "breakdown": {}
+          "found": true,
+          "breakdown": {
+            "rushing_yards": 2
+          }
         },
         {
           "name": "Amon-Ra St. Brown",
@@ -1161,29 +1168,36 @@
           "name": "New England",
           "nfl_team": "NE",
           "position": "DF",
-          "score": 0.0,
+          "score": 2.0,
           "starter": false,
-          "found": false,
-          "breakdown": {}
+          "found": true,
+          "breakdown": {
+            "points_allowed": 0,
+            "sacks": 2
+          }
         },
         {
           "name": "Kansas City",
           "nfl_team": "KC",
           "position": "DF",
-          "score": 0.0,
+          "score": 6.0,
           "starter": true,
-          "found": false,
-          "breakdown": {}
+          "found": true,
+          "breakdown": {
+            "points_allowed": 0,
+            "fumble_recoveries": 2,
+            "sacks": 4
+          }
         },
         {
           "name": "Mike Vrabel",
           "nfl_team": "NE",
           "position": "HC",
-          "score": 0.0,
+          "score": 7,
           "starter": false,
           "found": true,
           "breakdown": {
-            "loss": 0
+            "road_underdog_win": 7
           }
         },
         {
@@ -1198,8 +1212,8 @@
           }
         }
       ],
-      "total_score": 50.0,
-      "score_rank": 5
+      "total_score": 58.0,
+      "score_rank": 3
     },
     {
       "name": "GREG/GRIFFIN",
@@ -1298,7 +1312,7 @@
           "position": "WR",
           "score": 0.0,
           "starter": false,
-          "found": false,
+          "found": true,
           "breakdown": {}
         },
         {
@@ -1437,7 +1451,7 @@
         }
       ],
       "total_score": 58.0,
-      "score_rank": 3
+      "score_rank": 4
     },
     {
       "name": "ERIC/JEFF",
@@ -1577,10 +1591,12 @@
           "name": "Hunter Henry",
           "nfl_team": "NE",
           "position": "TE",
-          "score": 0.0,
+          "score": 6.0,
           "starter": true,
-          "found": false,
-          "breakdown": {}
+          "found": true,
+          "breakdown": {
+            "touchdowns": 6
+          }
         },
         {
           "name": "Zach Ertz",
@@ -1662,8 +1678,8 @@
           }
         }
       ],
-      "total_score": 52.0,
-      "score_rank": 4
+      "total_score": 58.0,
+      "score_rank": 5
     },
     {
       "name": "ANDREW",
@@ -1718,10 +1734,13 @@
           "name": "Kenneth Walker III",
           "nfl_team": "KC",
           "position": "RB",
-          "score": 0.0,
+          "score": 15.0,
           "starter": true,
-          "found": false,
-          "breakdown": {}
+          "found": true,
+          "breakdown": {
+            "rushing_yards": 3,
+            "touchdowns": 12
+          }
         },
         {
           "name": "David Montgomery",
@@ -1892,8 +1911,8 @@
           }
         }
       ],
-      "total_score": 39.0,
-      "score_rank": 9
+      "total_score": 54.0,
+      "score_rank": 6
     },
     {
       "name": "WES/BILL",
@@ -1974,7 +1993,7 @@
           "position": "RB",
           "score": 0.0,
           "starter": false,
-          "found": false,
+          "found": true,
           "breakdown": {}
         },
         {
@@ -2134,7 +2153,7 @@
         }
       ],
       "total_score": 41.0,
-      "score_rank": 8
+      "score_rank": 10
     },
     {
       "name": "KEMP/A/M",
@@ -2248,7 +2267,7 @@
           "position": "WR",
           "score": 0.0,
           "starter": false,
-          "found": false,
+          "found": true,
           "breakdown": {}
         },
         {
@@ -2380,7 +2399,7 @@
           "position": "QB",
           "score": 0.0,
           "starter": false,
-          "found": false,
+          "found": true,
           "breakdown": {}
         },
         {
@@ -2599,7 +2618,7 @@
         }
       ],
       "total_score": 43.0,
-      "score_rank": 7
+      "score_rank": 9
     },
     {
       "name": "ADAM",
@@ -2709,7 +2728,7 @@
           "position": "WR",
           "score": 0.0,
           "starter": false,
-          "found": false,
+          "found": true,
           "breakdown": {}
         },
         {
@@ -2773,10 +2792,15 @@
           "name": "Andy Borregales",
           "nfl_team": "NE",
           "position": "K",
-          "score": 0.0,
+          "score": 11.0,
           "starter": true,
-          "found": false,
-          "breakdown": {}
+          "found": true,
+          "breakdown": {
+            "pat_made": 2,
+            "fg_30_39": 2,
+            "fg_40_49": 3,
+            "fg_50+": 4
+          }
         },
         {
           "name": "Detroit",
@@ -2827,8 +2851,8 @@
           }
         }
       ],
-      "total_score": 33.0,
-      "score_rank": 11
+      "total_score": 44.0,
+      "score_rank": 8
     }
   ]
 }
