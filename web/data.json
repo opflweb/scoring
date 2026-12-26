@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T20:53:07.607262Z",
+  "updated_at": "2026-12-26T00:52:17.346399Z",
   "season": 2026,
   "current_week": 16,
   "regular_season_weeks": 15,
@@ -46062,12 +46062,12 @@
       "CHI": {
         "opponent": "GB",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "GB": {
         "opponent": "CHI",
         "is_home": false,
-        "final": false
+        "final": true
       },
       "DEN": {
         "opponent": "BUF",
