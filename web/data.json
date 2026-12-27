@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T01:46:20.201500Z",
+  "updated_at": "2026-12-27T07:48:59.937644Z",
   "season": 2026,
   "current_week": 16,
   "regular_season_weeks": 15,
@@ -46132,12 +46132,12 @@
       "MIN": {
         "opponent": "WAS",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "WAS": {
         "opponent": "MIN",
         "is_home": false,
-        "final": false
+        "final": true
       },
       "NO": {
         "opponent": "ARI",
