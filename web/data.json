@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T19:24:25.098390Z",
+  "updated_at": "2026-12-27T23:06:27.145505Z",
   "season": 2026,
   "current_week": 16,
   "regular_season_weeks": 15,
@@ -46092,22 +46092,22 @@
       "ATL": {
         "opponent": "TB",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "TB": {
         "opponent": "ATL",
         "is_home": false,
-        "final": false
+        "final": true
       },
       "BAL": {
         "opponent": "CLE",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "CLE": {
         "opponent": "BAL",
         "is_home": false,
-        "final": false
+        "final": true
       },
       "IND": {
         "opponent": "CIN",
@@ -46122,12 +46122,12 @@
       "MIA": {
         "opponent": "LAC",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "LAC": {
         "opponent": "MIA",
         "is_home": false,
-        "final": false
+        "final": true
       },
       "MIN": {
         "opponent": "WAS",
@@ -46142,32 +46142,32 @@
       "NO": {
         "opponent": "ARI",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "ARI": {
         "opponent": "NO",
         "is_home": false,
-        "final": false
+        "final": true
       },
       "NYJ": {
         "opponent": "NE",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "NE": {
         "opponent": "NYJ",
         "is_home": false,
-        "final": false
+        "final": true
       },
       "PIT": {
         "opponent": "CAR",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "CAR": {
         "opponent": "PIT",
         "is_home": false,
-        "final": false
+        "final": true
       },
       "LV": {
         "opponent": "TEN",
