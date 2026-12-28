@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T23:06:27.145505Z",
+  "updated_at": "2026-12-28T02:17:41.682299Z",
   "season": 2026,
   "current_week": 16,
   "regular_season_weeks": 15,
@@ -46172,22 +46172,22 @@
       "LV": {
         "opponent": "TEN",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "TEN": {
         "opponent": "LV",
         "is_home": false,
-        "final": false
+        "final": true
       },
       "KC": {
         "opponent": "SF",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "SF": {
         "opponent": "KC",
         "is_home": false,
-        "final": false
+        "final": true
       },
       "DAL": {
         "opponent": "JAX",
