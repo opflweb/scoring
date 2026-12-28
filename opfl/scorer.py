@@ -190,14 +190,16 @@ def build_matchup_week(
     Pairings come from data/schedules/{season}.json, not the Matchups tab: the
     commissioner doesn't keep that tab's pairing numbers current, so it can show
     a past week's games. The Matchups tab is only read for weeks the schedule
-    doesn't cover (the playoffs).
+    doesn't cover (the playoffs), and in a playoff week only its top games count:
+    the semifinals, or the Oakland Bowl and third place game. Everyone else is in
+    the Jamboree with no opponent, and the blocks below still hold old games.
 
     Returns:
         (teams_by_code, matchups) where matchups is a list of
         {'teams': [{'code': ...}, {'code': ...}]} with each code pointing into
         teams_by_code.
     """
-    from .config import get_starter_slots
+    from .config import get_playoff_structure, get_playoff_weeks, get_starter_slots
     from .constants import resolve_team_code
     from .excel_parser import parse_matchups_sheet, parse_roster_from_excel
 
@@ -232,6 +234,8 @@ def build_matchup_week(
             [side['code'] for side in m['teams']]
             for m in parse_matchups_sheet(excel_path, matchups_sheet)
         ]
+        if week in get_playoff_weeks():
+            pairings = pairings[: len(get_playoff_structure()['championship_seeds']) // 2]
 
     matchups = []
     for pair in pairings:

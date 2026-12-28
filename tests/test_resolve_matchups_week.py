@@ -203,3 +203,54 @@ def test_pairings_come_from_the_schedule_not_the_matchups_tab():
     schedule = json.loads((PROJECT_ROOT / 'data' / 'schedules' / '2026.json').read_text())
 
     assert [[side['code'] for side in m['teams']] for m in matchups] == schedule['weeks']['4']
+
+
+def test_playoff_weeks_only_use_the_top_two_matchups_tab_games(monkeypatch):
+    """In 2026 week 16 the blocks under the semifinals still held week 15's
+    games, which scheduled D/J and KEV twice."""
+    from opfl import build_matchup_week, excel_parser
+
+    tab = [('KEV', 'JOH'), ('J/M', 'D/J'), ('G/G', 'STL'), ('E/J', 'AND'), ('D/J', 'KEV')]
+    monkeypatch.setattr(
+        excel_parser,
+        'parse_matchups_sheet',
+        lambda *args: [{'teams': [{'code': a}, {'code': b}]} for a, b in tab],
+    )
+
+    _, matchups = build_matchup_week(str(WORKBOOK), 16, 2026, rosters_sheet=ROSTERS_SHEET)
+
+    assert [[side['code'] for side in m['teams']] for m in matchups] == [
+        ['KEV', 'JOH'],
+        ['J/M', 'D/J'],
+    ]
+
+
+def test_final_playoff_week_does_not_change_the_standings(monkeypatch):
+    """The bracket is seeded from the standings, so week 16 can't count."""
+    import export_for_web
+
+    weeks = [{'week': w, 'teams': [], 'has_scores': True, 'final': True} for w in (15, 16)]
+    counted = []
+    monkeypatch.setattr(export_for_web, 'load_schedule_rows', lambda season: [])
+    monkeypatch.setattr(export_for_web, 'get_current_nfl_week', lambda: 17)
+    monkeypatch.setattr(export_for_web, 'resolve_matchups_week', lambda path, week, season: week)
+    monkeypatch.setattr(
+        export_for_web, 'export_matchup_week', lambda *args: ({'week': 16, 'teams': []}, [])
+    )
+    monkeypatch.setattr(export_for_web, 'week_games_are_final', lambda *args: True)
+    monkeypatch.setattr(export_for_web, 'teams_missing_stats', lambda *args: set())
+    monkeypatch.setattr(export_for_web, 'save_week', lambda *args, **kwargs: False)
+    monkeypatch.setattr(export_for_web, 'load_all_weeks', lambda season: (weeks, {}))
+    monkeypatch.setattr(
+        export_for_web,
+        'build_standings',
+        lambda completed, schedule: counted.extend(w['week'] for w in completed) or [],
+    )
+    monkeypatch.setattr(export_for_web, 'calculate_team_stats', lambda *args: {})
+    monkeypatch.setattr(export_for_web, 'parse_taxi_squads', lambda *args: {})
+    monkeypatch.setattr(export_for_web, 'build_previous_seasons', lambda season: {})
+
+    result = export_for_web.export_season('irrelevant.xlsx', week_num=16, season=2026)
+
+    assert counted == [15]
+    assert result['standings_through_week'] == 15

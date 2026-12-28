@@ -24,8 +24,9 @@ Do this before Thursday night's kickoff, and again whenever lineups change.
 
 The scorer doesn't read this tab for regular-season weeks. Pairings come from
 `data/schedules/2026.json`, so the tab can show any week. It's only used for
-weeks the schedule file doesn't cover (the playoffs, weeks 16 and 17). Set it
-correctly for those weeks.
+weeks the schedule file doesn't cover (the playoffs, weeks 16 and 17). For those
+weeks, put the two bracket games in the **top two blocks**. The blocks below are
+ignored, because Jamboree teams have no opponent.
 
 ### Last week's archive (commissioner bookkeeping)
 
@@ -137,7 +138,7 @@ git add web/data.json data/ && git commit -m "Rescore week 3" && git push
 
 - [ ] Rosters: transactions entered
 - [ ] Rosters: old stars cleared, 9 new stars per team (all 12 teams)
-- [ ] Playoffs only: Matchups tab set to the week's games
+- [ ] Playoffs only: the week's two bracket games in the Matchups tab's top two blocks
 - [ ] Last week: `W{n}` sheet + Standings updated
 - [ ] `autoscorer.py --week N --quiet` looks right
 - [ ] Workbook committed and pushed

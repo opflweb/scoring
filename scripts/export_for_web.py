@@ -499,8 +499,10 @@ def export_season(excel_path, week_num=None, season=SEASON, force_rescore=False)
     for future_week, future_pairings in load_season_schedule(season).items():
         schedule.setdefault(future_week, future_pairings)
 
-    # Standings only count completed weeks.
-    completed = [w for w in weeks if w.get('final')]
+    # Standings only count completed regular-season weeks. Playoff weeks must
+    # stay out: the bracket is seeded from these standings, so counting week 16
+    # would reshuffle the seeds after the semifinals.
+    completed = [w for w in weeks if w.get('final') and w['week'] <= REGULAR_SEASON_WEEKS]
     standings = build_standings(completed, schedule)
     standings_through = max((w['week'] for w in completed), default=0)
     team_stats = calculate_team_stats(completed, schedule, standings)

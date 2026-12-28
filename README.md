@@ -217,7 +217,8 @@ rows 1 and 39):
   `RB Aaron Jones`) follow each roster and are not part of the lineup
 
 **`Matchups` tab** - the week's six head-to-head games, stacked vertically. Only
-read for playoff weeks; regular-season pairings come from `data/schedules/`:
+read for playoff weeks, and then only the top two games (the rest of the league
+is in the Jamboree); regular-season pairings come from `data/schedules/`:
 
 - Each block starts with the two owner names in columns A and D
 - The nine following rows are the starting lineup in
