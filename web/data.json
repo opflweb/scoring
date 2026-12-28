@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T02:51:39.264264Z",
+  "updated_at": "2026-12-28T07:13:36.922455Z",
   "season": 2026,
   "current_week": 16,
   "regular_season_weeks": 15,
@@ -46192,12 +46192,12 @@
       "DAL": {
         "opponent": "JAX",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "JAX": {
         "opponent": "DAL",
         "is_home": false,
-        "final": false
+        "final": true
       },
       "DET": {
         "opponent": "NYG",
