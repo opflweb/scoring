@@ -510,7 +510,7 @@ def export_season(excel_path, week_num=None, season=SEASON, force_rescore=False)
     # Playoffs only exist once the regular season is in the books.
     playoffs = None
     if current_nfl_week > REGULAR_SEASON_WEEKS and len(standings) >= 4:
-        playoffs = compute_playoff_data(weeks, standings, current_nfl_week)
+        playoffs = compute_playoff_data(weeks, standings)
 
     return {
         'updated_at': datetime.now(timezone.utc).isoformat().replace('+00:00', 'Z'),
@@ -937,7 +937,7 @@ def load_pending_trades():
     return []
 
 
-def compute_playoff_data(weeks_data, standings, current_nfl_week):
+def compute_playoff_data(weeks_data, standings):
     """
     Compute playoff bracket and Jamboree data.
 
@@ -948,6 +948,9 @@ def compute_playoff_data(weeks_data, standings, current_nfl_week):
     Jamboree:
     - All non-playoff teams (seeds 5-12)
     - Winner is whoever scores most total points over weeks 16-17
+
+    Scores show while a week is in progress, but winners are only named (and
+    week 17's games only filled in) once that week is final.
     """
     # Get final regular season standings (after week 15)
     if not standings or len(standings) < 4:
@@ -1016,7 +1019,7 @@ def compute_playoff_data(weeks_data, standings, current_nfl_week):
         sf1 = playoffs['week_16']['semifinal_1']
         sf1['higher_score'] = team_scores_16.get(sf1['higher_seed'], 0)
         sf1['lower_score'] = team_scores_16.get(sf1['lower_seed'], 0)
-        if sf1['higher_score'] > 0 or sf1['lower_score'] > 0:
+        if week_16_data.get('final'):
             if sf1['higher_score'] >= sf1['lower_score']:
                 sf1['winner'] = sf1['higher_seed']
                 sf1['loser'] = sf1['lower_seed']
@@ -1028,7 +1031,7 @@ def compute_playoff_data(weeks_data, standings, current_nfl_week):
         sf2 = playoffs['week_16']['semifinal_2']
         sf2['higher_score'] = team_scores_16.get(sf2['higher_seed'], 0)
         sf2['lower_score'] = team_scores_16.get(sf2['lower_seed'], 0)
-        if sf2['higher_score'] > 0 or sf2['lower_score'] > 0:
+        if week_16_data.get('final'):
             if sf2['higher_score'] >= sf2['lower_score']:
                 sf2['winner'] = sf2['higher_seed']
                 sf2['loser'] = sf2['lower_seed']
@@ -1053,7 +1056,7 @@ def compute_playoff_data(weeks_data, standings, current_nfl_week):
         if champ['team1'] and champ['team2']:
             champ['score1'] = team_scores_17.get(champ['team1'], 0)
             champ['score2'] = team_scores_17.get(champ['team2'], 0)
-            if champ['score1'] > 0 or champ['score2'] > 0:
+            if week_17_data.get('final'):
                 if champ['score1'] >= champ['score2']:
                     champ['winner'] = champ['team1']
                     champ['loser'] = champ['team2']
@@ -1066,7 +1069,7 @@ def compute_playoff_data(weeks_data, standings, current_nfl_week):
         if third['team1'] and third['team2']:
             third['score1'] = team_scores_17.get(third['team1'], 0)
             third['score2'] = team_scores_17.get(third['team2'], 0)
-            if third['score1'] > 0 or third['score2'] > 0:
+            if week_17_data.get('final'):
                 if third['score1'] >= third['score2']:
                     third['winner'] = third['team1']
                     third['loser'] = third['team2']
@@ -1109,7 +1112,7 @@ def compute_playoff_data(weeks_data, standings, current_nfl_week):
     playoffs['jamboree']['standings'] = jamboree_standings
 
     # Determine Jamboree winner if week 17 is complete
-    if jamboree_standings and current_nfl_week > 17:
+    if jamboree_standings and week_17_data and week_17_data.get('final'):
         playoffs['jamboree']['winner'] = jamboree_standings[0]['abbrev']
 
     return playoffs
