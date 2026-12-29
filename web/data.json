@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T21:38:02.319653Z",
+  "updated_at": "2026-12-29T00:45:11.211450Z",
   "season": 2026,
   "current_week": 16,
   "regular_season_weeks": 15,
@@ -45367,30 +45367,30 @@
         "lower_seed": "J/M",
         "higher_score": 35.0,
         "lower_score": 49.0,
-        "winner": "J/M",
-        "loser": "D/J"
+        "winner": null,
+        "loser": null
       },
       "semifinal_2": {
         "higher_seed": "JOH",
         "lower_seed": "KEV",
         "higher_score": 43.0,
         "lower_score": 23.0,
-        "winner": "JOH",
-        "loser": "KEV"
+        "winner": null,
+        "loser": null
       }
     },
     "week_17": {
       "championship": {
-        "team1": "J/M",
-        "team2": "JOH",
+        "team1": null,
+        "team2": null,
         "score1": 0,
         "score2": 0,
         "winner": null,
         "loser": null
       },
       "third_place": {
-        "team1": "D/J",
-        "team2": "KEV",
+        "team1": null,
+        "team2": null,
         "score1": 0,
         "score2": 0,
         "winner": null,
