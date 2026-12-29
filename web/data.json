@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29T00:45:11.211450Z",
+  "updated_at": "2026-12-29T11:41:58.209565Z",
   "season": 2026,
-  "current_week": 16,
+  "current_week": 17,
   "regular_season_weeks": 15,
   "weeks": [
     {
@@ -41258,8 +41258,7 @@
               "breakdown": {
                 "touchdowns": 6,
                 "fumbles_lost": -1
-              },
-              "projected_points": 12.9
+              }
             },
             {
               "name": "Jordan Love",
@@ -41272,8 +41271,7 @@
                 "passing_yards": 3,
                 "touchdowns": 12,
                 "interceptions": -2
-              },
-              "projected_points": 15.2
+              }
             },
             {
               "name": "Brock Purdy",
@@ -41287,8 +41285,7 @@
                 "interceptions": -2,
                 "fumbles_lost": -1,
                 "floor_applied": true
-              },
-              "projected_points": 14.2
+              }
             },
             {
               "name": "Jeremiyah Love",
@@ -41299,8 +41296,7 @@
               "found": true,
               "breakdown": {
                 "combined_rush_rec_yards": 2
-              },
-              "projected_points": 4.9
+              }
             },
             {
               "name": "Josh Jacobs",
@@ -41309,8 +41305,7 @@
               "score": 0.0,
               "starter": true,
               "found": true,
-              "breakdown": {},
-              "projected_points": 6.0
+              "breakdown": {}
             },
             {
               "name": "Travis Etienne",
@@ -41319,8 +41314,7 @@
               "score": 0.0,
               "starter": true,
               "found": true,
-              "breakdown": {},
-              "projected_points": 3.6
+              "breakdown": {}
             },
             {
               "name": "RJ Harvey",
@@ -41329,8 +41323,7 @@
               "score": 0.0,
               "starter": false,
               "found": true,
-              "breakdown": {},
-              "projected_points": 3.2
+              "breakdown": {}
             },
             {
               "name": "Puka Nacua",
@@ -41339,8 +41332,7 @@
               "score": 0.0,
               "starter": false,
               "found": false,
-              "breakdown": {},
-              "projected_points": 4.9
+              "breakdown": {}
             },
             {
               "name": "Davante Adams",
@@ -41349,8 +41341,7 @@
               "score": 0.0,
               "starter": false,
               "found": false,
-              "breakdown": {},
-              "projected_points": 3.8
+              "breakdown": {}
             },
             {
               "name": "Mike Evans",
@@ -41359,8 +41350,7 @@
               "score": 0.0,
               "starter": true,
               "found": false,
-              "breakdown": {},
-              "projected_points": 2.5
+              "breakdown": {}
             },
             {
               "name": "Alec Pierce",
@@ -41369,8 +41359,7 @@
               "score": 0.0,
               "starter": false,
               "found": false,
-              "breakdown": {},
-              "projected_points": 3.4
+              "breakdown": {}
             },
             {
               "name": "Deebo Samuel",
@@ -41379,8 +41368,7 @@
               "score": 0.0,
               "starter": true,
               "found": false,
-              "breakdown": {},
-              "projected_points": 2.8
+              "breakdown": {}
             },
             {
               "name": "Dalton Schultz",
@@ -41389,8 +41377,7 @@
               "score": 0.0,
               "starter": false,
               "found": true,
-              "breakdown": {},
-              "projected_points": 2.1
+              "breakdown": {}
             },
             {
               "name": "Colby Parkinson",
@@ -41399,8 +41386,7 @@
               "score": 0.0,
               "starter": true,
               "found": true,
-              "breakdown": {},
-              "projected_points": 2.2
+              "breakdown": {}
             },
             {
               "name": "Pat Freiermuth",
@@ -41409,8 +41395,7 @@
               "score": 0.0,
               "starter": false,
               "found": false,
-              "breakdown": {},
-              "projected_points": 3.1
+              "breakdown": {}
             },
             {
               "name": "Will Reichard",
@@ -41422,8 +41407,7 @@
               "breakdown": {
                 "pat_made": 1,
                 "fg_50+": 4
-              },
-              "projected_points": 7.0
+              }
             },
             {
               "name": "Brandon McManus",
@@ -41436,8 +41420,7 @@
                 "pat_made": 1,
                 "fg_30_39": 2,
                 "fg_50+": 4
-              },
-              "projected_points": 4.9
+              }
             },
             {
               "name": "Denver",
@@ -41450,8 +41433,7 @@
                 "points_allowed": 0,
                 "fumble_recoveries": 4,
                 "sacks": 4
-              },
-              "projected_points": 6.3
+              }
             },
             {
               "name": "Baltimore",
@@ -41463,8 +41445,7 @@
               "breakdown": {
                 "points_allowed": 0,
                 "sacks": 7
-              },
-              "projected_points": 6.0
+              }
             },
             {
               "name": "Sean McVay",
@@ -41475,8 +41456,7 @@
               "found": true,
               "breakdown": {
                 "loss": 0
-              },
-              "projected_points": 3.0
+              }
             },
             {
               "name": "Ben Johnson",
@@ -41487,8 +41467,7 @@
               "found": true,
               "breakdown": {
                 "home_favorite_win": 4
-              },
-              "projected_points": 3.7
+              }
             }
           ],
           "total_score": 12.0,
@@ -41506,8 +41485,7 @@
               "score": 0.0,
               "starter": false,
               "found": false,
-              "breakdown": {},
-              "projected_points": 17.0
+              "breakdown": {}
             },
             {
               "name": "Ty Simpson",
@@ -41516,8 +41494,7 @@
               "score": 0.0,
               "starter": false,
               "found": false,
-              "breakdown": {},
-              "projected_points": 12.6
+              "breakdown": {}
             },
             {
               "name": "Mac Jones",
@@ -41526,8 +41503,7 @@
               "score": 0.0,
               "starter": true,
               "found": false,
-              "breakdown": {},
-              "projected_points": 6.2
+              "breakdown": {}
             },
             {
               "name": "De'Von Achane",
@@ -41536,8 +41512,7 @@
               "score": 0.0,
               "starter": false,
               "found": false,
-              "breakdown": {},
-              "projected_points": 5.6
+              "breakdown": {}
             },
             {
               "name": "Braelon Allen",
@@ -41549,8 +41524,7 @@
               "breakdown": {
                 "rushing_yards": 3,
                 "touchdowns": 6
-              },
-              "projected_points": 3.6
+              }
             },
             {
               "name": "Kaleb Johnson",
@@ -41559,8 +41533,7 @@
               "score": 0.0,
               "starter": false,
               "found": false,
-              "breakdown": {},
-              "projected_points": 2.7
+              "breakdown": {}
             },
             {
               "name": "Isiah Pacheco",
@@ -41569,8 +41542,7 @@
               "score": 0.0,
               "starter": true,
               "found": false,
-              "breakdown": {},
-              "projected_points": 4.0
+              "breakdown": {}
             },
             {
               "name": "Tet McMillan",
@@ -41581,8 +41553,7 @@
               "found": true,
               "breakdown": {
                 "receiving_yards": 3
-              },
-              "projected_points": 3.6
+              }
             },
             {
               "name": "Brian Thomas",
@@ -41591,8 +41562,7 @@
               "score": 0.0,
               "starter": false,
               "found": true,
-              "breakdown": {},
-              "projected_points": 2.9
+              "breakdown": {}
             },
             {
               "name": "KC Concepcion",
@@ -41601,8 +41571,7 @@
               "score": 0.0,
               "starter": true,
               "found": true,
-              "breakdown": {},
-              "projected_points": 3.5
+              "breakdown": {}
             },
             {
               "name": "Denzel Boston",
@@ -41614,8 +41583,7 @@
               "breakdown": {
                 "receiving_yards": 2,
                 "touchdowns": 6
-              },
-              "projected_points": 3.8
+              }
             },
             {
               "name": "Germie Bernard",
@@ -41624,8 +41592,7 @@
               "score": 0.0,
               "starter": false,
               "found": true,
-              "breakdown": {},
-              "projected_points": 4.3
+              "breakdown": {}
             },
             {
               "name": "Tyler Warren",
@@ -41637,8 +41604,7 @@
               "breakdown": {
                 "receiving_yards": 3,
                 "touchdowns": 6
-              },
-              "projected_points": 2.9
+              }
             },
             {
               "name": "Eli Stowars",
@@ -41647,8 +41613,7 @@
               "score": 0.0,
               "starter": false,
               "found": true,
-              "breakdown": {},
-              "projected_points": 3.1
+              "breakdown": {}
             },
             {
               "name": "Eli Raridon",
@@ -41657,8 +41622,7 @@
               "score": 0.0,
               "starter": false,
               "found": false,
-              "breakdown": {},
-              "projected_points": 4.3
+              "breakdown": {}
             },
             {
               "name": "Tyler Loop",
@@ -41672,8 +41636,7 @@
                 "fg_1_29": 1,
                 "fg_40_49": 3,
                 "fg_50+": 4
-              },
-              "projected_points": 5.4
+              }
             },
             {
               "name": "Jake Moody",
@@ -41686,8 +41649,7 @@
                 "fg_30_39": 2,
                 "fg_40_49": 3,
                 "fg_50+": 4
-              },
-              "projected_points": 4.1
+              }
             },
             {
               "name": "Houston",
@@ -41700,8 +41662,7 @@
                 "points_allowed": 4,
                 "fumble_recoveries": 2,
                 "sacks": 3
-              },
-              "projected_points": 6.2
+              }
             },
             {
               "name": "New Orleans",
@@ -41715,20 +41676,18 @@
                 "interceptions": 6,
                 "fumble_recoveries": 2,
                 "sacks": 2
-              },
-              "projected_points": 5.6
+              }
             },
             {
               "name": "Dan Campbell",
               "nfl_team": "DET",
               "position": "HC",
-              "score": 0.0,
+              "score": 4,
               "starter": false,
               "found": true,
               "breakdown": {
-                "loss": 0
-              },
-              "projected_points": 3.0
+                "home_favorite_win": 4
+              }
             },
             {
               "name": "Klint Kubiak",
@@ -41739,12 +41698,11 @@
               "found": true,
               "breakdown": {
                 "home_favorite_win": 4
-              },
-              "projected_points": 2.3
+              }
             }
           ],
           "total_score": 43.0,
-          "score_rank": 5
+          "score_rank": 6
         },
         {
           "name": "JOHN",
@@ -41762,8 +41720,7 @@
                 "passing_yards": 4,
                 "touchdowns": 6,
                 "two_point_conversions": 2
-              },
-              "projected_points": 13.4
+              }
             },
             {
               "name": "Dak Prescott",
@@ -41776,8 +41733,7 @@
                 "passing_yards": 3,
                 "touchdowns": 18,
                 "interceptions": -2
-              },
-              "projected_points": 16.1
+              }
             },
             {
               "name": "Cam Ward",
@@ -41789,8 +41745,7 @@
               "breakdown": {
                 "passing_yards": 2,
                 "interceptions": -1
-              },
-              "projected_points": 14.2
+              }
             },
             {
               "name": "Kyren Williams",
@@ -41799,8 +41754,7 @@
               "score": 0.0,
               "starter": false,
               "found": true,
-              "breakdown": {},
-              "projected_points": 4.6
+              "breakdown": {}
             },
             {
               "name": "D'Andre Swift",
@@ -41811,8 +41765,7 @@
               "found": true,
               "breakdown": {
                 "touchdowns": 12
-              },
-              "projected_points": 6.5
+              }
             },
             {
               "name": "Blake Corum",
@@ -41823,8 +41776,7 @@
               "found": true,
               "breakdown": {
                 "touchdowns": 6
-              },
-              "projected_points": 4.5
+              }
             },
             {
               "name": "Kaelon Black",
@@ -41833,8 +41785,7 @@
               "score": 0.0,
               "starter": false,
               "found": true,
-              "breakdown": {},
-              "projected_points": 4.0
+              "breakdown": {}
             },
             {
               "name": "Ja'Marr Chase",
@@ -41845,8 +41796,7 @@
               "found": true,
               "breakdown": {
                 "touchdowns": 6
-              },
-              "projected_points": 4.5
+              }
             },
             {
               "name": "Tee Higgins",
@@ -41857,8 +41807,7 @@
               "found": true,
               "breakdown": {
                 "touchdowns": 6
-              },
-              "projected_points": 4.7
+              }
             },
             {
               "name": "Jordyn Tyson",
@@ -41869,8 +41818,7 @@
               "found": true,
               "breakdown": {
                 "receiving_yards": 2
-              },
-              "projected_points": 3.6
+              }
             },
             {
               "name": "DK Metcalf",
@@ -41879,8 +41827,7 @@
               "score": 0.0,
               "starter": false,
               "found": true,
-              "breakdown": {},
-              "projected_points": 3.5
+              "breakdown": {}
             },
             {
               "name": "Jalen Coker",
@@ -41891,8 +41838,7 @@
               "found": true,
               "breakdown": {
                 "touchdowns": 6
-              },
-              "projected_points": 2.6
+              }
             },
             {
               "name": "Tucker Kraft",
@@ -41901,8 +41847,7 @@
               "score": 0.0,
               "starter": false,
               "found": false,
-              "breakdown": {},
-              "projected_points": 3.2
+              "breakdown": {}
             },
             {
               "name": "Sam LaPorta",
@@ -41910,9 +41855,8 @@
               "position": "TE",
               "score": 0.0,
               "starter": true,
-              "found": false,
-              "breakdown": {},
-              "projected_points": 2.8
+              "found": true,
+              "breakdown": {}
             },
             {
               "name": "Dallas Goedert",
@@ -41921,8 +41865,7 @@
               "score": 0.0,
               "starter": false,
               "found": true,
-              "breakdown": {},
-              "projected_points": 3.8
+              "breakdown": {}
             },
             {
               "name": "Cameron Dicker",
@@ -41936,8 +41879,7 @@
                 "fg_1_29": 2,
                 "fg_30_39": 2,
                 "fg_missed": -2
-              },
-              "projected_points": 7.0
+              }
             },
             {
               "name": "Matt Gay",
@@ -41951,8 +41893,7 @@
                 "fg_1_29": 2,
                 "fg_40_49": 3,
                 "fg_missed": -2
-              },
-              "projected_points": 7.4
+              }
             },
             {
               "name": "San Francisco",
@@ -41965,8 +41906,7 @@
                 "points_allowed": 0,
                 "interceptions": 2,
                 "sacks": 1
-              },
-              "projected_points": 5.0
+              }
             },
             {
               "name": "Chicago",
@@ -41979,8 +41919,7 @@
                 "points_allowed": 0,
                 "interceptions": 4,
                 "sacks": 2
-              },
-              "projected_points": 6.0
+              }
             },
             {
               "name": "John Harbaugh",
@@ -41991,8 +41930,7 @@
               "found": true,
               "breakdown": {
                 "loss": 0
-              },
-              "projected_points": 3.2
+              }
             },
             {
               "name": "DeMeco Ryans",
@@ -42003,12 +41941,11 @@
               "found": true,
               "breakdown": {
                 "road_favorite_win": 5
-              },
-              "projected_points": 2.6
+              }
             }
           ],
           "total_score": 43.0,
-          "score_rank": 6
+          "score_rank": 7
         },
         {
           "name": "KEVIN",
@@ -42022,8 +41959,7 @@
               "score": 0.0,
               "starter": false,
               "found": false,
-              "breakdown": {},
-              "projected_points": 13.4
+              "breakdown": {}
             },
             {
               "name": "Matthew Stafford",
@@ -42035,8 +41971,7 @@
               "breakdown": {
                 "interceptions": -2,
                 "floor_applied": true
-              },
-              "projected_points": 13.0
+              }
             },
             {
               "name": "Kirk Cousins",
@@ -42049,18 +41984,20 @@
                 "passing_yards": 2,
                 "touchdowns": 6,
                 "interceptions": -1
-              },
-              "projected_points": 11.7
+              }
             },
             {
               "name": "Jahmyr Gibbs",
               "nfl_team": "DET",
               "position": "RB",
-              "score": 0.0,
+              "score": 13.0,
               "starter": true,
-              "found": false,
-              "breakdown": {},
-              "projected_points": 9.8
+              "found": true,
+              "breakdown": {
+                "rushing_yards": 2,
+                "touchdowns": 12,
+                "fumbles_lost": -1
+              }
             },
             {
               "name": "Tyler Allgeier",
@@ -42071,8 +42008,7 @@
               "found": true,
               "breakdown": {
                 "touchdowns": 6
-              },
-              "projected_points": 5.5
+              }
             },
             {
               "name": "Rachaad White",
@@ -42081,8 +42017,7 @@
               "score": 0.0,
               "starter": false,
               "found": true,
-              "breakdown": {},
-              "projected_points": 2.8
+              "breakdown": {}
             },
             {
               "name": "Woody Marks",
@@ -42091,8 +42026,7 @@
               "score": 0.0,
               "starter": false,
               "found": true,
-              "breakdown": {},
-              "projected_points": 3.7
+              "breakdown": {}
             },
             {
               "name": "Zay Flowers",
@@ -42101,8 +42035,7 @@
               "score": 0.0,
               "starter": true,
               "found": true,
-              "breakdown": {},
-              "projected_points": 4.0
+              "breakdown": {}
             },
             {
               "name": "Emeka Egbuka",
@@ -42114,8 +42047,7 @@
               "breakdown": {
                 "receiving_yards": 2,
                 "touchdowns": 6
-              },
-              "projected_points": 2.8
+              }
             },
             {
               "name": "Christian Watson",
@@ -42124,8 +42056,7 @@
               "score": 0.0,
               "starter": true,
               "found": true,
-              "breakdown": {},
-              "projected_points": 6.4
+              "breakdown": {}
             },
             {
               "name": "Jordan Addison",
@@ -42134,8 +42065,7 @@
               "score": 0.0,
               "starter": false,
               "found": true,
-              "breakdown": {},
-              "projected_points": 3.3
+              "breakdown": {}
             },
             {
               "name": "Michael Wilson",
@@ -42144,8 +42074,7 @@
               "score": 0.0,
               "starter": false,
               "found": false,
-              "breakdown": {},
-              "projected_points": 2.9
+              "breakdown": {}
             },
             {
               "name": "Travis Kelce",
@@ -42156,8 +42085,7 @@
               "found": true,
               "breakdown": {
                 "receiving_yards": 2
-              },
-              "projected_points": 4.0
+              }
             },
             {
               "name": "Brenton Strange",
@@ -42166,8 +42094,7 @@
               "score": 0.0,
               "starter": false,
               "found": true,
-              "breakdown": {},
-              "projected_points": 2.3
+              "breakdown": {}
             },
             {
               "name": "Michael Mayer",
@@ -42176,8 +42103,7 @@
               "score": 0.0,
               "starter": false,
               "found": false,
-              "breakdown": {},
-              "projected_points": 3.1
+              "breakdown": {}
             },
             {
               "name": "Brandon Aubrey",
@@ -42189,8 +42115,7 @@
               "breakdown": {
                 "pat_made": 3,
                 "fg_50+": 4
-              },
-              "projected_points": 6.1
+              }
             },
             {
               "name": "Chris Boswell",
@@ -42202,8 +42127,7 @@
               "breakdown": {
                 "fg_missed": -2,
                 "floor_applied": true
-              },
-              "projected_points": 6.9
+              }
             },
             {
               "name": "LA Rams",
@@ -42215,8 +42139,7 @@
               "breakdown": {
                 "points_allowed": 0,
                 "sacks": 1
-              },
-              "projected_points": 6.1
+              }
             },
             {
               "name": "Jacksonville",
@@ -42229,8 +42152,7 @@
                 "points_allowed": 0,
                 "interceptions": 4,
                 "sacks": 2
-              },
-              "projected_points": 7.1
+              }
             },
             {
               "name": "Kyle Shanahan",
@@ -42241,8 +42163,7 @@
               "found": true,
               "breakdown": {
                 "loss": 0
-              },
-              "projected_points": 3.7
+              }
             },
             {
               "name": "Kevin Stefanski",
@@ -42253,12 +42174,11 @@
               "found": true,
               "breakdown": {
                 "loss": 0
-              },
-              "projected_points": 2.2
+              }
             }
           ],
-          "total_score": 23.0,
-          "score_rank": 11
+          "total_score": 36.0,
+          "score_rank": 9
         },
         {
           "name": "DANNY/JOEY",
@@ -42275,8 +42195,7 @@
               "breakdown": {
                 "passing_yards": 3,
                 "touchdowns": 18
-              },
-              "projected_points": 15.0
+              }
             },
             {
               "name": "Malik Willis",
@@ -42288,8 +42207,7 @@
               "breakdown": {
                 "passing_yards": 2,
                 "interceptions": -2
-              },
-              "projected_points": 12.2
+              }
             },
             {
               "name": "Geno Smith",
@@ -42300,8 +42218,7 @@
               "found": true,
               "breakdown": {
                 "touchdowns": 6
-              },
-              "projected_points": 14.0
+              }
             },
             {
               "name": "Omarion Hampton",
@@ -42310,8 +42227,7 @@
               "score": 0.0,
               "starter": true,
               "found": true,
-              "breakdown": {},
-              "projected_points": 4.7
+              "breakdown": {}
             },
             {
               "name": "James Cook",
@@ -42320,8 +42236,7 @@
               "score": 0.0,
               "starter": true,
               "found": true,
-              "breakdown": {},
-              "projected_points": 7.4
+              "breakdown": {}
             },
             {
               "name": "Ollie Gordon",
@@ -42332,8 +42247,7 @@
               "found": true,
               "breakdown": {
                 "touchdowns": 6
-              },
-              "projected_points": 4.3
+              }
             },
             {
               "name": "Rhamondre Stevenson",
@@ -42342,18 +42256,18 @@
               "score": 0.0,
               "starter": false,
               "found": true,
-              "breakdown": {},
-              "projected_points": 4.6
+              "breakdown": {}
             },
             {
               "name": "Amon-Ra St. Brown",
               "nfl_team": "DET",
               "position": "WR",
-              "score": 0.0,
+              "score": 3.0,
               "starter": false,
-              "found": false,
-              "breakdown": {},
-              "projected_points": 5.1
+              "found": true,
+              "breakdown": {
+                "receiving_yards": 3
+              }
             },
             {
               "name": "Matthew Golden",
@@ -42364,8 +42278,7 @@
               "found": true,
               "breakdown": {
                 "touchdowns": 6
-              },
-              "projected_points": 5.9
+              }
             },
             {
               "name": "Luther Burden",
@@ -42374,8 +42287,7 @@
               "score": 0.0,
               "starter": true,
               "found": true,
-              "breakdown": {},
-              "projected_points": 2.4
+              "breakdown": {}
             },
             {
               "name": "Caleb Douglas",
@@ -42386,8 +42298,7 @@
               "found": true,
               "breakdown": {
                 "receiving_yards": 6
-              },
-              "projected_points": 3.3
+              }
             },
             {
               "name": "Ryan Fluornoy",
@@ -42396,8 +42307,7 @@
               "score": 0.0,
               "starter": false,
               "found": true,
-              "breakdown": {},
-              "projected_points": 3.7
+              "breakdown": {}
             },
             {
               "name": "TJ Hockenson",
@@ -42409,8 +42319,7 @@
               "breakdown": {
                 "receiving_yards": 2,
                 "fumbles_lost": -1
-              },
-              "projected_points": 2.9
+              }
             },
             {
               "name": "Juwan Johnson",
@@ -42421,8 +42330,7 @@
               "found": true,
               "breakdown": {
                 "touchdowns": 6
-              },
-              "projected_points": 3.4
+              }
             },
             {
               "name": "Chig Okonkwo",
@@ -42431,8 +42339,7 @@
               "score": 0.0,
               "starter": false,
               "found": true,
-              "breakdown": {},
-              "projected_points": 2.5
+              "breakdown": {}
             },
             {
               "name": "Eddie Pineiro",
@@ -42445,8 +42352,7 @@
                 "fg_1_29": 1,
                 "fg_40_49": 3,
                 "fg_50+": 4
-              },
-              "projected_points": 6.1
+              }
             },
             {
               "name": "Wil Lutz",
@@ -42459,8 +42365,7 @@
                 "fg_1_29": 2,
                 "fg_30_39": 2,
                 "fg_40_49": 3
-              },
-              "projected_points": 5.8
+              }
             },
             {
               "name": "New England",
@@ -42473,8 +42378,7 @@
                 "points_allowed": -4,
                 "fumble_recoveries": 2,
                 "sacks": 2
-              },
-              "projected_points": 7.1
+              }
             },
             {
               "name": "Kansas City",
@@ -42488,8 +42392,7 @@
                 "interceptions": 4,
                 "fumble_recoveries": 2,
                 "sacks": 3
-              },
-              "projected_points": 6.5
+              }
             },
             {
               "name": "Mike Vrabel",
@@ -42500,8 +42403,7 @@
               "found": true,
               "breakdown": {
                 "loss": 0
-              },
-              "projected_points": 3.7
+              }
             },
             {
               "name": "Sean Payton",
@@ -42512,12 +42414,11 @@
               "found": true,
               "breakdown": {
                 "loss": 0
-              },
-              "projected_points": 3.3
+              }
             }
           ],
           "total_score": 35.0,
-          "score_rank": 9
+          "score_rank": 10
         },
         {
           "name": "GREG/GRIFFIN",
@@ -42531,8 +42432,7 @@
               "score": 0.0,
               "starter": false,
               "found": false,
-              "breakdown": {},
-              "projected_points": 11.3
+              "breakdown": {}
             },
             {
               "name": "Baker Mayfield",
@@ -42544,8 +42444,7 @@
               "breakdown": {
                 "passing_yards": 2,
                 "touchdowns": 6
-              },
-              "projected_points": 10.5
+              }
             },
             {
               "name": "Carson Beck",
@@ -42558,8 +42457,7 @@
                 "interceptions": -3,
                 "fumbles_lost": -1,
                 "floor_applied": true
-              },
-              "projected_points": 11.9
+              }
             },
             {
               "name": "Quinshon Judkins",
@@ -42568,8 +42466,7 @@
               "score": 0.0,
               "starter": false,
               "found": true,
-              "breakdown": {},
-              "projected_points": 3.0
+              "breakdown": {}
             },
             {
               "name": "Jaylen Warren",
@@ -42578,8 +42475,7 @@
               "score": 0.0,
               "starter": false,
               "found": true,
-              "breakdown": {},
-              "projected_points": 5.0
+              "breakdown": {}
             },
             {
               "name": "Chuba Hubbard",
@@ -42592,8 +42488,7 @@
                 "rushing_yards": 3,
                 "touchdowns": 6,
                 "fumbles_lost": -2
-              },
-              "projected_points": 6.9
+              }
             },
             {
               "name": "Jonah Coleman",
@@ -42602,8 +42497,7 @@
               "score": 0.0,
               "starter": true,
               "found": true,
-              "breakdown": {},
-              "projected_points": 4.9
+              "breakdown": {}
             },
             {
               "name": "Jaxon Smith-Njigba",
@@ -42615,8 +42509,7 @@
               "breakdown": {
                 "receiving_yards": 3,
                 "touchdowns": 6
-              },
-              "projected_points": 6.4
+              }
             },
             {
               "name": "Rashee Rice",
@@ -42627,8 +42520,7 @@
               "found": true,
               "breakdown": {
                 "touchdowns": 6
-              },
-              "projected_points": 4.1
+              }
             },
             {
               "name": "DJ Moore",
@@ -42640,8 +42532,7 @@
               "breakdown": {
                 "touchdowns": 6,
                 "fumbles_lost": -1
-              },
-              "projected_points": 3.9
+              }
             },
             {
               "name": "Ja'Kobi Lane",
@@ -42652,8 +42543,7 @@
               "found": true,
               "breakdown": {
                 "receiving_yards": 2
-              },
-              "projected_points": 2.9
+              }
             },
             {
               "name": "Keon Coleman",
@@ -42662,8 +42552,7 @@
               "score": 0.0,
               "starter": false,
               "found": true,
-              "breakdown": {},
-              "projected_points": 2.7
+              "breakdown": {}
             },
             {
               "name": "Jake Ferguson",
@@ -42672,8 +42561,7 @@
               "score": 0.0,
               "starter": false,
               "found": false,
-              "breakdown": {},
-              "projected_points": 3.1
+              "breakdown": {}
             },
             {
               "name": "Mike Gesicki",
@@ -42684,8 +42572,7 @@
               "found": true,
               "breakdown": {
                 "touchdowns": 6
-              },
-              "projected_points": 2.1
+              }
             },
             {
               "name": "Mason Taylor",
@@ -42694,8 +42581,7 @@
               "score": 0.0,
               "starter": true,
               "found": true,
-              "breakdown": {},
-              "projected_points": 2.9
+              "breakdown": {}
             },
             {
               "name": "Jason Myers",
@@ -42708,8 +42594,7 @@
                 "pat_made": 2,
                 "fg_30_39": 2,
                 "fg_50+": 4
-              },
-              "projected_points": 6.2
+              }
             },
             {
               "name": "Cairo Santos",
@@ -42720,8 +42605,7 @@
               "found": true,
               "breakdown": {
                 "pat_made": 3
-              },
-              "projected_points": 5.6
+              }
             },
             {
               "name": "Seattle",
@@ -42733,8 +42617,7 @@
               "breakdown": {
                 "points_allowed": 4,
                 "interceptions": 4
-              },
-              "projected_points": 7.8
+              }
             },
             {
               "name": "Tampa Bay",
@@ -42747,8 +42630,7 @@
                 "points_allowed": 6,
                 "interceptions": 2,
                 "sacks": 4
-              },
-              "projected_points": 6.1
+              }
             },
             {
               "name": "Jesse Minter",
@@ -42759,8 +42641,7 @@
               "found": true,
               "breakdown": {
                 "home_favorite_win": 4
-              },
-              "projected_points": 2.5
+              }
             },
             {
               "name": "Todd Monken",
@@ -42771,12 +42652,11 @@
               "found": true,
               "breakdown": {
                 "loss": 0
-              },
-              "projected_points": 2.4
+              }
             }
           ],
           "total_score": 40.0,
-          "score_rank": 7
+          "score_rank": 8
         },
         {
           "name": "ERIC/JEFF",
@@ -42793,8 +42673,7 @@
               "breakdown": {
                 "passing_yards": 2,
                 "touchdowns": 12
-              },
-              "projected_points": 12.5
+              }
             },
             {
               "name": "Aaron Rodgers",
@@ -42803,8 +42682,7 @@
               "score": 0.0,
               "starter": false,
               "found": false,
-              "breakdown": {},
-              "projected_points": 12.9
+              "breakdown": {}
             },
             {
               "name": "Jameis Winston",
@@ -42812,9 +42690,8 @@
               "position": "QB",
               "score": 0.0,
               "starter": false,
-              "found": false,
-              "breakdown": {},
-              "projected_points": 12.6
+              "found": true,
+              "breakdown": {}
             },
             {
               "name": "TreVeyon Henderson",
@@ -42823,8 +42700,7 @@
               "score": 0.0,
               "starter": false,
               "found": false,
-              "breakdown": {},
-              "projected_points": 4.0
+              "breakdown": {}
             },
             {
               "name": "Javonte Williams",
@@ -42833,8 +42709,7 @@
               "score": 0.0,
               "starter": true,
               "found": true,
-              "breakdown": {},
-              "projected_points": 5.2
+              "breakdown": {}
             },
             {
               "name": "Jacory Croskey-Merritt",
@@ -42846,8 +42721,7 @@
               "breakdown": {
                 "rushing_yards": 4,
                 "touchdowns": 6
-              },
-              "projected_points": 3.4
+              }
             },
             {
               "name": "Jadarian Price",
@@ -42856,8 +42730,7 @@
               "score": 0.0,
               "starter": false,
               "found": false,
-              "breakdown": {},
-              "projected_points": 2.6
+              "breakdown": {}
             },
             {
               "name": "Nico Collins",
@@ -42866,8 +42739,7 @@
               "score": 0.0,
               "starter": false,
               "found": true,
-              "breakdown": {},
-              "projected_points": 4.1
+              "breakdown": {}
             },
             {
               "name": "Khalil Shakir",
@@ -42879,8 +42751,7 @@
               "breakdown": {
                 "receiving_yards": 3,
                 "touchdowns": 6
-              },
-              "projected_points": 3.2
+              }
             },
             {
               "name": "Kayshon Boutte",
@@ -42889,8 +42760,7 @@
               "score": 0.0,
               "starter": false,
               "found": false,
-              "breakdown": {},
-              "projected_points": 2.8
+              "breakdown": {}
             },
             {
               "name": "Terry McLaurin",
@@ -42899,8 +42769,7 @@
               "score": 0.0,
               "starter": false,
               "found": false,
-              "breakdown": {},
-              "projected_points": 2.9
+              "breakdown": {}
             },
             {
               "name": "Antonio Williams",
@@ -42912,8 +42781,7 @@
               "breakdown": {
                 "receiving_yards": 3,
                 "touchdowns": 6
-              },
-              "projected_points": 1.9
+              }
             },
             {
               "name": "Colston Loveland",
@@ -42922,8 +42790,7 @@
               "score": 0.0,
               "starter": false,
               "found": true,
-              "breakdown": {},
-              "projected_points": 2.2
+              "breakdown": {}
             },
             {
               "name": "Hunter Henry",
@@ -42932,8 +42799,7 @@
               "score": 0.0,
               "starter": true,
               "found": true,
-              "breakdown": {},
-              "projected_points": 3.5
+              "breakdown": {}
             },
             {
               "name": "Zach Ertz",
@@ -42942,8 +42808,7 @@
               "score": 0.0,
               "starter": false,
               "found": false,
-              "breakdown": {},
-              "projected_points": 3.0
+              "breakdown": {}
             },
             {
               "name": "Evan McPherson",
@@ -42956,8 +42821,7 @@
                 "pat_made": 5,
                 "fg_30_39": 2,
                 "fg_50+": 4
-              },
-              "projected_points": 7.4
+              }
             },
             {
               "name": "Dominic Zvada",
@@ -42966,18 +42830,20 @@
               "score": 0.0,
               "starter": false,
               "found": false,
-              "breakdown": {},
-              "projected_points": 5.6
+              "breakdown": {}
             },
             {
               "name": "NY Giants",
               "nfl_team": "NYG",
               "position": "DF",
-              "score": 0.0,
+              "score": 9.0,
               "starter": true,
-              "found": false,
-              "breakdown": {},
-              "projected_points": 5.4
+              "found": true,
+              "breakdown": {
+                "points_allowed": 2,
+                "fumble_recoveries": 4,
+                "sacks": 3
+              }
             },
             {
               "name": "Tennessee",
@@ -42990,8 +42856,7 @@
                 "points_allowed": 2,
                 "fumble_recoveries": 2,
                 "sacks": 2
-              },
-              "projected_points": 5.7
+              }
             },
             {
               "name": "Mike Macdonald",
@@ -43002,8 +42867,7 @@
               "found": true,
               "breakdown": {
                 "home_favorite_win": 4
-              },
-              "projected_points": 3.2
+              }
             },
             {
               "name": "Matt LaFleur",
@@ -43014,12 +42878,11 @@
               "found": true,
               "breakdown": {
                 "loss": 0
-              },
-              "projected_points": 2.7
+              }
             }
           ],
-          "total_score": 57.0,
-          "score_rank": 2
+          "total_score": 66.0,
+          "score_rank": 1
         },
         {
           "name": "ANDREW",
@@ -43036,8 +42899,7 @@
               "breakdown": {
                 "touchdowns": 12,
                 "interceptions": -1
-              },
-              "projected_points": 14.1
+              }
             },
             {
               "name": "Sam Darnold",
@@ -43048,18 +42910,18 @@
               "found": true,
               "breakdown": {
                 "touchdowns": 6
-              },
-              "projected_points": 11.7
+              }
             },
             {
               "name": "JJ McCarthy",
               "nfl_team": "NYG",
               "position": "QB",
-              "score": 0.0,
+              "score": 6.0,
               "starter": false,
-              "found": false,
-              "breakdown": {},
-              "projected_points": 13.2
+              "found": true,
+              "breakdown": {
+                "touchdowns": 6
+              }
             },
             {
               "name": "Christian McCaffrey",
@@ -43068,8 +42930,7 @@
               "score": 0.0,
               "starter": true,
               "found": true,
-              "breakdown": {},
-              "projected_points": 7.2
+              "breakdown": {}
             },
             {
               "name": "Kenneth Walker III",
@@ -43080,8 +42941,7 @@
               "found": true,
               "breakdown": {
                 "touchdowns": 6
-              },
-              "projected_points": 5.8
+              }
             },
             {
               "name": "David Montgomery",
@@ -43090,8 +42950,7 @@
               "score": 0.0,
               "starter": false,
               "found": false,
-              "breakdown": {},
-              "projected_points": 4.2
+              "breakdown": {}
             },
             {
               "name": "Mike Washington",
@@ -43100,8 +42959,7 @@
               "score": 0.0,
               "starter": false,
               "found": true,
-              "breakdown": {},
-              "projected_points": 3.8
+              "breakdown": {}
             },
             {
               "name": "Ladd McConkey",
@@ -43110,8 +42968,7 @@
               "score": 0.0,
               "starter": false,
               "found": true,
-              "breakdown": {},
-              "projected_points": 2.4
+              "breakdown": {}
             },
             {
               "name": "Jaylen Waddle",
@@ -43120,8 +42977,7 @@
               "score": 0.0,
               "starter": true,
               "found": true,
-              "breakdown": {},
-              "projected_points": 3.0
+              "breakdown": {}
             },
             {
               "name": "Makai Lemon",
@@ -43130,8 +42986,7 @@
               "score": 0.0,
               "starter": true,
               "found": true,
-              "breakdown": {},
-              "projected_points": 2.9
+              "breakdown": {}
             },
             {
               "name": "AJ Brown",
@@ -43140,8 +42995,7 @@
               "score": 0.0,
               "starter": false,
               "found": false,
-              "breakdown": {},
-              "projected_points": 2.4
+              "breakdown": {}
             },
             {
               "name": "De'Zhaun Stribling",
@@ -43150,8 +43004,7 @@
               "score": 0.0,
               "starter": false,
               "found": false,
-              "breakdown": {},
-              "projected_points": 3.4
+              "breakdown": {}
             },
             {
               "name": "Trey McBride",
@@ -43160,8 +43013,7 @@
               "score": 0.0,
               "starter": true,
               "found": true,
-              "breakdown": {},
-              "projected_points": 5.2
+              "breakdown": {}
             },
             {
               "name": "Dalton Kincaid",
@@ -43173,8 +43025,7 @@
               "breakdown": {
                 "receiving_yards": 2,
                 "touchdowns": 6
-              },
-              "projected_points": 2.8
+              }
             },
             {
               "name": "Tyler Higbee",
@@ -43183,8 +43034,7 @@
               "score": 0.0,
               "starter": false,
               "found": true,
-              "breakdown": {},
-              "projected_points": 3.3
+              "breakdown": {}
             },
             {
               "name": "Daniel Carlson",
@@ -43198,8 +43048,7 @@
                 "fg_30_39": 2,
                 "fg_40_49": 3,
                 "fg_missed": -2
-              },
-              "projected_points": 4.4
+              }
             },
             {
               "name": "Tyler Bass",
@@ -43212,8 +43061,7 @@
                 "pat_made": 3,
                 "fg_40_49": 3,
                 "fg_missed": -2
-              },
-              "projected_points": 6.4
+              }
             },
             {
               "name": "Minnesota",
@@ -43226,8 +43074,7 @@
                 "points_allowed": 2,
                 "sacks": 4,
                 "blocked_kicks": 2
-              },
-              "projected_points": 6.6
+              }
             },
             {
               "name": "Green Bay",
@@ -43240,8 +43087,7 @@
                 "points_allowed": 0,
                 "fumble_recoveries": 2,
                 "sacks": 3
-              },
-              "projected_points": 5.5
+              }
             },
             {
               "name": "Andy Reid",
@@ -43252,8 +43098,7 @@
               "found": true,
               "breakdown": {
                 "home_underdog_win": 6
-              },
-              "projected_points": 2.5
+              }
             },
             {
               "name": "Jim Harbaugh",
@@ -43264,12 +43109,11 @@
               "found": true,
               "breakdown": {
                 "road_favorite_win": 5
-              },
-              "projected_points": 2.0
+              }
             }
           ],
           "total_score": 34.0,
-          "score_rank": 10
+          "score_rank": 11
         },
         {
           "name": "WES/BILL",
@@ -43285,8 +43129,7 @@
               "found": true,
               "breakdown": {
                 "touchdowns": 24
-              },
-              "projected_points": 17.4
+              }
             },
             {
               "name": "Jaxson Dart",
@@ -43295,8 +43138,7 @@
               "score": 0.0,
               "starter": false,
               "found": false,
-              "breakdown": {},
-              "projected_points": 13.8
+              "breakdown": {}
             },
             {
               "name": "Fernando Mendoza",
@@ -43307,8 +43149,7 @@
               "found": true,
               "breakdown": {
                 "passing_yards": 2
-              },
-              "projected_points": 12.3
+              }
             },
             {
               "name": "Bijan Robinson",
@@ -43317,8 +43158,7 @@
               "score": 0.0,
               "starter": false,
               "found": false,
-              "breakdown": {},
-              "projected_points": 6.9
+              "breakdown": {}
             },
             {
               "name": "Bucky Irving",
@@ -43327,8 +43167,7 @@
               "score": 0.0,
               "starter": false,
               "found": false,
-              "breakdown": {},
-              "projected_points": 6.2
+              "breakdown": {}
             },
             {
               "name": "Bhayshul Tuten",
@@ -43339,8 +43178,7 @@
               "found": true,
               "breakdown": {
                 "touchdowns": 6
-              },
-              "projected_points": 6.2
+              }
             },
             {
               "name": "Emmett Johnson",
@@ -43349,8 +43187,7 @@
               "score": 0.0,
               "starter": true,
               "found": true,
-              "breakdown": {},
-              "projected_points": 6.0
+              "breakdown": {}
             },
             {
               "name": "Drake London",
@@ -43359,8 +43196,7 @@
               "score": 0.0,
               "starter": false,
               "found": false,
-              "breakdown": {},
-              "projected_points": 3.3
+              "breakdown": {}
             },
             {
               "name": "Justin Jefferson",
@@ -43369,18 +43205,18 @@
               "score": 0.0,
               "starter": true,
               "found": true,
-              "breakdown": {},
-              "projected_points": 3.2
+              "breakdown": {}
             },
             {
               "name": "Jameson Williams",
               "nfl_team": "DET",
               "position": "WR",
-              "score": 0.0,
+              "score": 2.0,
               "starter": true,
-              "found": false,
-              "breakdown": {},
-              "projected_points": 4.6
+              "found": true,
+              "breakdown": {
+                "receiving_yards": 2
+              }
             },
             {
               "name": "Marvin Harrison",
@@ -43391,8 +43227,7 @@
               "found": true,
               "breakdown": {
                 "touchdowns": 6
-              },
-              "projected_points": 3.0
+              }
             },
             {
               "name": "Omar Cooper",
@@ -43403,8 +43238,7 @@
               "found": true,
               "breakdown": {
                 "touchdowns": 6
-              },
-              "projected_points": 3.6
+              }
             },
             {
               "name": "Brock Bowers",
@@ -43415,8 +43249,7 @@
               "found": true,
               "breakdown": {
                 "receiving_yards": 3
-              },
-              "projected_points": 4.5
+              }
             },
             {
               "name": "Harold Fannin",
@@ -43427,8 +43260,7 @@
               "found": true,
               "breakdown": {
                 "receiving_yards": 2
-              },
-              "projected_points": 2.6
+              }
             },
             {
               "name": "Kenyon Sadiq",
@@ -43437,18 +43269,20 @@
               "score": 0.0,
               "starter": false,
               "found": true,
-              "breakdown": {},
-              "projected_points": 2.7
+              "breakdown": {}
             },
             {
               "name": "Jake Bates",
               "nfl_team": "DET",
               "position": "K",
-              "score": 0.0,
+              "score": 2.0,
               "starter": true,
-              "found": false,
-              "breakdown": {},
-              "projected_points": 6.6
+              "found": true,
+              "breakdown": {
+                "pat_made": 2,
+                "fg_30_39": 2,
+                "fg_missed": -2
+              }
             },
             {
               "name": "Trey Smack",
@@ -43461,8 +43295,7 @@
                 "pat_made": 1,
                 "fg_1_29": 1,
                 "fg_40_49": 3
-              },
-              "projected_points": 5.1
+              }
             },
             {
               "name": "Philadelphia",
@@ -43473,8 +43306,7 @@
               "found": true,
               "breakdown": {
                 "points_allowed": 2
-              },
-              "projected_points": 5.6
+              }
             },
             {
               "name": "Cincinnati",
@@ -43488,8 +43320,7 @@
                 "interceptions": 8,
                 "fumble_recoveries": 2,
                 "sacks": 1
-              },
-              "projected_points": 5.5
+              }
             },
             {
               "name": "Nick Sirianni",
@@ -43500,8 +43331,7 @@
               "found": true,
               "breakdown": {
                 "loss": 0
-              },
-              "projected_points": 2.5
+              }
             },
             {
               "name": "Liam Coen",
@@ -43512,12 +43342,11 @@
               "found": true,
               "breakdown": {
                 "road_favorite_win": 5
-              },
-              "projected_points": 3.7
+              }
             }
           ],
-          "total_score": 49.0,
-          "score_rank": 3
+          "total_score": 53.0,
+          "score_rank": 5
         },
         {
           "name": "KEMP/A/M",
@@ -43531,8 +43360,7 @@
               "score": 0.0,
               "starter": false,
               "found": false,
-              "breakdown": {},
-              "projected_points": 11.8
+              "breakdown": {}
             },
             {
               "name": "Jayden Daniels",
@@ -43544,8 +43372,7 @@
               "breakdown": {
                 "passing_yards": 2,
                 "touchdowns": 6
-              },
-              "projected_points": 9.4
+              }
             },
             {
               "name": "Michael Penix",
@@ -43554,8 +43381,7 @@
               "score": 0.0,
               "starter": false,
               "found": false,
-              "breakdown": {},
-              "projected_points": 11.9
+              "breakdown": {}
             },
             {
               "name": "Jonathan Taylor",
@@ -43566,8 +43392,7 @@
               "found": true,
               "breakdown": {
                 "touchdowns": 6
-              },
-              "projected_points": 7.3
+              }
             },
             {
               "name": "Derrick Henry",
@@ -43579,8 +43404,7 @@
               "breakdown": {
                 "fumble_sixes": -3,
                 "floor_applied": true
-              },
-              "projected_points": 6.1
+              }
             },
             {
               "name": "Chase Brown",
@@ -43589,8 +43413,7 @@
               "score": 0.0,
               "starter": false,
               "found": false,
-              "breakdown": {},
-              "projected_points": 4.1
+              "breakdown": {}
             },
             {
               "name": "Seth McGowan",
@@ -43599,8 +43422,7 @@
               "score": 0.0,
               "starter": false,
               "found": true,
-              "breakdown": {},
-              "projected_points": 5.5
+              "breakdown": {}
             },
             {
               "name": "George Pickens",
@@ -43612,8 +43434,7 @@
               "breakdown": {
                 "receiving_yards": 2,
                 "touchdowns": 12
-              },
-              "projected_points": 4.2
+              }
             },
             {
               "name": "Parker Washington",
@@ -43622,8 +43443,7 @@
               "score": 0.0,
               "starter": true,
               "found": true,
-              "breakdown": {},
-              "projected_points": 4.6
+              "breakdown": {}
             },
             {
               "name": "Stefon Diggs",
@@ -43632,8 +43452,7 @@
               "score": 0.0,
               "starter": false,
               "found": true,
-              "breakdown": {},
-              "projected_points": 2.8
+              "breakdown": {}
             },
             {
               "name": "Josh Downs",
@@ -43642,8 +43461,7 @@
               "score": 0.0,
               "starter": false,
               "found": true,
-              "breakdown": {},
-              "projected_points": 2.9
+              "breakdown": {}
             },
             {
               "name": "Tre Tucker",
@@ -43652,8 +43470,7 @@
               "score": 0.0,
               "starter": false,
               "found": true,
-              "breakdown": {},
-              "projected_points": 4.3
+              "breakdown": {}
             },
             {
               "name": "George Kittle",
@@ -43662,8 +43479,7 @@
               "score": 0.0,
               "starter": true,
               "found": true,
-              "breakdown": {},
-              "projected_points": 4.8
+              "breakdown": {}
             },
             {
               "name": "Greg Dulcich",
@@ -43672,8 +43488,7 @@
               "score": 0.0,
               "starter": false,
               "found": true,
-              "breakdown": {},
-              "projected_points": 3.3
+              "breakdown": {}
             },
             {
               "name": "Darnell Washington",
@@ -43682,8 +43497,7 @@
               "score": 0.0,
               "starter": false,
               "found": true,
-              "breakdown": {},
-              "projected_points": 3.3
+              "breakdown": {}
             },
             {
               "name": "Cam Little",
@@ -43695,8 +43509,7 @@
               "breakdown": {
                 "pat_made": 3,
                 "fg_50+": 12
-              },
-              "projected_points": 7.5
+              }
             },
             {
               "name": "Spencer Shrader",
@@ -43709,8 +43522,7 @@
                 "pat_made": 2,
                 "pat_missed": -1,
                 "fg_30_39": 2
-              },
-              "projected_points": 5.0
+              }
             },
             {
               "name": "Pittsburgh",
@@ -43723,8 +43535,7 @@
                 "points_allowed": 2,
                 "fumble_recoveries": 6,
                 "sacks": 3
-              },
-              "projected_points": 6.2
+              }
             },
             {
               "name": "Washington",
@@ -43738,8 +43549,7 @@
                 "interceptions": 2,
                 "fumble_recoveries": 2,
                 "sacks": 2
-              },
-              "projected_points": 7.5
+              }
             },
             {
               "name": "Joe Brady",
@@ -43750,8 +43560,7 @@
               "found": true,
               "breakdown": {
                 "road_favorite_win": 5
-              },
-              "projected_points": 3.4
+              }
             },
             {
               "name": "Mike McCarthy",
@@ -43762,12 +43571,11 @@
               "found": true,
               "breakdown": {
                 "loss": 0
-              },
-              "projected_points": 2.8
+              }
             }
           ],
           "total_score": 58.0,
-          "score_rank": 1
+          "score_rank": 2
         },
         {
           "name": "JARRETT/MATT",
@@ -43784,8 +43592,7 @@
               "breakdown": {
                 "touchdowns": 12,
                 "interceptions": -1
-              },
-              "projected_points": 14.0
+              }
             },
             {
               "name": "Bryce Young",
@@ -43796,8 +43603,7 @@
               "found": true,
               "breakdown": {
                 "touchdowns": 6
-              },
-              "projected_points": 12.0
+              }
             },
             {
               "name": "Deshaun Watson",
@@ -43806,8 +43612,7 @@
               "score": 0.0,
               "starter": false,
               "found": false,
-              "breakdown": {},
-              "projected_points": 12.7
+              "breakdown": {}
             },
             {
               "name": "Zach Charbonnet",
@@ -43816,8 +43621,7 @@
               "score": 0.0,
               "starter": false,
               "found": false,
-              "breakdown": {},
-              "projected_points": 4.1
+              "breakdown": {}
             },
             {
               "name": "Jonathan Brooks",
@@ -43826,8 +43630,7 @@
               "score": 0.0,
               "starter": false,
               "found": true,
-              "breakdown": {},
-              "projected_points": 4.5
+              "breakdown": {}
             },
             {
               "name": "Tony Pollard",
@@ -43838,8 +43641,7 @@
               "found": true,
               "breakdown": {
                 "touchdowns": 6
-              },
-              "projected_points": 5.7
+              }
             },
             {
               "name": "Cam Skattebo",
@@ -43847,9 +43649,8 @@
               "position": "RB",
               "score": 0.0,
               "starter": true,
-              "found": false,
-              "breakdown": {},
-              "projected_points": 3.5
+              "found": true,
+              "breakdown": {}
             },
             {
               "name": "CeeDee Lamb",
@@ -43858,8 +43659,7 @@
               "score": 0.0,
               "starter": true,
               "found": true,
-              "breakdown": {},
-              "projected_points": 5.0
+              "breakdown": {}
             },
             {
               "name": "Malik Nabers",
@@ -43867,9 +43667,8 @@
               "position": "WR",
               "score": 0.0,
               "starter": true,
-              "found": false,
-              "breakdown": {},
-              "projected_points": 3.3
+              "found": true,
+              "breakdown": {}
             },
             {
               "name": "DeVonta Smith",
@@ -43878,8 +43677,7 @@
               "score": 0.0,
               "starter": false,
               "found": true,
-              "breakdown": {},
-              "projected_points": 2.7
+              "breakdown": {}
             },
             {
               "name": "Rome Odunze",
@@ -43890,8 +43688,7 @@
               "found": true,
               "breakdown": {
                 "touchdowns": 6
-              },
-              "projected_points": 2.4
+              }
             },
             {
               "name": "Adonai Mitchell",
@@ -43900,18 +43697,19 @@
               "score": 0.0,
               "starter": false,
               "found": true,
-              "breakdown": {},
-              "projected_points": 4.2
+              "breakdown": {}
             },
             {
               "name": "Isaiah Likely",
               "nfl_team": "NYG",
               "position": "TE",
-              "score": 0.0,
+              "score": 9.0,
               "starter": true,
-              "found": false,
-              "breakdown": {},
-              "projected_points": 4.9
+              "found": true,
+              "breakdown": {
+                "receiving_yards": 3,
+                "touchdowns": 6
+              }
             },
             {
               "name": "Cade Otton",
@@ -43920,8 +43718,7 @@
               "score": 0.0,
               "starter": false,
               "found": true,
-              "breakdown": {},
-              "projected_points": 3.0
+              "breakdown": {}
             },
             {
               "name": "Darren Waller",
@@ -43930,8 +43727,7 @@
               "score": 0.0,
               "starter": false,
               "found": false,
-              "breakdown": {},
-              "projected_points": 3.0
+              "breakdown": {}
             },
             {
               "name": "Ka'imi Fairbairn",
@@ -43944,8 +43740,7 @@
                 "pat_made": 2,
                 "fg_40_49": 3,
                 "fg_missed": -4
-              },
-              "projected_points": 7.7
+              }
             },
             {
               "name": "Chase McLaughlin",
@@ -43958,8 +43753,7 @@
                 "pat_made": 2,
                 "fg_30_39": 4,
                 "fg_40_49": 6
-              },
-              "projected_points": 6.8
+              }
             },
             {
               "name": "Buffalo",
@@ -43971,8 +43765,7 @@
               "breakdown": {
                 "points_allowed": 0,
                 "fumble_recoveries": 2
-              },
-              "projected_points": 6.5
+              }
             },
             {
               "name": "Cleveland",
@@ -43987,8 +43780,7 @@
                 "fumble_recoveries": 2,
                 "sacks": 7,
                 "defensive_tds": 4
-              },
-              "projected_points": 7.2
+              }
             },
             {
               "name": "Zac Taylor",
@@ -43999,8 +43791,7 @@
               "found": true,
               "breakdown": {
                 "road_favorite_win": 5
-              },
-              "projected_points": 2.8
+              }
             },
             {
               "name": "Kevin O'Connell",
@@ -44011,12 +43802,11 @@
               "found": true,
               "breakdown": {
                 "loss": 0
-              },
-              "projected_points": 3.1
+              }
             }
           ],
-          "total_score": 49.0,
-          "score_rank": 4
+          "total_score": 58.0,
+          "score_rank": 3
         },
         {
           "name": "ADAM",
@@ -44032,18 +43822,20 @@
               "found": true,
               "breakdown": {
                 "touchdowns": 12
-              },
-              "projected_points": 12.9
+              }
             },
             {
               "name": "Jared Goff",
               "nfl_team": "DET",
               "position": "QB",
-              "score": 0.0,
+              "score": 8.0,
               "starter": true,
-              "found": false,
-              "breakdown": {},
-              "projected_points": 13.4
+              "found": true,
+              "breakdown": {
+                "passing_yards": 3,
+                "touchdowns": 6,
+                "fumbles_lost": -1
+              }
             },
             {
               "name": "Daniel Jones",
@@ -44055,8 +43847,7 @@
               "breakdown": {
                 "interceptions": -1,
                 "floor_applied": true
-              },
-              "projected_points": 11.8
+              }
             },
             {
               "name": "Saquon Barkley",
@@ -44065,8 +43856,7 @@
               "score": 0.0,
               "starter": false,
               "found": false,
-              "breakdown": {},
-              "projected_points": 4.1
+              "breakdown": {}
             },
             {
               "name": "Ashton Jeanty",
@@ -44079,8 +43869,7 @@
                 "combined_rush_rec_yards": 4,
                 "touchdowns": 6,
                 "fumbles_lost": -1
-              },
-              "projected_points": 4.0
+              }
             },
             {
               "name": "Breece Hall",
@@ -44092,8 +43881,7 @@
               "breakdown": {
                 "fumbles_lost": -1,
                 "floor_applied": true
-              },
-              "projected_points": 5.0
+              }
             },
             {
               "name": "Kyle Monangai",
@@ -44102,8 +43890,7 @@
               "score": 0.0,
               "starter": false,
               "found": true,
-              "breakdown": {},
-              "projected_points": 3.7
+              "breakdown": {}
             },
             {
               "name": "Chris Olave",
@@ -44115,8 +43902,7 @@
               "breakdown": {
                 "receiving_yards": 2,
                 "touchdowns": 6
-              },
-              "projected_points": 4.7
+              }
             },
             {
               "name": "Garrett Wilson",
@@ -44128,8 +43914,7 @@
               "breakdown": {
                 "receiving_yards": 4,
                 "touchdowns": 6
-              },
-              "projected_points": 3.9
+              }
             },
             {
               "name": "Xavier Worthy",
@@ -44138,8 +43923,7 @@
               "score": 0.0,
               "starter": false,
               "found": true,
-              "breakdown": {},
-              "projected_points": 1.8
+              "breakdown": {}
             },
             {
               "name": "Carnell Tate",
@@ -44148,8 +43932,7 @@
               "score": 0.0,
               "starter": false,
               "found": false,
-              "breakdown": {},
-              "projected_points": 4.3
+              "breakdown": {}
             },
             {
               "name": "Ricky Pearsall",
@@ -44158,8 +43941,7 @@
               "score": 0.0,
               "starter": false,
               "found": false,
-              "breakdown": {},
-              "projected_points": 2.7
+              "breakdown": {}
             },
             {
               "name": "Kyle Pitts",
@@ -44168,8 +43950,7 @@
               "score": 0.0,
               "starter": false,
               "found": true,
-              "breakdown": {},
-              "projected_points": 3.2
+              "breakdown": {}
             },
             {
               "name": "Terrance Ferguson",
@@ -44178,8 +43959,7 @@
               "score": 0.0,
               "starter": false,
               "found": false,
-              "breakdown": {},
-              "projected_points": 3.3
+              "breakdown": {}
             },
             {
               "name": "AJ Barner",
@@ -44190,8 +43970,7 @@
               "found": true,
               "breakdown": {
                 "touchdowns": 6
-              },
-              "projected_points": 2.3
+              }
             },
             {
               "name": "Harrison Butker",
@@ -44200,8 +43979,7 @@
               "score": 0.0,
               "starter": false,
               "found": false,
-              "breakdown": {},
-              "projected_points": 5.4
+              "breakdown": {}
             },
             {
               "name": "Andy Borregales",
@@ -44210,18 +43988,19 @@
               "score": 0.0,
               "starter": true,
               "found": true,
-              "breakdown": {},
-              "projected_points": 6.3
+              "breakdown": {}
             },
             {
               "name": "Detroit",
               "nfl_team": "DET",
               "position": "DF",
-              "score": 0.0,
+              "score": 6.0,
               "starter": true,
-              "found": false,
-              "breakdown": {},
-              "projected_points": 6.7
+              "found": true,
+              "breakdown": {
+                "points_allowed": 4,
+                "sacks": 2
+              }
             },
             {
               "name": "Dallas",
@@ -44234,8 +44013,7 @@
                 "points_allowed": -2,
                 "interceptions": 2,
                 "sacks": 2
-              },
-              "projected_points": 4.7
+              }
             },
             {
               "name": "Brian Schottenheimer",
@@ -44246,8 +44024,7 @@
               "found": true,
               "breakdown": {
                 "loss": 0
-              },
-              "projected_points": 2.6
+              }
             },
             {
               "name": "Dan Quinn",
@@ -44258,66 +44035,15 @@
               "found": true,
               "breakdown": {
                 "road_underdog_win": 7
-              },
-              "projected_points": 2.5
+              }
             }
           ],
-          "total_score": 40.0,
-          "score_rank": 8
+          "total_score": 54.0,
+          "score_rank": 4
         }
       ],
       "has_scores": true,
-      "final": false,
-      "projections": {
-        "K/D": {
-          "projected_total": 12.0,
-          "win_probability": null
-        },
-        "STL": {
-          "projected_total": 47.0,
-          "win_probability": null
-        },
-        "JOH": {
-          "projected_total": 45.8,
-          "win_probability": 0.9269472788764999
-        },
-        "KEV": {
-          "projected_total": 32.8,
-          "win_probability": 0.0730527211235002
-        },
-        "D/J": {
-          "projected_total": 35.0,
-          "win_probability": 0.010000000000000009
-        },
-        "G/G": {
-          "projected_total": 40.0,
-          "win_probability": null
-        },
-        "E/J": {
-          "projected_total": 62.4,
-          "win_probability": null
-        },
-        "AND": {
-          "projected_total": 34.0,
-          "win_probability": null
-        },
-        "W/B": {
-          "projected_total": 60.2,
-          "win_probability": null
-        },
-        "KAM": {
-          "projected_total": 58.0,
-          "win_probability": null
-        },
-        "J/M": {
-          "projected_total": 60.7,
-          "win_probability": 0.99
-        },
-        "ADA": {
-          "projected_total": 60.1,
-          "win_probability": null
-        }
-      }
+      "final": true
     }
   ],
   "schedule": {
@@ -44883,7 +44609,7 @@
     }
   ],
   "standings_through_week": 15,
-  "standings_in_progress": true,
+  "standings_in_progress": false,
   "team_stats": {
     "D/J": {
       "abbrev": "D/J",
@@ -45366,31 +45092,31 @@
         "higher_seed": "D/J",
         "lower_seed": "J/M",
         "higher_score": 35.0,
-        "lower_score": 49.0,
-        "winner": null,
-        "loser": null
+        "lower_score": 58.0,
+        "winner": "J/M",
+        "loser": "D/J"
       },
       "semifinal_2": {
         "higher_seed": "JOH",
         "lower_seed": "KEV",
         "higher_score": 43.0,
-        "lower_score": 23.0,
-        "winner": null,
-        "loser": null
+        "lower_score": 36.0,
+        "winner": "JOH",
+        "loser": "KEV"
       }
     },
     "week_17": {
       "championship": {
-        "team1": null,
-        "team2": null,
+        "team1": "J/M",
+        "team2": "JOH",
         "score1": 0,
         "score2": 0,
         "winner": null,
         "loser": null
       },
       "third_place": {
-        "team1": null,
-        "team2": null,
+        "team1": "D/J",
+        "team2": "KEV",
         "score1": 0,
         "score2": 0,
         "winner": null,
@@ -45400,6 +45126,13 @@
     "jamboree": {
       "standings": [
         {
+          "abbrev": "E/J",
+          "name": "ERIC/JEFF",
+          "week_16_score": 66.0,
+          "week_17_score": 0,
+          "total": 66.0
+        },
+        {
           "abbrev": "KAM",
           "name": "KEMP/A/M",
           "week_16_score": 58.0,
@@ -45407,18 +45140,18 @@
           "total": 58.0
         },
         {
-          "abbrev": "E/J",
-          "name": "ERIC/JEFF",
-          "week_16_score": 57.0,
+          "abbrev": "ADA",
+          "name": "ADAM",
+          "week_16_score": 54.0,
           "week_17_score": 0,
-          "total": 57.0
+          "total": 54.0
         },
         {
           "abbrev": "W/B",
           "name": "WES/BILL",
-          "week_16_score": 49.0,
+          "week_16_score": 53.0,
           "week_17_score": 0,
-          "total": 49.0
+          "total": 53.0
         },
         {
           "abbrev": "STL",
@@ -45430,13 +45163,6 @@
         {
           "abbrev": "G/G",
           "name": "GREG/GRIFFIN",
-          "week_16_score": 40.0,
-          "week_17_score": 0,
-          "total": 40.0
-        },
-        {
-          "abbrev": "ADA",
-          "name": "ADAM",
           "week_16_score": 40.0,
           "week_17_score": 0,
           "total": 40.0
@@ -45472,7 +45198,7 @@
       "2023": 15,
       "2024": 15,
       "2025": 17,
-      "2026": 15
+      "2026": 16
     },
     "player_records": {
       "most_points": [
@@ -45678,6 +45404,17 @@
         "leader": "D/J"
       },
       {
+        "team1": "JOH",
+        "team2": "KEV",
+        "team1_wins": 7,
+        "team2_wins": 1,
+        "ties": 0,
+        "team1_pf": 465.0,
+        "team2_pf": 380.0,
+        "games": 8,
+        "leader": "JOH"
+      },
+      {
         "team1": "AND",
         "team2": "G/G",
         "team1_wins": 4,
@@ -45762,17 +45499,6 @@
         "ties": 0,
         "team1_pf": 322.0,
         "team2_pf": 389.0,
-        "games": 7,
-        "leader": "JOH"
-      },
-      {
-        "team1": "JOH",
-        "team2": "KEV",
-        "team1_wins": 6,
-        "team2_wins": 1,
-        "ties": 0,
-        "team1_pf": 422.0,
-        "team2_pf": 344.0,
         "games": 7,
         "leader": "JOH"
       },
@@ -46030,6 +45756,17 @@
         "leader": "G/G"
       },
       {
+        "team1": "D/J",
+        "team2": "J/M",
+        "team1_wins": 1,
+        "team2_wins": 5,
+        "ties": 0,
+        "team1_pf": 281.0,
+        "team2_pf": 356.0,
+        "games": 6,
+        "leader": "J/M"
+      },
+      {
         "team1": "E/J",
         "team2": "KEV",
         "team1_wins": 3,
@@ -46215,17 +45952,6 @@
         "team2_pf": 280.0,
         "games": 5,
         "leader": "KAM"
-      },
-      {
-        "team1": "D/J",
-        "team2": "J/M",
-        "team1_wins": 1,
-        "team2_wins": 4,
-        "ties": 0,
-        "team1_pf": 246.0,
-        "team2_pf": 298.0,
-        "games": 5,
-        "leader": "J/M"
       },
       {
         "team1": "ADA",
@@ -49291,12 +49017,12 @@
       "DET": {
         "opponent": "NYG",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "NYG": {
         "opponent": "DET",
         "is_home": false,
-        "final": false
+        "final": true
       }
     },
     "17": {

@@ -1,8 +1,8 @@
 {
   "season": 2026,
   "week": 16,
-  "final": false,
-  "scored_at": "2026-12-29T00:45:10.756681Z",
+  "final": true,
+  "scored_at": "2026-12-29T11:41:57.801321Z",
   "has_scores": true,
   "pairings": [
     [
@@ -454,11 +454,11 @@
           "name": "Dan Campbell",
           "nfl_team": "DET",
           "position": "HC",
-          "score": 0.0,
+          "score": 4,
           "starter": false,
           "found": true,
           "breakdown": {
-            "loss": 0
+            "home_favorite_win": 4
           }
         },
         {
@@ -474,7 +474,7 @@
         }
       ],
       "total_score": 43.0,
-      "score_rank": 5
+      "score_rank": 6
     },
     {
       "name": "JOHN",
@@ -627,7 +627,7 @@
           "position": "TE",
           "score": 0.0,
           "starter": true,
-          "found": false,
+          "found": true,
           "breakdown": {}
         },
         {
@@ -717,7 +717,7 @@
         }
       ],
       "total_score": 43.0,
-      "score_rank": 6
+      "score_rank": 7
     },
     {
       "name": "KEVIN",
@@ -762,10 +762,14 @@
           "name": "Jahmyr Gibbs",
           "nfl_team": "DET",
           "position": "RB",
-          "score": 0.0,
+          "score": 13.0,
           "starter": true,
-          "found": false,
-          "breakdown": {}
+          "found": true,
+          "breakdown": {
+            "rushing_yards": 2,
+            "touchdowns": 12,
+            "fumbles_lost": -1
+          }
         },
         {
           "name": "Tyler Allgeier",
@@ -945,8 +949,8 @@
           }
         }
       ],
-      "total_score": 23.0,
-      "score_rank": 11
+      "total_score": 36.0,
+      "score_rank": 9
     },
     {
       "name": "DANNY/JOEY",
@@ -1030,10 +1034,12 @@
           "name": "Amon-Ra St. Brown",
           "nfl_team": "DET",
           "position": "WR",
-          "score": 0.0,
+          "score": 3.0,
           "starter": false,
-          "found": false,
-          "breakdown": {}
+          "found": true,
+          "breakdown": {
+            "receiving_yards": 3
+          }
         },
         {
           "name": "Matthew Golden",
@@ -1184,7 +1190,7 @@
         }
       ],
       "total_score": 35.0,
-      "score_rank": 9
+      "score_rank": 10
     },
     {
       "name": "GREG/GRIFFIN",
@@ -1422,7 +1428,7 @@
         }
       ],
       "total_score": 40.0,
-      "score_rank": 7
+      "score_rank": 8
     },
     {
       "name": "ERIC/JEFF",
@@ -1456,7 +1462,7 @@
           "position": "QB",
           "score": 0.0,
           "starter": false,
-          "found": false,
+          "found": true,
           "breakdown": {}
         },
         {
@@ -1602,10 +1608,14 @@
           "name": "NY Giants",
           "nfl_team": "NYG",
           "position": "DF",
-          "score": 0.0,
+          "score": 9.0,
           "starter": true,
-          "found": false,
-          "breakdown": {}
+          "found": true,
+          "breakdown": {
+            "points_allowed": 2,
+            "fumble_recoveries": 4,
+            "sacks": 3
+          }
         },
         {
           "name": "Tennessee",
@@ -1643,8 +1653,8 @@
           }
         }
       ],
-      "total_score": 57.0,
-      "score_rank": 2
+      "total_score": 66.0,
+      "score_rank": 1
     },
     {
       "name": "ANDREW",
@@ -1678,10 +1688,12 @@
           "name": "JJ McCarthy",
           "nfl_team": "NYG",
           "position": "QB",
-          "score": 0.0,
+          "score": 6.0,
           "starter": false,
-          "found": false,
-          "breakdown": {}
+          "found": true,
+          "breakdown": {
+            "touchdowns": 6
+          }
         },
         {
           "name": "Christian McCaffrey",
@@ -1873,7 +1885,7 @@
         }
       ],
       "total_score": 34.0,
-      "score_rank": 10
+      "score_rank": 11
     },
     {
       "name": "WES/BILL",
@@ -1971,10 +1983,12 @@
           "name": "Jameson Williams",
           "nfl_team": "DET",
           "position": "WR",
-          "score": 0.0,
+          "score": 2.0,
           "starter": true,
-          "found": false,
-          "breakdown": {}
+          "found": true,
+          "breakdown": {
+            "receiving_yards": 2
+          }
         },
         {
           "name": "Marvin Harrison",
@@ -2033,10 +2047,14 @@
           "name": "Jake Bates",
           "nfl_team": "DET",
           "position": "K",
-          "score": 0.0,
+          "score": 2.0,
           "starter": true,
-          "found": false,
-          "breakdown": {}
+          "found": true,
+          "breakdown": {
+            "pat_made": 2,
+            "fg_30_39": 2,
+            "fg_missed": -2
+          }
         },
         {
           "name": "Trey Smack",
@@ -2099,8 +2117,8 @@
           }
         }
       ],
-      "total_score": 49.0,
-      "score_rank": 3
+      "total_score": 53.0,
+      "score_rank": 5
     },
     {
       "name": "KEMP/A/M",
@@ -2329,7 +2347,7 @@
         }
       ],
       "total_score": 58.0,
-      "score_rank": 1
+      "score_rank": 2
     },
     {
       "name": "JARRETT/MATT",
@@ -2403,7 +2421,7 @@
           "position": "RB",
           "score": 0.0,
           "starter": true,
-          "found": false,
+          "found": true,
           "breakdown": {}
         },
         {
@@ -2421,7 +2439,7 @@
           "position": "WR",
           "score": 0.0,
           "starter": true,
-          "found": false,
+          "found": true,
           "breakdown": {}
         },
         {
@@ -2457,10 +2475,13 @@
           "name": "Isaiah Likely",
           "nfl_team": "NYG",
           "position": "TE",
-          "score": 0.0,
+          "score": 9.0,
           "starter": true,
-          "found": false,
-          "breakdown": {}
+          "found": true,
+          "breakdown": {
+            "receiving_yards": 3,
+            "touchdowns": 6
+          }
         },
         {
           "name": "Cade Otton",
@@ -2556,8 +2577,8 @@
           }
         }
       ],
-      "total_score": 49.0,
-      "score_rank": 4
+      "total_score": 58.0,
+      "score_rank": 3
     },
     {
       "name": "ADAM",
@@ -2579,10 +2600,14 @@
           "name": "Jared Goff",
           "nfl_team": "DET",
           "position": "QB",
-          "score": 0.0,
+          "score": 8.0,
           "starter": true,
-          "found": false,
-          "breakdown": {}
+          "found": true,
+          "breakdown": {
+            "passing_yards": 3,
+            "touchdowns": 6,
+            "fumbles_lost": -1
+          }
         },
         {
           "name": "Daniel Jones",
@@ -2741,10 +2766,13 @@
           "name": "Detroit",
           "nfl_team": "DET",
           "position": "DF",
-          "score": 0.0,
+          "score": 6.0,
           "starter": true,
-          "found": false,
-          "breakdown": {}
+          "found": true,
+          "breakdown": {
+            "points_allowed": 4,
+            "sacks": 2
+          }
         },
         {
           "name": "Dallas",
@@ -2782,8 +2810,8 @@
           }
         }
       ],
-      "total_score": 40.0,
-      "score_rank": 8
+      "total_score": 54.0,
+      "score_rank": 4
     }
   ]
 }
