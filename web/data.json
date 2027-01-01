@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T03:00:39.229891Z",
+  "updated_at": "2027-01-01T10:46:07.708304Z",
   "season": 2026,
   "current_week": 17,
   "regular_season_weeks": 15,
@@ -49029,12 +49029,12 @@
       "CIN": {
         "opponent": "BAL",
         "is_home": true,
-        "final": false
+        "final": true
       },
       "BAL": {
         "opponent": "CIN",
         "is_home": false,
-        "final": false
+        "final": true
       },
       "ATL": {
         "opponent": "NO",
